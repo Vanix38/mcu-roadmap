@@ -2,7 +2,7 @@
 
 import { useMemo } from "react";
 import type { McuItem } from "@/lib/mcu";
-import { formatRuntime, STUDIO_LABELS, TRACK_LABELS } from "@/lib/mcu";
+import { formatRuntime } from "@/lib/mcu";
 import { canCheckItem, getDescendantIds } from "@/lib/dependency-graph";
 import type { ViewMode } from "@/lib/view-mode";
 import { BottomSheet } from "./BottomSheet";
@@ -81,40 +81,46 @@ export function ItemDetailSheet({
         <div className="detail-poster">
           <McuPoster item={item} priority quality="full" />
         </div>
-        <div className="detail-info">
-          <h3 className="detail-title">{item.title}</h3>
-          {urgentIds.has(item.id) ? <UrgentBadge /> : null}
-          <p className="detail-meta">
-            {dateLabel}
-            <br />
-            {item.phase} · {TRACK_LABELS[item.track]}
-            <br />
-            {STUDIO_LABELS[item.studio]}
-            {item.runtimeMin ? ` · ${formatRuntime(item.runtimeMin)}` : ""}
-          </p>
-          {item.rtPath ? (
-            <a
-              className="detail-rt"
-              href={`https://www.rottentomatoes.com/${item.rtPath}`}
-              target="_blank"
-              rel="noreferrer"
-            >
-              Rotten Tomatoes · Critiques {item.rtCritics ?? "–"} % · Public{" "}
-              {item.rtAudience ?? "–"} %
-            </a>
-          ) : null}
+        {/* Colonne limitée à la hauteur de l'affiche ; le synopsis défile au-delà */}
+        <div className="detail-info detail-info--fit">
+          <div className="detail-head">
+            <div className="min-w-0">
+              <h3 className="detail-title">{item.title}</h3>
+              <p className="detail-meta">
+                {dateLabel}
+                {item.runtimeMin ? (
+                  <>
+                    <br />
+                    {formatRuntime(item.runtimeMin)}
+                  </>
+                ) : null}
+              </p>
+            </div>
+            {item.rtPath ? (
+              <a
+                className="detail-rt"
+                href={`https://www.rottentomatoes.com/${item.rtPath}`}
+                target="_blank"
+                rel="noreferrer"
+                aria-label={`Rotten Tomatoes : critiques ${item.rtCritics ?? "non noté"} %, public ${item.rtAudience ?? "non noté"} %`}
+              >
+                <span title="Tomatometer (critiques)">
+                  <span aria-hidden="true">🍅</span> {item.rtCritics ?? "–"}%
+                </span>
+                <span title="Popcornmeter (public)">
+                  <span aria-hidden="true">🍿</span> {item.rtAudience ?? "–"}%
+                </span>
+              </a>
+            ) : null}
+          </div>
+          {item.synopsis ? <p className="detail-synopsis">{item.synopsis}</p> : null}
         </div>
       </div>
 
+      {urgentIds.has(item.id) ? <UrgentBadge /> : null}
+
       {item.optional ? (
         <p className="detail-hint">Contenu optionnel — ne bloque aucun parcours.</p>
-      ) : null}
-
-      {item.synopsis ? (
-        <section className="detail-section">
-          <h4 className="detail-section-title">Synopsis</h4>
-          <p className="detail-synopsis">{item.synopsis}</p>
-        </section>
       ) : null}
 
       {item.dependsOn.length > 0 ? (

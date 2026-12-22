@@ -2014,13 +2014,55 @@ body::before {
   line-height: 1.45;
 }
 
+/* Fiche film : la colonne de droite ne dépasse pas le bas de l'affiche.
+   contain: size → sa hauteur ne compte pas, la ligne prend celle de l'affiche. */
+.detail-info--fit {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  contain: size;
+  align-self: stretch;
+  min-height: 0;
+}
+
+.detail-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
 .detail-rt {
-  display: inline-block;
-  margin-top: 0.4rem;
-  font-size: 0.75rem;
-  color: var(--muted);
+  display: flex;
+  flex-shrink: 0;
+  gap: 0.6rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--foreground);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+/* Écran étroit : notes empilées pour laisser la place au titre */
+@media (max-width: 480px) {
+  .detail-rt {
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0.15rem;
+  }
+}
+
+.detail-rt:hover,
+.detail-rt:focus-visible {
   text-decoration: underline;
   text-underline-offset: 2px;
+}
+
+.detail-info--fit .detail-synopsis {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding-right: 0.25rem;
 }
 
 .detail-section {
