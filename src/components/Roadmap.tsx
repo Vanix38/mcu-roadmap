@@ -2,7 +2,12 @@
 
 import { useCallback, useMemo, useState } from "react";
 import type { McuItem } from "@/lib/mcu";
-import { canCheckItem, computeProgress } from "@/lib/dependency-graph";
+import {
+  canCheckItem,
+  computeProgress,
+  getMissingRequired,
+  getUrgentIds,
+} from "@/lib/dependency-graph";
 import {
   applyFilters,
   countActiveFilters,
@@ -22,6 +27,7 @@ import { useIsMobile } from "@/lib/use-media-query";
 import { BottomSheet } from "./BottomSheet";
 import { Filters } from "./Filters";
 import { ItemDetailSheet } from "./ItemDetailSheet";
+import { LockedCheckSheet } from "./LockedCheckSheet";
 import { Legend } from "./Legend";
 import { MobileActionBar } from "./MobileActionBar";
 import { RoadmapJourney } from "./RoadmapJourney";
@@ -40,7 +46,8 @@ export function Roadmap({ items }: Props) {
   const [filters, setFilters] = useState<RoadmapFilters>(DEFAULT_FILTERS);
   const [query, setQuery] = useState("");
   const { viewMode, setViewMode, universe, setUniverse } = usePersistedPrefs();
-  const { checked, loadedAt, toggle, resetAll } = useCheckedSession(items);
+  const { checked, loadedAt, toggle, checkIds, resetAll } = useCheckedSession(items);
+  const [lockedItem, setLockedItem] = useState<McuItem | null>(null);
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [selectedChain, setSelectedChain] = useState<CollapsedChain | null>(null);
   const [focusId, setFocusId] = useState<string | null>(null);
@@ -83,6 +90,25 @@ export function Roadmap({ items }: Props) {
       .filter((it) => it.title.toLowerCase().includes(q))
       .slice(0, 20);
   }, [items, query]);
+
+  const urgentIds = useMemo(() => getUrgentIds(items, checked), [items, checked]);
+
+  const lockedMissing = useMemo(
+    () => (lockedItem ? getMissingRequired(items, lockedItem.id, checked) : []),
+    [items, lockedItem, checked],
+  );
+
+  /** Cocher un titre verrouillé ouvre la modale de choix ; sinon bascule simple */
+  const handleToggle = useCallback(
+    (item: McuItem) => {
+      if (!checked.has(item.id) && !canCheckItem(item, checked)) {
+        setLockedItem(item);
+        return;
+      }
+      toggle(item);
+    },
+    [checked, toggle],
+  );
 
   const progress = useMemo(() => computeProgress(items, checked), [items, checked]);
 
@@ -153,6 +179,7 @@ export function Roadmap({ items }: Props) {
 
   const statusLabel = (item: McuItem) => {
     if (checked.has(item.id)) return "Vu";
+    if (urgentIds.has(item.id)) return "À voir en priorité";
     if (canCheckItem(item, checked)) return "À voir";
     return "Verrouillé";
   };
@@ -295,7 +322,8 @@ export function Roadmap({ items }: Props) {
           allItems={items}
           checked={checked}
           focusId={focusId}
-          onToggle={toggle}
+          onToggle={handleToggle}
+          urgentIds={urgentIds}
           onSelect={handleSelect}
           onResetFilters={() => setFilters(resetFilters())}
         />
@@ -305,7 +333,8 @@ export function Roadmap({ items }: Props) {
           allItems={items}
           checked={checked}
           focusId={focusId}
-          onToggle={toggle}
+          onToggle={handleToggle}
+          urgentIds={urgentIds}
           onSelect={handleSelect}
           onResetFilters={() => setFilters(resetFilters())}
         />
@@ -317,7 +346,8 @@ export function Roadmap({ items }: Props) {
               allItems={universeItems}
               checked={checked}
               focusId={selectedId ?? focusId}
-              onToggle={toggle}
+              onToggle={handleToggle}
+          urgentIds={urgentIds}
               onSelect={handleSelect}
               onResetFilters={() => setFilters(resetFilters())}
             />
@@ -334,7 +364,8 @@ export function Roadmap({ items }: Props) {
               isMobile={isMobile}
               compactLayout={universe !== "all"}
               universe={universe}
-              onToggle={toggle}
+              onToggle={handleToggle}
+          urgentIds={urgentIds}
               onSelect={handleSelect}
               onSelectChain={handleSelectChain}
               onPortalNavigate={handlePortalNavigate}
@@ -353,7 +384,8 @@ export function Roadmap({ items }: Props) {
           isMobile={isMobile}
           compactLayout={universe !== "all"}
           universe={universe}
-          onToggle={toggle}
+          onToggle={handleToggle}
+          urgentIds={urgentIds}
           onSelect={handleSelect}
           onSelectChain={handleSelectChain}
           onPortalNavigate={handlePortalNavigate}
@@ -372,7 +404,8 @@ export function Roadmap({ items }: Props) {
         chain={selectedChain}
         checked={checked}
         onClose={() => setSelectedChain(null)}
-        onToggle={toggle}
+        onToggle={handleToggle}
+          urgentIds={urgentIds}
         onSelectMember={(item) => {
           setSelectedChain(null);
           setSelectedId(item.id);
@@ -455,6 +488,20 @@ export function Roadmap({ items }: Props) {
         <Legend />
       </BottomSheet>
 
+      <LockedCheckSheet
+        item={lockedItem}
+        missing={lockedMissing}
+        onClose={() => setLockedItem(null)}
+        onCheckAll={() => {
+          if (lockedItem) checkIds([...lockedMissing.map((m) => m.id), lockedItem.id]);
+          setLockedItem(null);
+        }}
+        onCheckOnly={() => {
+          if (lockedItem) checkIds([lockedItem.id]);
+          setLockedItem(null);
+        }}
+      />
+
       <ItemDetailSheet
         item={selectedItem}
         allItems={items}
@@ -462,7 +509,8 @@ export function Roadmap({ items }: Props) {
         viewMode={viewMode}
         isMobile={isMobile}
         onClose={() => setSelectedId(null)}
-        onToggle={toggle}
+        onToggle={handleToggle}
+          urgentIds={urgentIds}
         onSelect={handleSelect}
         onSwitchView={handleSwitchView}
       />

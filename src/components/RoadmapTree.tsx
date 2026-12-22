@@ -63,6 +63,7 @@ type Props = {
   isMobile?: boolean;
   compactLayout?: boolean;
   universe?: UniverseId;
+  urgentIds?: Set<string>;
   onToggle: (item: McuItem) => void;
   onSelect?: (item: McuItem) => void;
   onSelectChain?: (chain: CollapsedChain) => void;
@@ -127,6 +128,7 @@ export function RoadmapTree({
   isMobile = false,
   compactLayout = false,
   universe = "all",
+  urgentIds,
   onToggle,
   onSelect,
   onSelectChain,
@@ -718,6 +720,11 @@ export function RoadmapTree({
                   item={node.item}
                   checked={isChecked}
                   disabled={disabled}
+                  urgent={
+                    chain
+                      ? chain.members.some((m) => urgentIds?.has(m.id))
+                      : Boolean(urgentIds?.has(node.item.id))
+                  }
                   highlighted={isHighlighted || isFocused}
                   chain={chain}
                   chainChecked={checked}

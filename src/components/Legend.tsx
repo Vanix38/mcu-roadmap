@@ -6,6 +6,7 @@ export function Legend() {
     { color: "var(--accent-emerald)", label: "Vu" },
     { color: "var(--foreground)", label: "Disponible" },
     { color: "var(--locked)", label: "Verrouillé" },
+    { color: "var(--urgent)", label: "À voir en priorité" },
     { color: "var(--merge)", label: "Convergence" },
     { color: "var(--accent-gold)", label: "Jalon essentiel", ring: true },
     { color: "var(--accent-gold)", label: "Chemin actif" },

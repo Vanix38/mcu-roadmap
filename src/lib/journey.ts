@@ -25,6 +25,7 @@ function byOrder(a: McuItem, b: McuItem) {
 export function buildJourney(
   items: readonly McuItem[],
   checked: Set<string>,
+  urgent: Set<string> = new Set(),
 ): Journey {
   const byId = new Map(items.map((item) => [item.id, item]));
   const unlocksById = new Map<string, McuItem[]>();
@@ -52,7 +53,7 @@ export function buildJourney(
 
     // Les optionnels restent hors du parcours principal tant que le nécessaire
     // n'est pas entièrement vu (ils peuvent toujours être cochés via liste/graphe).
-    if (item.optional && !requiredComplete) continue;
+    if (item.optional && !requiredComplete && !urgent.has(item.id)) continue;
 
     if (canCheckItem(item, checked)) {
       availableAll.push(item);
@@ -69,10 +70,12 @@ export function buildJourney(
     }
   }
 
-  const next = getNextAvailable(items, checked);
-  const available = next
+  const next = getNextAvailable(items, checked, urgent);
+  // Les titres « à voir en priorité » remontent en tête (tri stable : `order` conservé)
+  const available = (next
     ? availableAll.filter((item) => item.id !== next.id)
-    : availableAll;
+    : availableAll
+  ).sort((a, b) => Number(urgent.has(b.id)) - Number(urgent.has(a.id)));
 
   return { next, available, soon, done, unlocksById };
 }

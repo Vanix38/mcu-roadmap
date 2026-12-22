@@ -6,12 +6,14 @@ import { getContainerKind, getSeasonLabel } from "@/lib/mcu";
 import { canCheckItem } from "@/lib/dependency-graph";
 import { McuPoster } from "./McuPoster";
 import { StudioBadge } from "./StudioBadge";
+import { UrgentBadge } from "./UrgentBadge";
 
 type Props = {
   items: McuItem[];
   allItems: McuItem[];
   checked: Set<string>;
   focusId: string | null;
+  urgentIds: Set<string>;
   onToggle: (item: McuItem) => void;
   onSelect: (item: McuItem) => void;
   onResetFilters?: () => void;
@@ -49,6 +51,7 @@ export function RoadmapList({
   allItems,
   checked,
   focusId,
+  urgentIds,
   onToggle,
   onSelect,
   onResetFilters,
@@ -123,6 +126,7 @@ export function RoadmapList({
           {group.items.map((item) => {
             const isChecked = checked.has(item.id);
             const locked = !isChecked && !canCheckItem(item, checked);
+            const urgent = urgentIds.has(item.id);
             const season = getSeasonLabel(item);
             const kind = getContainerKind(item);
             const year = item.releaseDate.slice(0, 4);
@@ -142,6 +146,7 @@ export function RoadmapList({
                   "list-row",
                   isChecked ? "list-item--checked" : "",
                   locked ? "list-item--locked" : "",
+                  urgent ? "list-item--urgent" : "",
                 ].join(" ")}
                 style={{
                   display: "flex",
@@ -154,7 +159,9 @@ export function RoadmapList({
                   borderLeftColor:
                     kind === "anim"
                       ? "color-mix(in srgb, var(--muted) 65%, var(--accent-gold))"
-                      : isChecked
+                      : urgent
+                        ? "var(--urgent)"
+                        : isChecked
                         ? "var(--accent-emerald)"
                         : "var(--edge)",
                 }}
@@ -184,6 +191,7 @@ export function RoadmapList({
                       {season ? <span>{season}</span> : null}
                       {locked ? <span aria-hidden="true">🔒</span> : null}
                     </div>
+                    {urgent ? <UrgentBadge /> : null}
                     {missingPrereqs.length > 0 ? (
                       <div className="list-prereqs">
                         <span className="text-[0.65rem] text-[var(--muted)]">
@@ -221,7 +229,6 @@ export function RoadmapList({
                     "list-check",
                     isChecked ? "list-check--done" : "",
                   ].join(" ")}
-                  disabled={locked}
                   onClick={() => onToggle(item)}
                   aria-label={
                     isChecked

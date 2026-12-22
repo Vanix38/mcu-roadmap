@@ -6,12 +6,14 @@ import { STUDIO_LABELS, getSeasonLabel } from "@/lib/mcu";
 import { buildJourney } from "@/lib/journey";
 import { McuPoster } from "./McuPoster";
 import { StudioBadge } from "./StudioBadge";
+import { UrgentBadge } from "./UrgentBadge";
 
 type Props = {
   items: McuItem[];
   allItems: McuItem[];
   checked: Set<string>;
   focusId: string | null;
+  urgentIds: Set<string>;
   onToggle: (item: McuItem) => void;
   onSelect: (item: McuItem) => void;
   onResetFilters?: () => void;
@@ -21,12 +23,14 @@ function JourneyCard({
   item,
   unlocks,
   soonMissing,
+  urgent,
   onToggle,
   onSelect,
 }: {
   item: McuItem;
   unlocks: McuItem[];
   soonMissing?: McuItem[];
+  urgent: boolean;
   onToggle: (item: McuItem) => void;
   onSelect: (item: McuItem) => void;
 }) {
@@ -36,7 +40,11 @@ function JourneyCard({
 
   return (
     <article
-      className={["journey-card", isSoon ? "journey-card--soon" : ""].join(" ")}
+      className={[
+        "journey-card",
+        isSoon ? "journey-card--soon" : "",
+        urgent ? "journey-card--urgent" : "",
+      ].join(" ")}
     >
       <button
         type="button"
@@ -59,6 +67,7 @@ function JourneyCard({
           <StudioBadge studio={item.studio} compact />
           {season ? <span>{season}</span> : null}
         </div>
+        {urgent ? <UrgentBadge /> : null}
         {isSoon && soonMissing ? (
           <div className="journey-card-missing">
             <span className="text-[0.65rem] text-[var(--muted)]">Manque :</span>
@@ -78,16 +87,14 @@ function JourneyCard({
             Débloque {unlocks.length}
           </p>
         ) : null}
-        {!isSoon ? (
-          <button
-            type="button"
-            className="journey-card-btn"
-            onClick={() => onToggle(item)}
-            aria-label={`Marquer ${item.title} comme vu`}
-          >
-            Vu
-          </button>
-        ) : null}
+        <button
+          type="button"
+          className="journey-card-btn"
+          onClick={() => onToggle(item)}
+          aria-label={`Marquer ${item.title} comme vu`}
+        >
+          Vu
+        </button>
       </div>
     </article>
   );
@@ -98,11 +105,15 @@ export function RoadmapJourney({
   allItems,
   checked,
   focusId,
+  urgentIds,
   onToggle,
   onSelect,
   onResetFilters,
 }: Props) {
-  const journey = useMemo(() => buildJourney(items, checked), [items, checked]);
+  const journey = useMemo(
+    () => buildJourney(items, checked, urgentIds),
+    [items, checked, urgentIds],
+  );
   const unlocksFromAll = useMemo(() => {
     const map = new Map<string, McuItem[]>();
     for (const item of allItems) {
@@ -180,7 +191,13 @@ export function RoadmapJourney({
           ref={(el) => setItemRef(journey.next!.id, el)}
           aria-labelledby="journey-next-title"
         >
-          <p className="journey-hero-label">Prochain à voir</p>
+          {urgentIds.has(journey.next.id) ? (
+            <p className="journey-hero-label journey-hero-label--urgent">
+              <UrgentBadge /> requis d&apos;un titre déjà vu
+            </p>
+          ) : (
+            <p className="journey-hero-label">Prochain à voir</p>
+          )}
           <div className="journey-hero-content">
             <button
               type="button"
@@ -256,6 +273,7 @@ export function RoadmapJourney({
                 <JourneyCard
                   item={item}
                   unlocks={unlocksFromAll.get(item.id) ?? []}
+                  urgent={urgentIds.has(item.id)}
                   onToggle={onToggle}
                   onSelect={onSelect}
                 />
@@ -278,6 +296,7 @@ export function RoadmapJourney({
                   item={item}
                   unlocks={[]}
                   soonMissing={missing}
+                  urgent={urgentIds.has(item.id)}
                   onToggle={onToggle}
                   onSelect={onSelect}
                 />

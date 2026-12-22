@@ -54,6 +54,11 @@ export function useCheckedSession(items: readonly McuItem[]) {
     });
   }
 
+  /** Coche sans vérifier les prérequis (choix explicite via la modale) */
+  function checkIds(ids: readonly string[]) {
+    setChecked((prev) => new Set([...prev, ...ids]));
+  }
+
   function resetAll() {
     if (!window.confirm("Tout décocher et effacer la session ?")) return;
     setChecked(new Set());
@@ -61,5 +66,5 @@ export function useCheckedSession(items: readonly McuItem[]) {
     setLoadedAt(null);
   }
 
-  return { checked, loadedAt, toggle, resetAll };
+  return { checked, loadedAt, toggle, checkIds, resetAll };
 }

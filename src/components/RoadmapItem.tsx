@@ -20,11 +20,14 @@ import type { UniverseId, UniversePortal } from "@/lib/universe";
 import { useIsTouch } from "@/lib/use-media-query";
 import { McuPoster } from "./McuPoster";
 import { StudioBadge } from "./StudioBadge";
+import { UrgentBadge } from "./UrgentBadge";
 
 type Props = {
   item: McuItem;
   checked: boolean;
   disabled: boolean;
+  /** Prérequis d'un titre déjà coché : à voir en priorité */
+  urgent?: boolean;
   highlighted?: boolean;
   chain?: CollapsedChain | null;
   chainChecked?: Set<string>;
@@ -75,6 +78,7 @@ export function RoadmapItem({
   item,
   checked,
   disabled,
+  urgent = false,
   highlighted = false,
   chain = null,
   chainChecked,
@@ -116,6 +120,7 @@ export function RoadmapItem({
     checked ? "node-card--checked" : "",
     isAvailable ? "node-card--available" : "",
     isLocked ? "node-card--locked" : "",
+    urgent && !checked ? "node-card--urgent" : "",
     displayItem.track === "merge" ? "node-card--merge" : "",
     highlighted ? "node-card--highlight" : "",
   ].join(" ");
@@ -146,6 +151,7 @@ export function RoadmapItem({
           Opt.
         </span>
       ) : null}
+      {urgent && !checked ? <UrgentBadge compact /> : null}
       {isLocked && lod !== "low" ? (
         <span className="node-lock" aria-hidden="true">
           🔒
@@ -172,6 +178,7 @@ export function RoadmapItem({
         checked ? "node-dot--checked" : "",
         isAvailable ? "node-dot--available" : "",
         isLocked ? "node-dot--locked" : "",
+        urgent && !checked ? "node-dot--urgent" : "",
         isChain ? "node-dot--stack" : "",
       ].join(" ")}
       style={{ background: TRACK_EDGE_COLORS[displayItem.track] }}
@@ -237,7 +244,6 @@ export function RoadmapItem({
         <input
           type="checkbox"
           checked={checked}
-          disabled={isLocked}
           onChange={onToggle}
           className="node-check"
           aria-label={`Marquer ${item.title} comme vu`}

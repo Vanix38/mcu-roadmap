@@ -2,16 +2,18 @@
 
 import { useMemo } from "react";
 import type { McuItem } from "@/lib/mcu";
-import { STUDIO_LABELS, TRACK_LABELS } from "@/lib/mcu";
+import { formatRuntime, STUDIO_LABELS, TRACK_LABELS } from "@/lib/mcu";
 import { canCheckItem, getDescendantIds } from "@/lib/dependency-graph";
 import type { ViewMode } from "@/lib/view-mode";
 import { BottomSheet } from "./BottomSheet";
 import { McuPoster } from "./McuPoster";
+import { UrgentBadge } from "./UrgentBadge";
 
 type Props = {
   item: McuItem | null;
   allItems: McuItem[];
   checked: Set<string>;
+  urgentIds: Set<string>;
   viewMode: ViewMode;
   isMobile: boolean;
   onClose: () => void;
@@ -24,6 +26,7 @@ export function ItemDetailSheet({
   item,
   allItems,
   checked,
+  urgentIds,
   viewMode,
   isMobile,
   onClose,
@@ -80,14 +83,26 @@ export function ItemDetailSheet({
         </div>
         <div className="detail-info">
           <h3 className="detail-title">{item.title}</h3>
+          {urgentIds.has(item.id) ? <UrgentBadge /> : null}
           <p className="detail-meta">
             {dateLabel}
             <br />
             {item.phase} · {TRACK_LABELS[item.track]}
             <br />
             {STUDIO_LABELS[item.studio]}
-            {item.runtimeMin ? ` · ${item.runtimeMin} min` : ""}
+            {item.runtimeMin ? ` · ${formatRuntime(item.runtimeMin)}` : ""}
           </p>
+          {item.rtPath ? (
+            <a
+              className="detail-rt"
+              href={`https://www.rottentomatoes.com/${item.rtPath}`}
+              target="_blank"
+              rel="noreferrer"
+            >
+              Rotten Tomatoes · Critiques {item.rtCritics ?? "–"} % · Public{" "}
+              {item.rtAudience ?? "–"} %
+            </a>
+          ) : null}
         </div>
       </div>
 
@@ -206,14 +221,13 @@ export function ItemDetailSheet({
         <button
           type="button"
           className="detail-btn detail-btn--primary"
-          disabled={locked}
           onClick={() => onToggle(item)}
         >
           {toggleLabel}
         </button>
         {locked ? (
           <p className="detail-hint">
-            Vérifiez d&apos;abord les prérequis pour débloquer cet élément.
+            Prérequis non vus : tu pourras choisir de les cocher aussi.
           </p>
         ) : null}
 

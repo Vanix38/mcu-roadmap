@@ -17,14 +17,62 @@ export function allRequiredDone(
 }
 
 /**
+ * Prérequis obligatoires (directs ou transitifs) de `id` pas encore vus,
+ * triés par `order` — ce qu'il faut cocher pour « débloquer » `id`.
+ */
+export function getMissingRequired(
+  items: readonly McuItem[],
+  id: string,
+  checked: Set<string>,
+): McuItem[] {
+  const byId = new Map(items.map((item) => [item.id, item]));
+  return [...getAncestorIds(items, id)]
+    .filter((ancestorId) => !checked.has(ancestorId))
+    .map((ancestorId) => byId.get(ancestorId))
+    .filter((item): item is McuItem => Boolean(item))
+    .sort((a, b) => a.order - b.order);
+}
+
+/**
+ * « À voir en priorité » : titres non vus qui sont des prérequis d'un titre
+ * déjà coché (coché en sautant ses requis). Déduit de `checked`, rien à stocker.
+ */
+export function getUrgentIds(
+  items: readonly McuItem[],
+  checked: Set<string>,
+): Set<string> {
+  const byId = new Map(items.map((item) => [item.id, item]));
+  const urgent = new Set<string>();
+  const queue: string[] = [];
+  for (const id of checked) {
+    for (const depId of byId.get(id)?.dependsOn ?? []) {
+      if (!checked.has(depId)) queue.push(depId);
+    }
+  }
+  while (queue.length > 0) {
+    const id = queue.pop()!;
+    if (urgent.has(id) || checked.has(id)) continue;
+    urgent.add(id);
+    queue.push(...(byId.get(id)?.dependsOn ?? []));
+  }
+  return urgent;
+}
+
+/**
  * Premier item non vu dont les prérequis sont tous cochés, trié par `order`.
- * Les contenus optionnels ne sont proposés qu'une fois tout le nécessaire vu.
+ * Les titres « à voir en priorité » passent devant ; les contenus optionnels
+ * ne sont proposés qu'une fois tout le nécessaire vu.
  */
 export function getNextAvailable(
   items: readonly McuItem[],
   checked: Set<string>,
+  urgent: Set<string> = getUrgentIds(items, checked),
 ): McuItem | null {
   const sorted = [...items].sort((a, b) => a.order - b.order);
+  const nextUrgent = sorted.find(
+    (item) => urgent.has(item.id) && isAvailable(item, checked),
+  );
+  if (nextUrgent) return nextUrgent;
   const nextRequired = sorted.find(
     (item) => !item.optional && isAvailable(item, checked),
   );
