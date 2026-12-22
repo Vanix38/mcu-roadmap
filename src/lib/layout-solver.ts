@@ -4,7 +4,7 @@ import { MOVIE_CHAIN_WHITELIST, seriesBaseTitle } from "./mcu";
 export type GridPos = { row: number; col: number };
 
 /** Incrémenter quand la logique de grille change — force recentrage du graphe */
-export const LAYOUT_REVISION = "2026-12-22-bands-dense-cols";
+export const LAYOUT_REVISION = "2026-12-22-bands-optimized";
 
 /** Première année de la grille : col 1 = 2000 */
 export const GRID_BASE_YEAR = 2000;
@@ -55,21 +55,19 @@ export const TRACK_ROW_ORDER: readonly McuTrack[] = [
  * liens entre pistes voisines plus courts. Les couleurs de piste restent sur les cartes.
  */
 export const TRACK_BANDS: readonly { label: string; tracks: readonly McuTrack[] }[] = [
-  { label: "Animation & jeunes héros", tracks: ["young-heroes", "spiderverse", "animation"] },
+  // Ordre des bandes et des pistes généré par `npx tsx scripts/optimize-band-order.ts`
+  { label: "Animation & jeunes héros", tracks: ["spiderverse", "young-heroes", "animation"] },
   {
     label: "Avengers",
-    tracks: ["hulk", "guardians", "iron", "antman", "thor", "wakanda", "cosmic", "merge", "cap"],
+    tracks: ["iron", "guardians", "hulk", "antman", "thor", "wakanda", "cosmic", "merge", "cap"],
   },
   {
     label: "Séries, magie & Loki",
-    tracks: ["shield", "agent-carter", "series-misc", "mystic", "falcon", "misc", "magic", "loki"],
+    tracks: ["series-misc", "magic", "agent-carter", "mystic", "falcon", "misc", "shield", "loki"],
   },
-  {
-    label: "Spider-Man",
-    tracks: ["spidey", "raimi", "amazing", "venom", "spider-misc"],
-  },
-  { label: "Mutants", tracks: ["xmen", "wolverine", "deadpool"] },
+  { label: "Spider-Man", tracks: ["spidey", "raimi", "amazing", "venom", "spider-misc"] },
   { label: "4 Fantastiques, Blade & Ghost Rider", tracks: ["fantastic", "blade", "ghost-rider"] },
+  { label: "Mutants", tracks: ["wolverine", "deadpool", "xmen"] },
   { label: "Street level", tracks: ["street"] },
 ];
 

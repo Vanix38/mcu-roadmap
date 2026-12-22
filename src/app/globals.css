@@ -2767,3 +2767,450 @@ body::before {
 .track-labels-item {
   max-width: 12rem;
 }
+
+/* ---- Fiche : mini-graphe requis → titre → débloque ---- */
+
+.mini-graph {
+  --mini-gap: 0.75rem;
+  --mini-line: color-mix(in srgb, var(--accent-gold) 55%, var(--edge));
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  column-gap: calc(var(--mini-gap) * 2);
+  row-gap: 0.4rem;
+  align-items: center;
+}
+
+.mini-col-title {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.mini-col-title--right {
+  text-align: right;
+}
+
+.mini-col {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+/* Bus vertical reliant le premier et le dernier voisin */
+.mini-col:has(.mini-node:nth-of-type(2))::after {
+  content: "";
+  position: absolute;
+  top: 1.625rem;
+  bottom: 1.625rem;
+  border-left: 2px solid var(--mini-line);
+}
+
+.mini-col--left::after {
+  right: calc(var(--mini-gap) * -1);
+}
+
+.mini-col--right::after {
+  left: calc(var(--mini-gap) * -1);
+}
+
+.mini-node,
+.mini-more {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  height: 3.25rem;
+  padding: 0.25rem 0.4rem 0.25rem 0.25rem;
+  border: 1px solid var(--edge);
+  border-radius: 0.5rem;
+  background: var(--surface);
+  text-align: left;
+}
+
+.mini-node:hover,
+.mini-node:focus-visible,
+.mini-more:hover,
+.mini-more:focus-visible {
+  border-color: var(--accent-gold);
+  outline: none;
+}
+
+/* Raccord horizontal de chaque voisin vers le bus */
+.mini-node::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: var(--mini-gap);
+  border-top: 2px solid var(--mini-line);
+}
+
+.mini-col--left .mini-node::after {
+  left: 100%;
+}
+
+.mini-col--right .mini-node::after {
+  right: 100%;
+}
+
+.mini-node--optional {
+  border-style: dashed;
+}
+
+.mini-node--optional::after {
+  border-top-style: dashed;
+}
+
+.mini-node--done {
+  border-color: color-mix(in srgb, var(--accent-emerald) 60%, transparent);
+}
+
+.mini-node--urgent {
+  border-color: var(--urgent);
+}
+
+.mini-node-poster {
+  flex-shrink: 0;
+  width: 1.8rem;
+  height: 2.7rem;
+  overflow: hidden;
+  border-radius: 0.25rem;
+}
+
+.mini-node-poster .title-img,
+.mini-node-poster .title-fallback {
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border-radius: 0.25rem;
+  font-size: 0.4rem;
+}
+
+.mini-node-text {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+}
+
+.mini-node-title {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  font-size: 0.7rem;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--foreground);
+}
+
+.mini-node-meta {
+  font-size: 0.6rem;
+  color: var(--muted);
+}
+
+.mini-more {
+  justify-content: center;
+  border-style: dashed;
+  font-size: 0.7rem;
+  color: var(--muted);
+}
+
+.mini-empty {
+  margin: 0;
+  font-size: 0.7rem;
+  color: var(--muted);
+  text-align: center;
+}
+
+.mini-center {
+  position: relative;
+  display: flex;
+  width: 5.5rem;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+/* Raccords du titre central vers les deux bus */
+.mini-center::before,
+.mini-center::after {
+  content: "";
+  position: absolute;
+  top: 2.6rem;
+  width: var(--mini-gap);
+  border-top: 2px solid var(--mini-line);
+}
+
+.mini-center::before {
+  right: 100%;
+}
+
+.mini-center::after {
+  left: 100%;
+}
+
+.mini-graph--no-left .mini-center::before,
+.mini-graph--no-right .mini-center::after {
+  display: none;
+}
+
+.mini-center-poster {
+  width: 3.5rem;
+  height: 5.25rem;
+  overflow: hidden;
+  border-radius: 0.4rem;
+  outline: 2px solid var(--accent-gold);
+}
+
+.mini-center-poster .title-img,
+.mini-center-poster .title-fallback {
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  font-size: 0.5rem;
+}
+
+.mini-center-title {
+  font-size: 0.7rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+}
+
+/* Alignement : le bloc central = l'affiche seule, ses raccords tombent au milieu de la rangée */
+.mini-graph {
+  padding-bottom: 2.4rem;
+}
+
+.mini-center::before,
+.mini-center::after {
+  top: 50%;
+}
+
+.mini-center-title {
+  position: absolute;
+  top: calc(100% + 0.3rem);
+  width: 7.5rem;
+}
+
+/* ---- Mobile : frise verticale par bande ---- */
+
+.bands-scroll {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  padding-bottom: 1.5rem;
+}
+
+.bands-jump {
+  position: sticky;
+  top: 0;
+  z-index: 6;
+  display: flex;
+  gap: 0.4rem;
+  overflow-x: auto;
+  padding: 0.5rem 0.75rem;
+  border-bottom: 1px solid var(--edge);
+  background: rgba(13, 20, 36, 0.96);
+  scrollbar-width: none;
+}
+
+.bands-jump-chip {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.3rem 0.65rem;
+  border: 1px solid var(--edge);
+  border-radius: 9999px;
+  background: var(--surface);
+  font-size: 0.7rem;
+  color: var(--foreground);
+  white-space: nowrap;
+}
+
+.bands-jump-chip strong {
+  color: var(--accent-gold);
+}
+
+.bands-section {
+  scroll-margin-top: 2.75rem;
+  padding: 0 0.75rem;
+}
+
+.bands-title {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin: 1rem 0 0.5rem;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.bands-title span {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+/* Colonne année | point sur la frise | carte */
+.bands-timeline {
+  position: relative;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.bands-timeline::before {
+  content: "";
+  position: absolute;
+  top: 0.5rem;
+  bottom: 0.5rem;
+  left: 2.85rem;
+  border-left: 2px solid var(--edge);
+}
+
+.bands-entry {
+  display: grid;
+  grid-template-columns: 2.4rem 0.9rem minmax(0, 1fr);
+  column-gap: 0.45rem;
+  align-items: center;
+  padding: 0.3rem 0;
+  scroll-margin-top: 3rem;
+}
+
+.bands-year {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--muted);
+  text-align: right;
+}
+
+.bands-dot {
+  position: relative;
+  z-index: 1;
+  justify-self: center;
+  width: 0.75rem;
+  height: 0.75rem;
+  border: 2px solid var(--edge);
+  border-radius: 9999px;
+  background: var(--bg, #070b14);
+}
+
+.bands-entry--done .bands-dot {
+  border-color: var(--accent-emerald);
+  background: var(--accent-emerald);
+}
+
+.bands-entry--open .bands-dot {
+  border-color: var(--accent-gold);
+}
+
+.bands-entry--urgent .bands-dot {
+  border-color: var(--urgent);
+  background: var(--urgent);
+}
+
+.bands-card {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-width: 0;
+  padding: 0.35rem;
+  border: 1px solid var(--edge);
+  border-radius: 0.6rem;
+  background: var(--surface);
+}
+
+.bands-entry--locked .bands-card {
+  opacity: 0.7;
+}
+
+.bands-entry--urgent .bands-card {
+  border-color: var(--urgent);
+}
+
+.bands-entry--flash .bands-card {
+  outline: 2px solid var(--accent-gold);
+}
+
+.bands-card-main {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  align-items: center;
+  gap: 0.55rem;
+  text-align: left;
+}
+
+.bands-poster {
+  flex-shrink: 0;
+  width: 2.6rem;
+  height: 3.9rem;
+  overflow: hidden;
+  border-radius: 0.3rem;
+}
+
+.bands-poster .title-img,
+.bands-poster .title-fallback {
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border-radius: 0.3rem;
+  font-size: 0.45rem;
+}
+
+.bands-text {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.bands-card-title {
+  font-size: 0.82rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--foreground);
+}
+
+.bands-meta,
+.bands-requires {
+  font-size: 0.65rem;
+  color: var(--muted);
+}
+
+.bands-track {
+  font-weight: 700;
+}
+
+.bands-requires {
+  font-style: italic;
+}
+
+.bands-check {
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border: 1px solid var(--edge);
+  border-radius: 0.5rem;
+  font-size: 0.95rem;
+  color: var(--accent-emerald);
+}
+
+.bands-check--done {
+  border-color: var(--accent-emerald);
+  background: color-mix(in srgb, var(--accent-emerald) 15%, transparent);
+}
+
+.bands-check:focus-visible,
+.bands-card-main:focus-visible,
+.bands-jump-chip:focus-visible {
+  outline: 2px solid var(--accent-gold);
+  outline-offset: 2px;
+}

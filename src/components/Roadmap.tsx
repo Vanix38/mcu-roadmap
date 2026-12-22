@@ -35,6 +35,7 @@ import { Legend } from "./Legend";
 import { MobileActionBar } from "./MobileActionBar";
 import { RoadmapJourney } from "./RoadmapJourney";
 import { RoadmapList } from "./RoadmapList";
+import { RoadmapBands } from "./RoadmapBands";
 import { RoadmapTree } from "./RoadmapTree";
 import { StackDetailSheet } from "./StackDetailSheet";
 import { UniverseSwitcher } from "./UniverseSwitcher";
@@ -49,6 +50,8 @@ export function Roadmap({ items }: Props) {
   const [filters, setFilters] = useState<RoadmapFilters>(DEFAULT_FILTERS);
   const [query, setQuery] = useState("");
   const [listSort, setListSort] = useState<ListSort>("order");
+  /** Mobile, vue Graphe : frise par bande (défaut) ou graphe complet */
+  const [mobileGraph, setMobileGraph] = useState<"bands" | "graph">("bands");
   const { viewMode, setViewMode, universe, setUniverse } = usePersistedPrefs();
   const { checked, loadedAt, toggle, checkIds, restore, resetAll } = useCheckedSession(items);
   /** Dernière action groupée, annulable via le toast */
@@ -364,7 +367,30 @@ export function Roadmap({ items }: Props) {
               <div className="mt-3 flex flex-col gap-2">
                 <ViewSwitcher value={viewMode} onChange={handleViewMode} />
                 {viewMode === "graph" ? (
-                  <UniverseSwitcher value={universe} onChange={handleUniverse} />
+                  <>
+                    <UniverseSwitcher value={universe} onChange={handleUniverse} />
+                    <div className="segmented" role="group" aria-label="Affichage du graphe">
+                      {(
+                        [
+                          ["bands", "Frise"],
+                          ["graph", "Graphe complet"],
+                        ] as const
+                      ).map(([mode, label]) => (
+                        <button
+                          key={mode}
+                          type="button"
+                          className={[
+                            "segmented-btn",
+                            mobileGraph === mode ? "segmented-btn--active" : "",
+                          ].join(" ")}
+                          aria-pressed={mobileGraph === mode}
+                          onClick={() => setMobileGraph(mode)}
+                        >
+                          {label}
+                        </button>
+                      ))}
+                    </div>
+                  </>
                 ) : null}
               </div>
             ) : null}
@@ -521,6 +547,17 @@ export function Roadmap({ items }: Props) {
             />
           </main>
         </div>
+      ) : mobileGraph === "bands" ? (
+        <RoadmapBands
+          items={filteredGraph}
+          allItems={items}
+          checked={checked}
+          urgentIds={urgentIds}
+          focusId={focusId}
+          focusNonce={focusNonce}
+          onToggle={handleToggle}
+          onSelect={handleSelect}
+        />
       ) : (
         <RoadmapTree
           allItems={universeItems}
