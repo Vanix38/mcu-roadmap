@@ -407,6 +407,10 @@
     "ext": "webp",
     "thumb": true
   },
+  "x-men-97-s3-2027": {
+    "ext": "webp",
+    "thumb": true
+  },
   "venom-2018": {
     "ext": "webp",
     "thumb": true
@@ -656,6 +660,22 @@
     "thumb": true
   },
   "x-men-tas-s5-1996": {
+    "ext": "webp",
+    "thumb": true
+  },
+  "hit-monkey-s1-2021": {
+    "ext": "webp",
+    "thumb": true
+  },
+  "hit-monkey-s2-2024": {
+    "ext": "webp",
+    "thumb": true
+  },
+  "moon-girl-s1-2023": {
+    "ext": "webp",
+    "thumb": true
+  },
+  "moon-girl-s2-2024": {
     "ext": "webp",
     "thumb": true
   }
