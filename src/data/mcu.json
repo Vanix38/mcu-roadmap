@@ -9,7 +9,8 @@
     "track": "iron",
     "studio": "marvel",
     "format": "live",
-    "dependsOn": []
+    "dependsOn": [],
+    "synopsis": "Tony Stark , un génie, playboy, philanthrope, milliardaire qui est en déplacement en Afghanistan afin de présenter sa dernière création, le missile Jéricho, est enlevé par des terroristes de l'organisation «Les Dix Anneaux». Gravement blessé lors de l'attaque, il survit grâce à l'aide d'un scientifique, le D Ho Yinsen, qui lui greffe à la poitrine un électroaimant alimenté par une batterie de voiture afin d’empêcher des éclats d’obus d’atteindre son cœur. Ne cédant pas aux menaces des terroristes qui veulent lui faire reproduire son missile, il fabrique, à la place et en secret, un réacteur ARK miniaturisé pour remplacer la batterie de voiture, et une armure primaire."
   },
   {
     "id": "the-incredible-hulk-2008",
@@ -21,7 +22,8 @@
     "track": "hulk",
     "studio": "marvel",
     "format": "live",
-    "dependsOn": []
+    "dependsOn": [],
+    "synopsis": "Caché dans la favela de Rocinha au Brésil , Bruce Banner tente de percer le secret du mal qui l'afflige. À chaque fois que son pouls grimpe en flèche, en raison du stress ou de la colère, ce scientifique réputé, exposé il y a cinq ans à une forte dose de rayons gamma , se transforme en géant vert invincible, impulsif et parfois même meurtrier. Banner vient toutefois d'être retrouvé par le lieutenant général Thaddeus « Thunderbolt » Ross , qui veut extraire l'information de son sang (les données biochimiques ) pour ensuite la disséquer et la dupliquer afin d'en faire une arme."
   },
   {
     "id": "iron-man-2-2010",
@@ -35,7 +37,8 @@
     "format": "live",
     "dependsOn": [
       "iron-man-2008"
-    ]
+    ],
+    "synopsis": "Au moment où Tony Stark révèle au monde qu'il est Iron Man , à Moscou , Anton Vanko meurt dans la misère. Son fils Ivan décide alors de se venger de la famille Stark et jure de faire tomber Tony aussi bas que sa propre famille est tombée à cause d' Howard Stark . En effet, Ivan tombe sur les plans du réacteur ARK (dont la réplique miniature occupe actuellement le torse de Tony) avec les noms d'Anton Vanko et d'Howard Stark inscrits en dessous. Anton était un physicien soviétique qui passa à l' Ouest en 1963 et devint un associé d'Howard. Ensemble, ils inventèrent le réacteur ARK, mais Anton fut accusé d'espionnage et expulsé des États-Unis en 1967 ."
   },
   {
     "id": "thor-2011",
@@ -47,7 +50,8 @@
     "track": "thor",
     "studio": "marvel",
     "format": "live",
-    "dependsOn": []
+    "dependsOn": [],
+    "synopsis": "En 965 , les Géants des Glaces et leur roi Laufey lancèrent une invasion de la Terre à Tønsberg en Norvège . Ils menacèrent de plonger la Terre dans une nouvelle ère glaciaire grâce au Coffre des Anciens Hivers, la source de leur pouvoir. Mais Odin , roi d' Asgard , arriva avec son armée pour les combattre. Durant la bataille, Laufey éborgna l'œil droit d'Odin. L'armée d'Asgard repoussa les Géants des Glaces jusqu'à leur monde : Jötunheim . Les pertes furent lourdes, mais Odin parvint à battre Laufey et s'empara du Coffre. Au terme de cette dernière grande guerre, Odin et son armée retournèrent à Asgard."
   },
   {
     "id": "captain-america-the-first-avenger-2011",
@@ -59,7 +63,8 @@
     "track": "cap",
     "studio": "marvel",
     "format": "live",
-    "dependsOn": []
+    "dependsOn": [],
+    "synopsis": "En 2011 , une équipe découvre dans l' Arctique l'épave d'une aile volante . À l'intérieur, elle trouve un objet circulaire avec un motif rouge, blanc et bleu. En mars 1942 , en pleine Seconde Guerre mondiale , Johann Schmidt , chef d' HYDRA , l'unité scientifique secrète du Troisième Reich , envahit avec ses troupes la ville de Tønsberg en Norvège pour s'emparer du Cube cosmique , qui était le joyau le plus précieux du trésor d' Odin . Dans le New Jersey , en juin 1943 , Steve Rogers tente désespérément de s'engager dans l' US Army , mais sa demande est rejetée à cause de ses nombreux problèmes physiques et de santé : il est un être petit et frêle."
   },
   {
     "id": "the-consultant-2011",
@@ -76,7 +81,8 @@
       "iron-man-2-2010"
     ],
     "optional": true,
-    "runtimeMin": 4
+    "runtimeMin": 4,
+    "synopsis": "Agents Phil Coulson and Jasper Sitwell conspire to keep Emil Blonsky out of the Avengers Initiative."
   },
   {
     "id": "a-funny-thing-happened-2011",
@@ -92,7 +98,8 @@
       "iron-man-2-2010"
     ],
     "optional": true,
-    "runtimeMin": 4
+    "runtimeMin": 4,
+    "synopsis": "Phil Coulson stops a gas station robbery on his way to New Mexico."
   },
   {
     "id": "the-avengers-2012",
@@ -112,7 +119,8 @@
     ],
     "dependsOnOptional": [
       "the-consultant-2011"
-    ]
+    ],
+    "synopsis": "Un an après avoir été exilé d' Asgard , Loki , le frère de Thor , s’allie avec « l'Autre », le chef d'une race extraterrestre : les Chitauri . L'Autre souhaite s'emparer du Tesseract , qui est actuellement sur Terre. Avec l'aide de l'armée des Chitauri, Loki pourra prendre le contrôle de cette planète en échange du Tesseract. Loki se voit confier un sceptre qui l'aidera dans sa mission. Sur Terre, dans le désert des Mojaves , Nick Fury arrive dans un centre de recherche du SHIELD et de la NASA , le Centre de Mission Conjoint d'Énergie Noire, lors d'une évacuation. L'équipe du D Erik Selvig travaille sur le Tesseract."
   },
   {
     "id": "item-47-2012",
@@ -128,7 +136,8 @@
       "the-avengers-2012"
     ],
     "optional": true,
-    "runtimeMin": 12
+    "runtimeMin": 12,
+    "synopsis": "A couple find a Chitauri Gun after the Battle of New York and proceed to make some very negative decisions with it."
   },
   {
     "id": "iron-man-3-2013",
@@ -142,7 +151,8 @@
     "format": "live",
     "dependsOn": [
       "the-avengers-2012"
-    ]
+    ],
+    "synopsis": "Armure d'Iron Man exposée au Comic-Con 2008. Tony Stark se remémore le réveillon du nouvel an 2000 à Berne . Il y évite avec arrogance le scientifique Aldrich Killian pour passer la nuit avec la chercheuse Maya Hansen. Killian aurait voulu qu'il travaille avec lui pour développer son entreprise, Advanced Idea Mechanics ( AIM ). Hansen lui révèle le projet sur lequel elle travaille, Extremis, un gène d’auto-régénération. Cependant, le gène est instable et la plante soumise à Extremis explose. En décembre 2012 , après la bataille contre les Chitauri , dans sa Villa, à Malibu , Stark s'est mis à construire avec obsession de nombreuses armures durant ses nuits d'insomnie."
   },
   {
     "id": "agent-carter-one-shot-2013",
@@ -158,7 +168,8 @@
       "captain-america-the-first-avenger-2011"
     ],
     "optional": true,
-    "runtimeMin": 15
+    "runtimeMin": 15,
+    "synopsis": "After World War II, Agent Peggy Carter battles sexism within the Strategic Scientific Reserve."
   },
   {
     "id": "thor-the-dark-world-2013",
@@ -172,7 +183,8 @@
     "format": "live",
     "dependsOn": [
       "the-avengers-2012"
-    ]
+    ],
+    "synopsis": "Bien avant la naissance de la lumière, il y avait les ténèbres. Et de ces ténèbres naquirent les Elfes noirs . Il y a cinq mille ans, Malekith , le chef des Elfes noirs, voulut que l' Univers retombe à jamais dans la nuit éternelle grâce au pouvoir de l' Éther , une force antique ayant une forme fluide. L'armée d' Asgard , sous le commandement du roi Bor , le père d' Odin , affronta les Elfes noirs dans leur monde : Svartalfheim (plus souvent appelé le « Monde des ténèbres »). Tandis que la Convergence (un événement cosmique qui se produit environ tous les cinq mille ans) alignait les Neuf royaumes dans les cieux, Malekith put enfin déchainer le pouvoir de l'Éther."
   },
   {
     "id": "all-hail-the-king-2014",
@@ -188,7 +200,8 @@
       "iron-man-3-2013"
     ],
     "optional": true,
-    "runtimeMin": 14
+    "runtimeMin": 14,
+    "synopsis": "After the events of Iron Man 3, Trevor Slattery is an infamous icon. He's also locked up in a high-security prison. Luckily, his newfound profile has brought him celebrity and protection on the inside – and the actor has gladly agreed to an in-depth profile with a documentary filmmaker."
   },
   {
     "id": "captain-america-the-winter-soldier-2014",
@@ -202,7 +215,8 @@
     "format": "live",
     "dependsOn": [
       "the-avengers-2012"
-    ]
+    ],
+    "synopsis": "Pendant son jogging, Steve Rogers rencontre Sam Wilson , un ancien militaire qui occupe un poste administratif et aide les vétérans à se réintégrer. Alors qu'ils sympathisent, Natasha Romanoff arrive et emmène Steve en mission : ils doivent se rendre dans l' océan Indien pour sauver les otages d'une plateforme mobile de lancement satellite du SHIELD , le Lemurian Star , qui a été détourné par George Batroc , un ancien de la cellule action de la DGSE qui est devenu un criminel recherché par Interpol . Steve, l'agent Brock Rumlow , Romanoff et leurs hommes se battent contre le groupe de pirates de Batroc et sauvent les otages."
   },
   {
     "id": "guardians-of-the-galaxy-2014",
@@ -214,7 +228,8 @@
     "track": "guardians",
     "studio": "marvel",
     "format": "live",
-    "dependsOn": []
+    "dependsOn": [],
+    "synopsis": "Sur Terre, en 1988 , le jeune Peter Quill rend visite à sa mère à l'hôpital. Cette dernière est atteinte d'un cancer en phase terminale . Elle donne un cadeau à Peter puis meurt. Peter s'enfuit en pleurs, avant d'être aspiré par un vaisseau spatial . Vingt-six ans plus tard, Peter est devenu «Star-Lord», un hors-la-loi opérant avec les Ravageurs, une bande de pillards. Peter arrive sur une planète abandonnée du nom de Morag. Équipé de divers gadgets et de son précieux walk-man , il y vole l'Orbe (une sorte de sphère de la taille d'une petite balle) et s'enfuit après un combat contre les hommes de Korath , qui travaillent pour un Kree nommé Ronan l'Accusateur ."
   },
   {
     "id": "avengers-age-of-ultron-2015",
@@ -230,7 +245,8 @@
       "iron-man-3-2013",
       "thor-the-dark-world-2013",
       "captain-america-the-winter-soldier-2014"
-    ]
+    ],
+    "synopsis": "Après l'effondrement du SHIELD , les Avengers ( Tony Stark alias Iron Man , Steve Rogers alias Captain America , Bruce Banner alias Hulk , Natasha Romanoff alias Black Widow et Clint Barton alias Hawkeye ) se sont à nouveau réunis pour aider leur coéquipier, Thor , à retrouver le sceptre de Loki en possession d' HYDRA . Financés par Stark et menés par Rogers, les Avengers lancent des raids contre les bases d'HYDRA disséminées dans le monde. L'Iron Legion (les droïdes de Stark contrôlés par JARVIS, son assistant virtuel) est utilisée par les Avengers pour éviter tout dommage collatéral sur des civils pendant leurs raids."
   },
   {
     "id": "whih-newsfront-s1-2015",
@@ -259,7 +275,8 @@
     "format": "live",
     "dependsOn": [
       "avengers-age-of-ultron-2015"
-    ]
+    ],
+    "synopsis": "Ant-Man (« l’Homme-fourmi » en VF) est le nom de trois super-héros successifs évoluant dans l’univers Marvel de la maison d'édition Marvel Comics. Créé par le scénariste Stan Lee et le dessinateur Jack Kirby, le personnage de fiction apparaît pour la première fois dans le comic book Tales to Astonish (vol. 1) #27 en janvier 1962 sous l’identité du docteur Henry « Hank » Pym."
   },
   {
     "id": "whih-newsfront-s2-2016",
@@ -290,7 +307,8 @@
     "dependsOn": [
       "avengers-age-of-ultron-2015",
       "ant-man-2015"
-    ]
+    ],
+    "synopsis": "Le Soldat de l'Hiver a autrefois été conditionné dans une base militaire soviétique sibérienne d' HYDRA , conditionnement activé à l'aide de certains mots-clefs. Quiconque prononce ces mots en russe plonge le Soldat de l'Hiver en transe, et peut lui donner n'importe quel ordre sans qu'il puisse désobéir. C'est ainsi qu'en 1991 , le Soldat de l'Hiver a provoqué l'arrêt brutal d'une voiture pour s'emparer dans son coffre d'une valise contenant cinq poches de sérum du D Abraham Erskine."
   },
   {
     "id": "team-thor-2016",
@@ -306,7 +324,8 @@
       "avengers-age-of-ultron-2015"
     ],
     "optional": true,
-    "runtimeMin": 4
+    "runtimeMin": 4,
+    "synopsis": "This short satirical doc, directed by Taika Waititi (Marvel's Thor: Ragnarok), suggests what Thor might have been doing while the rest of the Avengers were battling each other in Marvel's Captain America: Civil War."
   },
   {
     "id": "doctor-strange-2016",
@@ -318,7 +337,8 @@
     "track": "magic",
     "studio": "marvel",
     "format": "live",
-    "dependsOn": []
+    "dependsOn": [],
+    "synopsis": "Stephen Strange, alias le Docteur Strange (« Doctor Strange » en VO) est un super-héros évoluant dans l'univers Marvel de la maison d'édition Marvel Comics. Créé par le scénariste Stan Lee et le dessinateur Steve Ditko, le personnage de fiction apparaît pour la première fois dans le comic book Strange Tales #110 en juillet 1963."
   },
   {
     "id": "team-thor-part-2-2017",
@@ -334,7 +354,8 @@
       "team-thor-2016"
     ],
     "optional": true,
-    "runtimeMin": 5
+    "runtimeMin": 5,
+    "synopsis": "See more of the hilarious partnership between Thor and his roommate Darryl in this satirical short."
   },
   {
     "id": "guardians-of-the-galaxy-vol-2-2017",
@@ -348,7 +369,8 @@
     "format": "live",
     "dependsOn": [
       "guardians-of-the-galaxy-2014"
-    ]
+    ],
+    "synopsis": "Sur Terre, en 1980 dans le Missouri , Meredith Quill est en compagnie d' Ego . Ce dernier lui présente une plante étrange qui a pris racine et lui dit que bientôt il y en aura partout dans toute la galaxie et aux quatre coins de l' Univers . Trente-quatre ans plus tard, à la suite de leur victoire contre Ronan l'Accusateur , les Gardiens de la Galaxie , groupe hétéroclite constitué de Peter Quill, alias Star-Lord (à moitié Terrien), Gamora , la fille adoptive de Thanos , Drax le Destructeur , Rocket , un raton-laveur génétiquement modifié et bébé Groot , sont missionnés par diverses races au sein de la galaxie afin d'accomplir des missions rémunérées."
   },
   {
     "id": "spider-man-homecoming-2017",
@@ -362,7 +384,8 @@
     "format": "live",
     "dependsOn": [
       "captain-america-civil-war-2016"
-    ]
+    ],
+    "synopsis": "Quelques jours après l'invasion avortée des Chitauris, Adrian Toomes , chef d'une équipe de déblayage, a passé un gros contrat avec la ville de New York pour récupérer tous les matériels aliens et exotiques. Cependant, alors que lui et ses associés commencent à déblayer la gare de Grand Central Terminal , ils apprennent que toutes les opérations de nettoyage des zones des combats sont à présent sous la juridiction du Damage Control , le bureau de gestion des crises (issu d'une collaboration entre Stark Industries et le gouvernement fédéral des États-Unis )."
   },
   {
     "id": "mighty-thor-battle-royale-2017",
@@ -391,7 +414,8 @@
     "format": "live",
     "dependsOn": [
       "avengers-age-of-ultron-2015"
-    ]
+    ],
+    "synopsis": "Thor: Ragnarok est un film de super-héros américain réalisé par Taika Waititi, sorti en 2017. Il est basé sur les personnages de Thor et Hulk, et fait suite à Thor (2011) et Thor : Le Monde des ténèbres (2013). Il se déroule deux ans après les événements d'Avengers : L'Ère d'Ultron. L'intrigue s'inspire des comics Ragnarok et Planet Hulk. Dix-septième film de l'univers cinématographique Marvel, et cinquième film de la phase trois."
   },
   {
     "id": "black-panther-2018",
@@ -405,7 +429,8 @@
     "format": "live",
     "dependsOn": [
       "captain-america-civil-war-2016"
-    ]
+    ],
+    "synopsis": "Cosplay de Black Panther. Il y a de cela plusieurs millions d'années, une météorite de vibranium s'écrasa en Afrique . Plus tard, cinq tribus s'installèrent dans la région et fondèrent la nation du Wakanda . Elles étaient toujours en guerre entre elles jusqu'à ce qu'un guerrier, guidé par une vision de Bast, la déesse panthère, découvre les propriétés de « l'herbe-cœur » et augmente ses capacités physiques après l'avoir ingérée. Devenu le premier Black Panther, il unifia les tribus (à l'exception des Jabari, qui décidèrent de s'exiler dans les montagnes), et une ère de prospérité commença au Wakanda."
   },
   {
     "id": "team-darryl-2018",
@@ -421,7 +446,8 @@
       "team-thor-part-2-2017"
     ],
     "optional": true,
-    "runtimeMin": 3
+    "runtimeMin": 3,
+    "synopsis": "With Thor gone, Darryl begins the search for a new roommate. Unfortunately, only one person responds to his ad… the Grandmaster."
   },
   {
     "id": "avengers-infinity-war-2018",
@@ -439,7 +465,8 @@
       "thor-ragnarok-2017",
       "black-panther-2018",
       "spider-man-homecoming-2017"
-    ]
+    ],
+    "synopsis": "Une semaine après s'être emparé de la Pierre du Pouvoir sur Xandar, Thanos , à bord du Sanctuaire II , intercepte le Statesman , le vaisseau qui transporte les derniers survivants du peuple d' Asgard . Lors de l'attaque, les Asgardiens envoient un signal de détresse. Thanos pénètre dans le vaisseau asgardien avec ses enfants adoptifs : Ebony Maw, Cull Obsidian, Corvus Glaive et Proxima Midnight. La moitié des Asgardiens est tuée, et Thor est au plus mal face à la puissance de Thanos. Le Titan menace de tuer Thor avec la Pierre du Pouvoir si Loki ne lui remet pas le Tesseract , qui contient la Pierre de l'Espace."
   },
   {
     "id": "ant-man-and-the-wasp-2018",
@@ -454,7 +481,8 @@
     "dependsOn": [
       "ant-man-2015",
       "captain-america-civil-war-2016"
-    ]
+    ],
+    "synopsis": "Après avoir combattu aux côtés de Captain America en Allemagne, Scott Lang tente de gérer l'entreprise de sécurité qu'il vient de créer avec ses amis Luis, Dave et Kurt, et d'assumer ses responsabilités de père envers sa fille Cassie qui lui rend régulièrement visite. Sa situation se complique après un étrange rêve très réaliste le mettant en scène dans la Dimension subatomique, puis dans le corps d'une femme jouant à cache-cache avec sa fille. Scott appelle le D Hank Pym et lui raconte son rêve. Pym envoie Hope enlever discrètement Scott."
   },
   {
     "id": "captain-marvel-2019",
@@ -466,7 +494,8 @@
     "track": "cosmic",
     "studio": "marvel",
     "format": "live",
-    "dependsOn": []
+    "dependsOn": [],
+    "synopsis": "Vers est une soldate vivant sur la planète Hala, capitale de la civilisation Kree , un peuple humanoïde à la technologie très avancée dirigé par l' Intelligence suprême (une intelligence artificielle ). Sous le commandement de Yon-Rogg , Vers rejoint la Starforce, une unité d'élite Kree (Minn-Erva, Att-Lass, Bron-Char et Korath) avec trois destroyers des Accusateurs (un groupe militaire Kree effectuant des opérations de bombardement)."
   },
   {
     "id": "avengers-endgame-2019",
@@ -482,7 +511,8 @@
       "avengers-infinity-war-2018",
       "captain-marvel-2019",
       "ant-man-and-the-wasp-2018"
-    ]
+    ],
+    "synopsis": "De gauche à droite et de haut en bas, Robert Downey Jr. , Chris Evans , Chris Hemsworth , Mark Ruffalo , Jeremy Renner , et Scarlett Johansson sont les interprètes des six Avengers originaux, qui ont survécu au claquement de doigts de Thanos et sont présents dès le début du film. Depuis son arrestation, Clint Barton vit avec un bracelet électronique avec sa famille quand il assiste impuissant à la disparition de sa femme et ses enfants, causée par le claquement de doigts de Thanos . 23 jours plus tard, Tony Stark et Nébula sont à la dérive dans l'espace avant d'être secourus par Carol Danvers ."
   },
   {
     "id": "spider-man-far-from-home-2019",
@@ -499,7 +529,8 @@
     ],
     "dependsOnOptional": [
       "spider-man-homecoming-2017"
-    ]
+    ],
+    "synopsis": "À Ixtenco , au Mexique , Nick Fury et Maria Hill enquêtent sur une tempête artificielle et font ensuite face à une créature humanoïde , l' Élémental de la terre . Impuissants, ils sont sauvés par l'arrivée de Quentin Beck . Huit mois ont passé depuis le combat contre Thanos aux côtés des Avengers ."
   },
   {
     "id": "peters-to-do-list-2019",
@@ -528,7 +559,8 @@
     "format": "live",
     "dependsOn": [
       "avengers-endgame-2019"
-    ]
+    ],
+    "synopsis": "Trois semaines après la fin des évènements liés à Thanos , Wanda Maximoff est bouleversée par la mort de son compagnon, le synthézoïde Vision . Elle se rend alors dans la petite ville de Westview dans le New Jersey , où Vision et elle avaient l'intention de s'installer, et y crée un univers fictif dans lequel elle contrôle l'esprit de tous les habitants. Elle y développe un univers de sitcom dont chaque épisode avance d'une décennie à partir des années 1950 , et y fait revivre Vision, avec qui elle a des jumeaux, Tommy et Billy . Vision commence à soupçonner que leur vie n'est pas aussi normale qu'elle en a l'air."
   },
   {
     "id": "falcon-winter-soldier-2021",
@@ -542,7 +574,8 @@
     "format": "live",
     "dependsOn": [
       "avengers-endgame-2019"
-    ]
+    ],
+    "synopsis": "Falcon et le Soldat de l'hiver (The Falcon and the Winter Soldier) est une mini-série américaine de six épisodes diffusée à partir du 19 mars 2021 sur la plateforme de streaming Disney+. Produite par Marvel Studios, il s'agit de la deuxième série de l'univers cinématographique Marvel sur cette plateforme et elle fait partie de la phase IV de cet univers."
   },
   {
     "id": "loki-s1-2021",
@@ -556,7 +589,8 @@
     "format": "live",
     "dependsOn": [
       "avengers-endgame-2019"
-    ]
+    ],
+    "synopsis": "Alors que Loki a été tué par Thanos dans Avengers : Infinity War , l'histoire prend place plus tôt, en 2012, dans un nexus créé par le Casse temporel des Avengers après que le Loki de 2012 s'est échappé avec le Tesseract . Après son évasion, il est emmené auprès du Tribunal des Variations Anachroniques (ou TVA, Time Variance Authority en VO ), un organisme qui agit pour arrêter toute personne qui tenterait d'altérer le passé ou le futur et qui protège l'Éternel Flux Temporel."
   },
   {
     "id": "black-widow-2021",
@@ -570,7 +604,8 @@
     "format": "live",
     "dependsOn": [
       "captain-america-civil-war-2016"
-    ]
+    ],
+    "synopsis": "In Marvel Studios' action-packed spy thriller Black Widow, Natasha Romanoff, aka Black Widow, confronts the darker parts of her ledger when a dangerous conspiracy with ties to her past arises. Pursued by a force that will stop at nothing to bring her down, Natasha must deal with her history as a spy and the broken relationships left in her wake long before she became an Avenger."
   },
   {
     "id": "what-if-s1-2021",
@@ -585,7 +620,8 @@
     "dependsOn": [
       "avengers-endgame-2019"
     ],
-    "optional": true
+    "optional": true,
+    "synopsis": "Uatu le Gardien observe des continuités alternatives de la Terre, où les événements ne se sont pas déroulés exactement de la même façon que dans la réalité principale du MCU. Il explique ainsi au début de chaque épisode « Le temps. L'espace. La réalité. Ces éléments ne sont pas linéaires. Ce sont des prismes reflétants une infinité de possibilités, dans lesquelles un simple choix peut aboutir à d'innombrables réalités, créant autant de mondes alternatifs à ceux que vous connaissez. Je suis le Gardien. Je serai votre guide dans l'exploration de ces nouveaux mondes. Suivez-moi afin de répondre à la grande question : Et si... ? » ."
   },
   {
     "id": "shang-chi-2021",
@@ -606,7 +642,8 @@
       "doctor-strange-2016",
       "black-widow-2021",
       "all-hail-the-king-2014"
-    ]
+    ],
+    "synopsis": "Plus d'un millénaire avant l'époque présente, le guerrier Xu Wenwu met la main sur des anneaux lui conférant vie éternelle et force surhumaine, qu'il utilise pour conquérir des royaumes en menant son armée, qu'il nomme les Dix Anneaux. La soif de conquête de Wenwu est insatiable, jusqu'à ce qu'il entende parler du légendaire village de Ta Lo . Bien qu'il parvienne à localiser l'entrée de ce dernier, il est vaincu par une jeune femme qui protège son village, Ying Li. En dépit de sa défaite, Wenwu s'éprend de Li, et bientôt les deux anciens adversaires se marient et fondent une famille, donnant naissance à deux enfants, Shang-Chi et Xialing."
   },
   {
     "id": "eternals-2021",
@@ -621,7 +658,8 @@
     "dependsOn": [
       "avengers-endgame-2019"
     ],
-    "optional": true
+    "optional": true,
+    "synopsis": "Marvel Studios' Eternals features an exciting new team of Super Heroes in the Marvel Cinematic Universe, ancient aliens who have been living on Earth in secret for thousands of years. Following the events of Avengers: Endgame, an unexpected tragedy forces them out of the shadows to reunite against mankind's most ancient enemy, the Deviants."
   },
   {
     "id": "hawkeye-2021",
@@ -638,7 +676,8 @@
     ],
     "dependsOnOptional": [
       "black-widow-2021"
-    ]
+    ],
+    "synopsis": "Ayant pris sa retraite des Avengers après leur victoire finale sur Thanos , Clint Barton, alias Hawkeye, s'apprête à passer Noël avec sa famille ; mais tous ses plans se retrouvent bouleversés quand Kate Bishop, jeune archère et justicière néophyte, entre en possession de son ancien costume du Ronin et se retrouve avec tous les ennemis de l'ex-Avenger sur le dos, notamment le « gang des survêts » dirigé par Maya Lopez / Echo , qui est elle-même aux ordres de Wilson Fisk / le Caïd et qui cherche à venger la mort de son père des mains du Ronin, mais aussi Yelena Belova que la comtesse Valentina de Fontaine a lancé aux trousses de Barton, en lui indiquant faussement qu'il était le resp…"
   },
   {
     "id": "spider-man-no-way-home-2021",
@@ -658,7 +697,8 @@
     "dependsOnOptional": [
       "doctor-strange-2016",
       "venom-let-there-be-carnage-2021"
-    ]
+    ],
+    "synopsis": "Après que J. Jonah Jameson a diffusé une vidéo dans laquelle Quentin Beck alias Mystério accuse publiquement Peter Parker de meurtre à titre posthume et révèle son identité en tant que Spider-Man, Peter, sa tante May , Happy Hogan , sa petite amie MJ et son meilleur ami Ned Leeds sont interrogés par le Département du Damage Control , qui procède également à des perquisitions chez Stark Industries qui est le fabricant des drones utilisés par Mystério pour créer ses illusions."
   },
   {
     "id": "untold-tales-of-the-eternals-2022",
@@ -688,7 +728,8 @@
     "dependsOn": [
       "avengers-endgame-2019"
     ],
-    "optional": true
+    "optional": true,
+    "synopsis": "En 2025 , Steven Grant, employé discret d'une boutique de souvenirs dans un musée londonien , est en proie à des trous de mémoire et à des souvenirs d'une vie antérieure . Steven découvre qu'il souffre d'un trouble dissociatif de l'identité et partage son corps avec le mercenaire Marc Spector . Alors que les ennemis de Steven/Marc convergent vers eux, ils doivent naviguer dans leurs identités complexes tout en étant plongés dans un mystère mortel parmi les puissants dieux égyptiens ."
   },
   {
     "id": "doctor-strange-mom-2022",
@@ -706,7 +747,8 @@
     ],
     "dependsOnOptional": [
       "x-men-2000"
-    ]
+    ],
+    "synopsis": "America Chavez et « Defender Strange » (un Variant de Stephen Strange ) fuient à travers l'« Intervalle cosmique », l'espace entre les univers, pour trouver le Livre des Vishanti (un grimoire de magie blanche qui donne à un sorcier le pouvoir d'annuler les maléfices de son contraire, la magie noire , et de vaincre ses ennemis) afin de se débarrasser du démon qui les poursuit. Defender Strange est tué par ce dernier et Chavez ouvre accidentellement un portail interdimensionnel en forme d'étoile qui les aspire tous. Sur la « Terre-616 », Strange se réveille en sueur dans son lit, il ne s'agissait que d'un simple cauchemar ."
   },
   {
     "id": "ms-marvel-2022",
@@ -723,7 +765,8 @@
     ],
     "dependsOnOptional": [
       "captain-marvel-2019"
-    ]
+    ],
+    "synopsis": "Miss Marvel (Ms. Marvel) est une mini-série télévisée américaine en six épisodes, créée, co-écrite et co-produite par Bisha K. Ali et diffusée sur la plateforme Disney+ entre le 8 juin 2022 et le 13 juillet 2022. La série fait partie de la phase IV de l'univers cinématographique Marvel et sert d'introduction au long métrage The Marvels (2023), dans lequel Iman Vellani reprendra son rôle de Kamala Khan."
   },
   {
     "id": "thor-love-and-thunder-2022",
@@ -741,7 +784,8 @@
     "dependsOnOptional": [
       "guardians-of-the-galaxy-vol-2-2017",
       "thor-ragnarok-2017"
-    ]
+    ],
+    "synopsis": "En plein désert sur une planète stérile, Gorr tente de survivre avec sa fille, presque mourante. Alors qu'il garde espoir en ses prières envers le dieu Rapu, Gorr finit par la perdre. Peu après l'avoir enterrée, il découvre une oasis où se trouve Rapu, qui célèbre la mort du dernier détenteur de la Nécrolame, une épée maudite qui existe depuis la nuit des temps et qui est capable de tuer tous les dieux. Alors que Rapu se montre arrogant et dédaigneux envers Gorr, ce dernier reçoit l'appel de la Nécrolame. Après avoir été choisi et infecté par l'épée, Gorr tue brutalement Rapu en le décapitant et fait la promesse de tuer tous les dieux."
   },
   {
     "id": "i-am-groot-2022",
@@ -756,7 +800,8 @@
     "dependsOn": [
       "guardians-of-the-galaxy-vol-2-2017"
     ],
-    "optional": true
+    "optional": true,
+    "synopsis": "===Season One=== The series of shorts follows Baby Groot's glory days growing up, and getting into trouble, among the stars. ===Season Two=== The troublemaking twig returns to mischief in the second season of I Am Groot. This time, Baby Groot finds himself exploring the universe and beyond aboard the Guardians' spaceships, coming face-to-face—or nose-to-nose—with new and colorful creatures and environments."
   },
   {
     "id": "she-hulk-2022",
@@ -776,7 +821,8 @@
       "the-incredible-hulk-2008",
       "daredevil-s1-2015",
       "spider-man-no-way-home-2021"
-    ]
+    ],
+    "synopsis": "Cette section est vide, insuffisamment détaillée ou incomplète. Votre aide est la bienvenue ! Comment faire ? Jennifer Walters , cousine de Bruce Banner , travaille comme avocate dans le cabinet Goodman, Lieber, Kurtzberg & Holliway spécialisé dans les affaires liées aux super-héros . Après un violent accident de voiture , elle est contaminée par le sang de Bruce. Elle hérite alors de ses pouvoirs et devient à son tour une super-héroïne : Miss Hulk. Comme son cousin, elle possède une force colossale, mais à sa différence, elle maîtrise parfaitement le passage de sa forme humaine à sa forme Hulk et réciproquement."
   },
   {
     "id": "werewolf-by-night-2022",
@@ -789,7 +835,8 @@
     "studio": "marvel",
     "format": "live",
     "dependsOn": [],
-    "optional": true
+    "optional": true,
+    "synopsis": "Depuis des siècles, les chasseurs de monstre agissent dans l'ombre afin de protéger l'humanité des dangers que représentent ces créatures surnaturelles. La famille Bloodstone est l'une des plus respectées dans ce domaine. Ulysses Bloodstone , le plus grand chasseur de monstre du monde, a été en possession pendant plusieurs années de la Pierre de Sang , un artefact puissant capable de contrer toute menaces surnaturelles. De nos jours, Ulysses Bloodstone est décédé et sa fille, Elsa , a renoncé à suivre son père dans ses actions et a été absente pendant de nombreuses années."
   },
   {
     "id": "black-panther-wakanda-forever-2022",
@@ -806,7 +853,8 @@
     ],
     "dependsOnOptional": [
       "black-panther-2018"
-    ]
+    ],
+    "synopsis": "Au Wakanda , Shuri cherche désespérément à synthétiser l'« herbe-cœur », dont tous les plants ont été détruits par Killmonger lors de sa prise de pouvoir , afin de l'utiliser pour soigner son frère T'Challa , qui est mourant des suites d'une maladie. Malheureusement, sa mère Ramonda lui apprend sa mort quelques minutes après. Un an plus tard, Ramonda, qui a repris le trône du Wakanda, se rend à l' Office des Nations unies à Genève pour dénoncer une attaque de soldats français contre une des bases avancées wakandaises à Ansongo , au Mali , pour s'approprier des ressources en vibranium ."
   },
   {
     "id": "gotg-holiday-special-2022",
@@ -820,7 +868,8 @@
     "format": "live",
     "dependsOn": [
       "thor-love-and-thunder-2022"
-    ]
+    ],
+    "synopsis": "Deux ans après la guerre contre Thanos . Installé sur l'astéroïde Knowhere (qu'ils ont racheté au Collectionneur ), les Gardiens de la Galaxie se rendent compte que sur Terre, Noël approche à grands pas. Après avoir entendu une histoire selon laquelle Peter Quill n'a jamais pu fêter Noël depuis qu'il a été récupéré par Yondu sur Terre, Mantis et Drax souhaitent se rendre sur Terre pour ramener Kevin Bacon (acteur que Peter adore) sur Knowhere dans le but de l'offrir en cadeau pour Peter. Ils croient tous les deux que Bacon a vraiment sauvé le monde en dansant . Sur Terre, Mantis et Drax découvrent Hollywood et passent du temps ensemble en ville, à la recherche de l'acteur."
   },
   {
     "id": "ant-man-quantumania-2023",
@@ -837,7 +886,8 @@
     ],
     "dependsOnOptional": [
       "loki-s1-2021"
-    ]
+    ],
+    "synopsis": "En 2025 , deux ans après la guerre contre Thanos , Scott Lang alias Ant-Man et Hope van Dyne alias la Guêpe sont devenus célèbres dans le monde entier grâce à leur technologie quantique qui a permis aux Avengers de voyager dans le temps et de sauver le monde. Scott profite de sa notoriété grâce à son autobiographie , Look Out for the Little Guy! , tandis que Hope a repris l'entreprise de son père, Hank Pym , pour la transformer en une fondation qui utilise les particules de Pym à des fins humanitaires. Cassie , la fille de Scott, désormais âgée de 17 ans, commet quelques petits délits en utilisant son nouveau costume que Hank lui a fabriqué ce qui lui vaut parfois de la détention."
   },
   {
     "id": "guardians-of-the-galaxy-vol-3-2023",
@@ -855,7 +905,8 @@
     ],
     "dependsOnOptional": [
       "gotg-holiday-special-2022"
-    ]
+    ],
+    "synopsis": "Sur la « Contre-Terre », une planète ressemblant en tout point à la Terre , le Maître de l'évolution , un généticien obsédé par la création d'une société utopique , récupère un cobaye raton laveur , 89P13 , pour lui faire subir des expériences chirurgicales afin de lui donner la capacité de communiquer et de résoudre des calculs complexes. Enfermé avec d'autres animaux (le « Pack 89 »), 89P13 fait la connaissance d'une loutre nommée Lylla , d'un morse nommé Moustache et d'un lapin nommé Sol, ayant eux aussi subi des expériences par le Maître. Ils se lient d'amitié et 89P13 se trouve un nom, Rocket."
   },
   {
     "id": "secret-invasion-2023",
@@ -874,7 +925,8 @@
     "dependsOnOptional": [
       "captain-marvel-2019",
       "spider-man-far-from-home-2019"
-    ]
+    ],
+    "synopsis": "Secret Invasion est un crossover de comic books publié par la maison d'édition Marvel Comics en 2008. Il s'inscrit dans la continuité fictionnelle de l'univers Marvel. Evénements majeurs de l'univers Marvel, Secret Invasion est le point culminant de plusieurs intrigues dont certaines ont débuté en 2004."
   },
   {
     "id": "i-am-groot-s2-2023",
@@ -889,7 +941,8 @@
     "dependsOn": [
       "i-am-groot-2022"
     ],
-    "optional": true
+    "optional": true,
+    "synopsis": "The troublemaking twig returns to mischief in the second season of “I Am Groot.” This time, Baby Groot finds himself exploring the universe and beyond aboard the Guardians’ spaceships, coming face-to-face—or nose-to-nose—with new and colorful creatures and environments."
   },
   {
     "id": "loki-s2-2023",
@@ -903,7 +956,8 @@
     "format": "live",
     "dependsOn": [
       "loki-s1-2021"
-    ]
+    ],
+    "synopsis": "Alors que Loki a été tué par Thanos dans Avengers : Infinity War , l'histoire prend place plus tôt, en 2012, dans un nexus créé par le Casse temporel des Avengers après que le Loki de 2012 s'est échappé avec le Tesseract . Après son évasion, il est emmené auprès du Tribunal des Variations Anachroniques (ou TVA, Time Variance Authority en VO ), un organisme qui agit pour arrêter toute personne qui tenterait d'altérer le passé ou le futur et qui protège l'Éternel Flux Temporel."
   },
   {
     "id": "the-marvels-2023",
@@ -924,7 +978,8 @@
       "captain-marvel-2019",
       "secret-invasion-2023",
       "x-men-last-stand-2006"
-    ]
+    ],
+    "synopsis": "Depuis que Carol Danvers alias Captain Marvel a détruit l' Intelligence suprême , qui dirigeait l'empire Kree en 1995 , les Kree sont entrés en guerre civile , ce qui a provoqué l'effondrement de la planète Hala, leur capitale, qui ne possède plus d' eau et d' air , et son soleil se meurt. Une trentaine d'années plus tard, Dar-Benn, une Kree devenue la dirigeante de l'empire, a pour objectif de piller les ressources naturelles de différentes planètes pour faire revivre Hala."
   },
   {
     "id": "what-if-s2-2023",
@@ -939,7 +994,8 @@
     "dependsOn": [
       "what-if-s1-2021"
     ],
-    "optional": true
+    "optional": true,
+    "synopsis": "Season 2 of What If...? continues the journey as The Watcher guides viewers through the vast Multiverse, introducing brand new and familiar faces throughout the Marvel Cinematic Universe. The series questions, revisits and twists classic Marvel Cinematic moments with an incredible voice cast that includes a host of stars who reprise their iconic roles."
   },
   {
     "id": "echo-2024",
@@ -957,7 +1013,8 @@
     "optional": true,
     "dependsOnOptional": [
       "daredevil-s3-2018"
-    ]
+    ],
+    "synopsis": "Echo est une mini-série américaine créée par Marion Dayre et disponible en ligne depuis le 10 janvier 2024 sur les services de streaming Disney+ et Hulu. Elle est basée sur le personnage de Marvel Comics du même nom."
   },
   {
     "id": "deadpool-wolverine-2024",
@@ -985,7 +1042,8 @@
       "the-punisher-2004",
       "x-men-origins-wolverine-2009",
       "fantastic-four-rise-of-the-silver-surfer-2007"
-    ]
+    ],
+    "synopsis": "Deadpool et Wolverine (Deadpool and Wolverine) est un film américain réalisé par Shawn Levy et sorti en 2024. Il s'agit du 34e film de l'univers cinématographique Marvel et le quatrième de la phase cinq. Le film met en scène le personnage de Deadpool, interprété par Ryan Reynolds, et celui de Wolverine, incarné par Hugh Jackman, tous deux introduits dans la série de films X-Men du studio 20th Century Studios."
   },
   {
     "id": "agatha-all-along-2024",
@@ -1003,7 +1061,8 @@
     "optional": true,
     "dependsOnOptional": [
       "doctor-strange-mom-2022"
-    ]
+    ],
+    "synopsis": "À la suite de son combat contre Wanda Maximoff , alias la Sorcière rouge, Agatha Harkness perd ses pouvoirs et est faite prisonnière de la ville de Westview dans le New Jersey où elle pense être Agnes, le personnage qu'elle utilisait pour tromper Wanda. Néanmoins, après la disparition de cette dernière au mont Wundagore , le sort commence à s'affaiblir. Après trois ans, elle est finalement libérée par un adolescent gothique dont l'identité lui est inconnue car protégé par un sort. L'adolescent souhaite entamer un voyage sur la Route des Sorcières, un chemin mythique constitué d'une série d'épreuves magiques qui offre à ceux qui y survivent une chose qui leur manque."
   },
   {
     "id": "what-if-s3-2024",
@@ -1018,7 +1077,8 @@
     "dependsOn": [
       "what-if-s2-2023"
     ],
-    "optional": true
+    "optional": true,
+    "synopsis": "Marvel's animated series \"What If...?\" returns in Season 3 for its culminating adventure through the Multiverse. Watch as classic characters make unexpected choices that will mutate their worlds into spectacular alternate versions of the MCU. The Watcher (voice of Jeffrey Wright) will guide viewers as the series traverses new genres, bigger spectacles, and incredible new characters."
   },
   {
     "id": "your-friendly-neighborhood-spiderman-s1-2025",
@@ -1031,7 +1091,8 @@
     "studio": "marvel",
     "format": "animated",
     "dependsOn": [],
-    "optional": true
+    "optional": true,
+    "synopsis": "===Season One=== Your Friendly Neighborhood Spider-Man follows Peter Parker on his way to becoming a hero, with a journey unlike we've ever seen and a style that celebrates the character’s early comic book roots. ===Season Two=== To be added ===Season Three=== To be added ===Season Four=== To be added"
   },
   {
     "id": "captain-america-brave-new-world-2025",
@@ -1049,7 +1110,8 @@
     "dependsOnOptional": [
       "the-incredible-hulk-2008",
       "eternals-2021"
-    ]
+    ],
+    "synopsis": "En novembre 2026 , Thaddeus Ross est élu président des États-Unis en promettant de développer le thème de l'unité, qui est en opposition avec l'attitude qu'il a eu par le passé, et plus particulièrement dans ses rapports avec des super-héros comme Sam Wilson , officiellement devenu le nouveau Captain America . Les médias rappellent qu'il est parvenu à redorer son image après avoir capturé le professeur Samuel Sterns , responsable de la création de l' Abomination lors des événements d' Harlem . Pendant ce temps, une mystérieuse personne prépare un plan dans l'ombre. Cinq mois plus tard, Sam est en mission dans l' Oaxaca , au Mexique ."
   },
   {
     "id": "daredevil-born-again-s1-2025",
@@ -1070,7 +1132,8 @@
       "she-hulk-2022",
       "echo-2024",
       "daredevil-2003"
-    ]
+    ],
+    "synopsis": "===Season One=== Matt Murdock, a blind lawyer with heightened abilities, fights for justice through his bustling law firm, while former mob boss Wilson Fisk pursues his own political endeavors in New York. When their past identities begin to emerge, both men find themselves on an inevitable collision course. ===Season Two=== Mayor Wilson Fisk crushes New York City underfoot as he hunts down public enemy number one, the Hell’s Kitchen vigilante known as Daredevil. But, beneath the horned mask, Matt Murdock will try to fight back from the shadows to tear down the Kingpin’s corrupt empire and redeem his home. Resist. Rebel. Rebuild. ===Season Three=== To be added"
   },
   {
     "id": "thunderbolts-2025",
@@ -1089,7 +1152,8 @@
     "dependsOnOptional": [
       "hawkeye-2021",
       "ant-man-and-the-wasp-2018"
-    ]
+    ],
+    "synopsis": "Marvel Studios assembles an unconventional team of antiheroes—Yelena Belova, Bucky Barnes, Red Guardian, Ghost, Taskmaster and John Walker. After finding themselves ensnared in a death trap set by Valentina Allegra de Fontaine, these disillusioned castoffs must embark on a dangerous mission that will force them to confront the darkest corners of their pasts. Will this dysfunctional group tear themselves apart, or find redemption and unite as something much more before it’s too late?"
   },
   {
     "id": "ironheart-2025",
@@ -1107,7 +1171,8 @@
     "optional": true,
     "dependsOnOptional": [
       "iron-man-3-2013"
-    ]
+    ],
+    "synopsis": "Quelques mois après le conflit entre le Wakanda et Talocan , Riri Williams , jeune prodige du MIT , continue d'essayer de développer une armure technologique comparable à celle d' Iron Man , mais elle finit renvoyée pour ses nombreux écarts de conduite et les multiples incidents provoqués par ses travaux. Elle fuit vers Chicago pour retrouver sa famille et trouver un moyen de financer ses travaux, mais elle est repérée par Parker Robbins alias The Hood , à la tête d'un groupe de cambrioleurs de haut vol."
   },
   {
     "id": "meet-the-fantastic-four-2025",
@@ -1132,7 +1197,8 @@
     "track": "fantastic",
     "studio": "marvel",
     "format": "live",
-    "dependsOn": []
+    "dependsOn": [],
+    "synopsis": "Set against the vibrant backdrop of a 1960s-inspired, retro-futuristic world, \"The Fantastic Four: First Steps\" introduces Marvel's First Family—Reed Richards/Mister Fantastic (Pedro Pascal), Sue Storm/Invisible Woman (Vanessa Kirby), Johnny Storm/Human Torch (Joseph Quinn), and Ben Grimm/The Thing (Ebon Moss-Bachrach) as they face their most daunting challenge yet. Forced to balance their roles as heroes with the strength of their family bond, they must defend Earth from a ravenous space god called Galactus (Ralph Ineson) and his enigmatic Herald, Silver Surfer (Julia Garner)."
   },
   {
     "id": "eyes-of-wakanda-2025",
@@ -1147,7 +1213,8 @@
     "dependsOn": [
       "black-panther-2018"
     ],
-    "optional": true
+    "optional": true,
+    "synopsis": "===Season One=== Marvel Animation's new action-adventure series Eyes of Wakanda follows the adventures of brave Wakandan warriors throughout history. In this globe-trotting adventure, the heroes must carry-out dangerous missions to retrieve Vibranium artifacts from the enemies of Wakanda. They are the Hatut Zaraze and this is their story."
   },
   {
     "id": "marvel-zombies-2025",
@@ -1162,7 +1229,8 @@
     "dependsOn": [
       "what-if-s1-2021"
     ],
-    "optional": true
+    "optional": true,
+    "synopsis": "===Season One=== After the Avengers are overtaken by a zombie plague, a desperate group of survivors discover the key to bringing an end to the super-powered undead, racing across a dystopian landscape and risking life and limb to save their world. ===Season Two=== To be added"
   },
   {
     "id": "wonder-man-2026",
@@ -1183,7 +1251,8 @@
       "iron-man-3-2013",
       "all-hail-the-king-2014",
       "shang-chi-2021"
-    ]
+    ],
+    "synopsis": "L’ acteur Simon Williams basé à Los Angeles devient le super-héros Wonder Man . Simon doit agir dans sa vie d’acteur tout en s’aventurant dans sa vie héroïque de super-héros aux côtés de Trevor Slattery, autrefois déguisé en Mandarin ."
   },
   {
     "id": "daredevil-born-again-s2-2026",
@@ -1200,7 +1269,8 @@
     ],
     "dependsOnOptional": [
       "jessica-jones-s3-2019"
-    ]
+    ],
+    "synopsis": "Mayor Wilson Fisk crushes New York City underfoot as he hunts down public enemy number one, the Hell’s Kitchen vigilante known as Daredevil. But, beneath the horned mask, Matt Murdock will try to fight back from the shadows to tear down the Kingpin’s corrupt empire and redeem his home. Resist. Rebel. Rebuild."
   },
   {
     "id": "punisher-one-last-kill-2026",
@@ -1216,7 +1286,8 @@
       "daredevil-born-again-s1-2025",
       "the-punisher-s2-2019"
     ],
-    "optional": true
+    "optional": true,
+    "synopsis": "Frank Castle reprend du service pour une dernière traque sanglante, alors que son passé de Punisher resurgit dans le New York de Daredevil: Born Again."
   },
   {
     "id": "spider-man-brand-new-day-2026",
@@ -1235,7 +1306,8 @@
       "punisher-one-last-kill-2026",
       "she-hulk-2022",
       "thunderbolts-2025"
-    ]
+    ],
+    "synopsis": "It's a BRAND NEW DAY for Peter Parker. Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see. The world may have forgotten Peter Parker, but he hasn't forgotten them."
   },
   {
     "id": "vision-quest-2026",
@@ -1254,7 +1326,8 @@
     "optional": true,
     "dependsOnOptional": [
       "doctor-strange-mom-2022"
-    ]
+    ],
+    "synopsis": "===Season One=== Vision, rebooted and having escaped from those who sought to weaponize him, has been in hiding. Searching for new meaning, he consults the AI personas embedded in his programming, including F.R.I.D.A.Y., E.D.I.T.H., J.A.R.V.I.S., and the infamous Ultron. His discreet existence ends when a bounty placed on his head thrusts him on the run with Thomas Shepherd, a mysterious boy who may be Vision's son, reincarnate. As Vision evades capture, he must confront his nature, resist Ultron's influence, and unravel the enigma that is his young companion if he's to survive."
   },
   {
     "id": "avengers-doomsday-2026",
@@ -1277,7 +1350,8 @@
     "dependsOnOptional": [
       "thor-love-and-thunder-2022",
       "ant-man-quantumania-2023"
-    ]
+    ],
+    "synopsis": "In Avengers: Doomsday, beloved heroes from three distinct universes will be set on a deadly collision course and face an existential threat unlike anything they've ever encountered."
   },
   {
     "id": "your-friendly-neighborhood-spiderman-s2-2027",
@@ -1322,7 +1396,8 @@
     "dependsOn": [
       "avengers-doomsday-2026",
       "spider-man-brand-new-day-2026"
-    ]
+    ],
+    "synopsis": "Suite d'Avengers: Doomsday, Secret Wars réunit les héros du MCU face aux conséquences du Multivers, dans un affrontement à l'échelle cosmique autour de Battleworld."
   },
   {
     "id": "x-men-2000",
@@ -1334,7 +1409,8 @@
     "track": "xmen",
     "studio": "fox",
     "format": "live",
-    "dependsOn": []
+    "dependsOn": [],
+    "synopsis": "Pologne , 1944 . Un groupe de prisonniers juifs est conduit vers un camp de concentration nazi où une sinistre sélection met d'un côté un jeune adolescent et de l'autre le restant de sa famille. Comprenant leur funeste destin, le garçon, agissant par instinct, veut rejoindre ses parents mais les gardes ne peuvent l'emmener, son corps étant bloqué par l'attraction magnétique qui le lie aux portes du camp de la mort. Ce n'est qu'une fois assommé que le garçon est emmené alors que ses proches sont exterminés."
   },
   {
     "id": "x2-2003",
@@ -1348,7 +1424,8 @@
     "format": "live",
     "dependsOn": [
       "x-men-2000"
-    ]
+    ],
+    "synopsis": "Les X-Men sont à la recherche d'un étrange mutant dénommé Kurt Wagner . Ce dernier, doué de téléportation , s'est introduit dans le bureau ovale pour tenter d'assassiner le président des États-Unis . L'attentat a rendu l'opinion publique de plus en plus hostile envers les mutants. Le Professeur Xavier et Cyclope rendent visite à Erik Lensherr dans sa prison de plastique, pour savoir s'il est impliqué. Charles Xavier découvre alors qu'un certain William Stryker , un militaire qui semble en savoir long sur le passé de Wolverine , a soutiré des informations à Magnéto. Stryker, aidé par son assistante Yuriko Oyama , enlève le Professeur X et son disciple."
   },
   {
     "id": "x-men-last-stand-2006",
@@ -1362,7 +1439,8 @@
     "format": "live",
     "dependsOn": [
       "x2-2003"
-    ]
+    ],
+    "synopsis": "En 2006 , la société pharmaceutique Worthington a mis au point un « vaccin » permettant aux mutants de renoncer à leurs pouvoirs. Pour la première fois de leur histoire, un choix s'offre à eux : conserver leurs caractéristiques uniques mais également la méfiance de l'Humanité, ou bien abandonner leurs pouvoirs et devenir des êtres humains normaux. Malicia fait partie des mutants qui veulent renoncer à leurs pouvoirs. Scott Summers ( Cyclope ), très déprimé depuis la mort de Jean Grey , retourne à Alkali Lake. Jean lui apparaît soudain en sortant du lac, ses pouvoirs s'étant manifestement développés."
   },
   {
     "id": "x-men-origins-wolverine-2009",
@@ -1374,7 +1452,8 @@
     "track": "wolverine",
     "studio": "fox",
     "format": "live",
-    "dependsOn": []
+    "dependsOn": [],
+    "synopsis": "Figure de cire de Hugh Jackman interprétant Wolverine . En 1845 , au Canada , John Howlett est tué par son domestique, Thomas Logan. Le jeune fils Howlett, nommé James, va alors découvrir en même temps sa nature de mutant et sa véritable filiation : sous le coup de la douleur d’avoir perdu son père, des griffes d’os surgissent entre ses phalanges, dont il se sert pour éventrer le meurtrier. Dans un dernier soupir, ce dernier lui confie être son véritable père. Épouvanté par toutes ces révélations, accablé par le regard de sa mère, James Howlett s’enfuit à travers les bois enneigés."
   },
   {
     "id": "x-men-first-class-2011",
@@ -1386,7 +1465,8 @@
     "track": "xmen",
     "studio": "fox",
     "format": "live",
-    "dependsOn": []
+    "dependsOn": [],
+    "synopsis": "En 1944 , dans un camp de concentration nazi en Pologne , le docteur Schmidt découvre les aptitudes d'un jeune enfant juif capturé, Erik Lensherr . Celui-ci a montré une capacité à contrôler les champs magnétiques, lui permettant de manipuler le métal, en déformant un portail pour libérer sa mère. Afin de le forcer à utiliser ses pouvoirs sur une pièce de monnaie, Schmidt tue la mère d'Erik sous ses yeux, provoquant la colère de l'enfant et la destruction de tous les objets métalliques de la pièce."
   },
   {
     "id": "the-wolverine-2013",
@@ -1400,7 +1480,8 @@
     "format": "live",
     "dependsOn": [
       "x-men-last-stand-2006"
-    ]
+    ],
+    "synopsis": "Août 1945 , Logan est incarcéré dans un camp de prisonniers de guerre japonais. Alors qu'une alerte à la bombe retentit, l'officier Ichirō Yashida décide de libérer les prisonniers. Logan est quant à lui enfermé au fond d'un puits. Alors que les autres officiers se tuent par hara-kiri , Yashida suit Logan au fond du puits alors que survient le bombardement de Nagasaki . Malgré la force de l'explosion, grâce à l'intervention de Logan, Yashida est sauvé. En 2013 , Logan vit désormais reclus dans les montagnes et fait difficilement le deuil de Jean Grey , dont il fait régulièrement des cauchemars."
   },
   {
     "id": "x-men-days-of-future-past-2014",
@@ -1415,7 +1496,8 @@
     "dependsOn": [
       "x-men-first-class-2011",
       "the-wolverine-2013"
-    ]
+    ],
+    "synopsis": "En 2023 , les mutants , les humains susceptibles d'engendrer des mutants, et des humains prêts à les défendre, sont en voie d'extinction depuis le début d'une guerre contre les Sentinelles , des robots conçus pour trouver et éliminer les mutants. À Moscou , ils attaquent les survivants de X-Men : Kitty Pryde , Colossus , Blink , Warpath , Bishop , Iceberg et Solar . Les mutants se sacrifient pour donner à Kitty suffisamment de temps pour envoyer la conscience de Bishop quelques jours dans le passé pour avertir les autres de l'attaque à venir et assurer leur survie."
   },
   {
     "id": "deadpool-2016",
@@ -1427,7 +1509,8 @@
     "track": "deadpool",
     "studio": "fox",
     "format": "live",
-    "dependsOn": []
+    "dependsOn": [],
+    "synopsis": "Le convoi d' Ajax est attaqué par Deadpool . Il commence par éliminer les gardes à l'intérieur d'une voiture, avant de s'en prendre au reste du convoi. Après une longue escarmouche, où il est contraint de n'utiliser que les douze balles qu'il a sur lui, Deadpool capture Ajax (dont le véritable nom est Francis, ce que Deadpool ne cesse de lui rappeler). Après l'intervention du X-Man Colossus et de sa stagiaire, Negasonic , pour empêcher Deadpool de causer plus de panique et le rallier à la cause du Professeur X , Ajax parvient à s'échapper en retirant le sabre de son épaule. Il apprend par la même occasion la véritable identité de Deadpool : Wade Wilson."
   },
   {
     "id": "x-men-apocalypse-2016",
@@ -1442,7 +1525,8 @@
     "dependsOn": [
       "x-men-days-of-future-past-2014"
     ],
-    "optional": true
+    "optional": true,
+    "synopsis": "3 600 ans plus tôt dans l' ancienne Égypte , des milliers de personnes saluent avec dévotion un cortège royal et scandent un nom, En Sabah Nur , tandis que de mystérieux gardes se regardent avec insistance. La troupe est constituée d'En Sabah Nur/Apocalypse, vieux et fatigué, et de ses Quatre Cavaliers , tous des mutants dont il a amplifié les pouvoirs. Ceux-ci et d'autres personnes entrent dans une immense pyramide pour procéder à un rituel, au cours duquel Apocalypse va transférer son esprit dans le corps d'un mutant capable de guérir de toutes les blessures physiques afin de s'emparer de ses pouvoirs et de retrouver sa propre jeunesse."
   },
   {
     "id": "logan-2017",
@@ -1456,7 +1540,8 @@
     "format": "live",
     "dependsOn": [
       "x-men-days-of-future-past-2014"
-    ]
+    ],
+    "synopsis": "En 2029 , les mutants sont au bord de l'extinction. En effet, plus aucun nouveau mutant n'est venu au monde depuis 25 ans. Logan, qui sait à présent que son véritable nom est James Howlett , travaille comme chauffeur de limousine au Texas . Son facteur guérisseur s'est énormément affaibli et son corps a vieilli tandis que l' adamantium de son squelette l'empoisonne lentement."
   },
   {
     "id": "deadpool-2-2018",
@@ -1470,7 +1555,8 @@
     "format": "live",
     "dependsOn": [
       "deadpool-2016"
-    ]
+    ],
+    "synopsis": "Deux ans après les événements du premier film, Deadpool / Wade Wilson est devenu un mercenaire tuant de nombreux criminels à travers le monde. Lors d'une mission dans sa ville, il s'apprête à tuer un baron de la drogue, qui réussit à s'échapper dans un premier temps. Il rentre chez lui pour célébrer l'anniversaire de son couple avec Vanessa Carlysle et les deux s'échangent leurs cadeaux : Vanessa reçoit un jeton de la salle d'arcade de leur première rencontre et Wade reçoit le stérilet de sa compagne, qui lui annonce qu'elle est prête à fonder une famille avec lui."
   },
   {
     "id": "x-men-dark-phoenix-2019",
@@ -1485,7 +1571,8 @@
     "dependsOn": [
       "x-men-apocalypse-2016"
     ],
-    "optional": true
+    "optional": true,
+    "synopsis": "En 1975 , alors qu'elle est en voiture avec ses parents, Jean Grey, âgée de huit ans, utilise par inadvertance sa télékinésie et provoque un accident tuant sa mère et blessant son père. Lors du choc, elle utilise ses pouvoirs sans s'en rendre compte en formant un bouclier télékinétique pour se protéger de l'accident. Peu de temps après, le professeur Charles Xavier l'emmène à son école pour mutants, où il bloque mentalement l'accident de ses souvenirs et l'aide à aiguiser ses capacités psychiques. En 1992 , la navette spatiale Endeavour décolle dans l'espace mais est gravement endommagée par ce qui semble être une éruption solaire."
   },
   {
     "id": "the-new-mutants-2020",
@@ -1498,7 +1585,8 @@
     "studio": "fox",
     "format": "live",
     "dependsOn": [],
-    "optional": true
+    "optional": true,
+    "synopsis": "Une nuit, Danielle « Dani » Moonstar , une jeune femme d'origine cheyenne , est réveillée par son père, William, et est forcée de fuir sa réserve, cette dernière étant frappée par une catastrophe. Alors que Dani est mise à l'abri, son père tente de retourner aider ses congénères, mais une étrange entité le tue et poursuit Dani. Après avoir perdu connaissance, elle se réveille dans un hôpital dirigé par le D Cecilia Reyes . Cette dernière lui annonce que sa réserve à été détruite par une tornade , qu'elle a survécu car elle est une mutante et qu'elle devra rester dans l'hôpital jusqu'à ce qu'elle arrive à contrôler son pouvoir, une fois qu'elle aura découvert la nature de celui-ci."
   },
   {
     "id": "spider-man-2002",
@@ -1510,7 +1598,8 @@
     "track": "raimi",
     "studio": "sony",
     "format": "live",
-    "dependsOn": []
+    "dependsOn": [],
+    "synopsis": "[ edit | edit source ] On a high school field trip, Peter Parker visits a Columbia University genetics laboratory with his best friend, Harry Osborn , and his crush, Mary Jane Watson . There, he is bitten by a genetically engineered spider, and falls ill upon returning home. Meanwhile, Harry's father Norman tests a performance-enhancing chemical on himself in an attempt to secure a military contract for Oscorp , the company he founded. The chemical gives him superhuman strength but causes him to go insane and kill one of his scientists."
   },
   {
     "id": "spider-man-2-2004",
@@ -1524,7 +1613,8 @@
     "format": "live",
     "dependsOn": [
       "spider-man-2002"
-    ]
+    ],
+    "synopsis": "Cela fait deux ans que Peter Parker passe son temps entre ses cours, ses loisirs et à lutter contre les malfaiteurs sous l'identité de Spider-Man. Mary Jane Watson doit bientôt épouser John Jameson , le fils de J. Jonah Jameson (le rédacteur en chef du Daily Bugle ) et Harry Osborn cherche toujours à se venger de l'homme-araignée qu'il tient pour responsable de la mort de son père, Norman Osborn . Peter ne parvient pas à retrouver un équilibre de vie, car arrive en retard à presque tous ses cours et a du mal à gagner de l'argent pour payer son loyer."
   },
   {
     "id": "spider-man-3-2007",
@@ -1538,7 +1628,8 @@
     "format": "live",
     "dependsOn": [
       "spider-man-2-2004"
-    ]
+    ],
+    "synopsis": "Cinq ans ont passé depuis la mort de Norman Osborn et trois années depuis celle du Docteur Octopus . Peter Parker a retrouvé un équilibre de vie et veut se marier avec Mary Jane . Pendant une nuit au parc, alors que les jeunes amoureux sont ensemble, une petite météorite tombe tout près du lieu où ils se trouvent et laisse s'échapper une matière visqueuse : un symbiote qui s'attache discrètement à la mobylette de Peter."
   },
   {
     "id": "the-amazing-spider-man-2012",
@@ -1550,7 +1641,8 @@
     "track": "amazing",
     "studio": "sony",
     "format": "live",
-    "dependsOn": []
+    "dependsOn": [],
+    "synopsis": "The Amazing Spider-Man est un comic book publié par Marvel Comics depuis mars 1963, dédié au personnage de Spider-Man."
   },
   {
     "id": "the-amazing-spider-man-2-2014",
@@ -1564,7 +1656,8 @@
     "format": "live",
     "dependsOn": [
       "the-amazing-spider-man-2012"
-    ]
+    ],
+    "synopsis": "Dans un flashback , Richard Parker , scientifique chez Oscorp Industries , enregistre un message vidéo pour expliquer sa disparition. Plus tard, le scientifique et sa femme Mary , sont à bord d'un avion privé détourné par un assassin envoyé pour les tuer lui et son épouse. Alors que Mary est dans les toilettes, Richard de son côté se bat victorieusement contre l'assassin, mais la lutte qui s'ensuit provoque le crash de l'avion, les tuant tous, après le téléchargement de la vidéo. De retour dans le présent, Peter Parker continue à combattre le crime sous l'identité secrète de Spider-Man."
   },
   {
     "id": "x-men-97-s1-2024",
@@ -1582,7 +1675,8 @@
     "optional": true,
     "dependsOnOptional": [
       "x-men-2000"
-    ]
+    ],
+    "synopsis": "X-Men '97 est une série d'animation américaine créée par Beau DeMayo et diffusée depuis le 20 mars 2024 sur Disney+. Basée sur les personnages de Marvel Comics X-Men, elle fait suite à la série X-Men diffusée entre 1992 et 1997 et fait donc partie de la continuité Marvel Animated Universe (MAU). X-Men '97 est officiellement annoncée en novembre 2021."
   },
   {
     "id": "x-men-97-s2-2026",
@@ -1597,7 +1691,8 @@
     "dependsOn": [
       "x-men-97-s1-2024"
     ],
-    "optional": true
+    "optional": true,
+    "synopsis": "X-Men '97 est une série d'animation américaine créée par Beau DeMayo et diffusée depuis le 20 mars 2024 sur Disney+. Basée sur les personnages de Marvel Comics X-Men, elle fait suite à la série X-Men diffusée entre 1992 et 1997 et fait donc partie de la continuité Marvel Animated Universe (MAU). X-Men '97 est officiellement annoncée en novembre 2021."
   },
   {
     "id": "x-men-97-s3-2027",
@@ -1626,7 +1721,8 @@
     "studio": "sony",
     "format": "live",
     "dependsOn": [],
-    "optional": true
+    "optional": true,
+    "synopsis": "Lors d'une expédition d'exploration, un vaisseau spatial de la Life Foundation (en) retourne sur Terre avec à son bord quatre échantillons de symbiotes extraterrestres. Durant l'entrée dans l'atmosphère terrestre, le vaisseau connaît une avarie et s'écrase dans l'est de la Malaisie . Depuis son immense complexe à San Francisco , le D Carlton Drake ( Riz Ahmed ), puissant et mystérieux PDG de la fondation, gère les opérations. Il parvient à faire rapatrier trois des quatre échantillons. Le quatrième s'est enfui en prenant possession du corps d'une ambulancière, puis d'une femme âgée."
   },
   {
     "id": "venom-let-there-be-carnage-2021",
@@ -1641,7 +1737,8 @@
     "dependsOn": [
       "venom-2018"
     ],
-    "optional": true
+    "optional": true,
+    "synopsis": "En 1996, le jeune Cletus Kasady regarde impuissant son amour, Frances Barrison , être transférée du St. Estes Home for Unwanted Children au Ravencroft Institut . En chemin, elle utilise ses pouvoirs de cri sonique pour s'échapper et attaque le jeune policier Patrick Mulligan . Il tire une balle dans l'œil droit de Barrison, qui tombe du camion, et souffre d'une blessure à l'oreille à cause du cri. À l'insu de Mulligan, qui croit l'avoir tuée, Barrison est emmenée dans l'établissement, qui est adapté contre ses pouvoirs. De nos jours, Mulligan, maintenant détective, contacte Eddie Brock pour parler à Kasady, devenu un tueur en série qui refuse de parler à quiconque sauf à Eddie."
   },
   {
     "id": "morbius-2022",
@@ -1658,7 +1755,8 @@
     "dependsOnOptional": [
       "venom-2018",
       "spider-man-no-way-home-2021"
-    ]
+    ],
+    "synopsis": "En Grèce , le jeune Michael Morbius , âgé de 10 ans fait la connaissance de Lucian, son nouveau frère adoptif qu'il surnomme « Milo ». Tous deux sont atteints d'une maladie sanguine grave qui les rend faibles et sont adoptés par le directeur de l'hôpital, Emil Nicholas. Après que Michael a réparé la pompe à sang de Milo avec le ressort d'un stylo, Nicholas décide de l'envoyer dans une école pour enfants surdoués à New-York , en lui promettant de continuer à s'occuper de Milo. 25 ans plus tard, Michael, désormais médecin, refuse le prix Nobel qu'il vient de recevoir pour ses travaux sur le sang synthétique."
   },
   {
     "id": "madame-web-2024",
@@ -1671,7 +1769,8 @@
     "studio": "sony",
     "format": "live",
     "dependsOn": [],
-    "optional": true
+    "optional": true,
+    "synopsis": "En 1973, Constance Webb ( Kerry Bishé ), enceinte, explore la jungle péruvienne à la recherche d'une araignée aux capacités spéciales, dans un but altruiste. Elle est accompagnée dans sa quête par Ezekiel Sims (en) ( Tahar Rahim ). Lui aussi recherche cette araignée, mais pour son profit personnel. Il fouille le campement et consulte les notes de Constance. Constance arrive joyeuse avec l'araignée qu'elle a capturée dans un bocal. Ezekiel abat les autres personnes présentes, exige qu'elle lui donne l'araignée, elle refuse, il tente de s'en emparer, elle résiste. Dans la lutte, un coup de feu retentit, Constance qui a reçu la balle s'écroule, Ezekiel s'empare du bocal et s'enfuit."
   },
   {
     "id": "venom-the-last-dance-2024",
@@ -1689,7 +1788,8 @@
     "optional": true,
     "dependsOnOptional": [
       "spider-man-no-way-home-2021"
-    ]
+    ],
+    "synopsis": "Eddie Brock , transporté dans l'univers de Peter Parker avec son symbiote Venom, est très impressionné du nombre de super-héros qui s'y trouvent. En raison du dernier sort du Dr Strange , Eddie est renvoyé dans son monde , ignorant qu'il a laissé par inadvertance une partie du symbiote derrière lui. Le film s'ouvre sur Eddie Brock et le symbiote Venom, plongés dans une atmosphère trouble, accoudés au bar d’une petite ville mexicaine. La scène est imprégnée de fatigue et de tensions après leur récente confrontation avec Carnage. Ivre, Venom s’exprime bruyamment, attirant l’attention des autres clients du bar, tandis qu’Eddie, visiblement las, tente de rester discret."
   },
   {
     "id": "kraven-the-hunter-2024",
@@ -1702,7 +1802,8 @@
     "studio": "sony",
     "format": "live",
     "dependsOn": [],
-    "optional": true
+    "optional": true,
+    "synopsis": "Kraven est transporté dans un goulag . Après une altercation avec les gardes d’un caïd de la prison, Seymon Chorney, il le confronte puis le tue dans la cellule ainsi que ses hommes de mains. Puis il entame sa fuite hors des murs de la prison grâce à ses capacités exceptionnelles. Après avoir bondi par-dessus les murs d’enceinte de la prison, il rejoint un avion placé là pour s’envoler vers des contrées inconnues. Le lendemain, les gardes du goulag découvrent un corps qui n'est autre que celui du prisonnier 0864 dont Kraven a usurpé l'identité, et se demandent : « Qui a tué Chorney ? » ."
   },
   {
     "id": "spider-noir-2026",
@@ -1715,7 +1816,8 @@
     "studio": "sony",
     "format": "live",
     "dependsOn": [],
-    "optional": true
+    "optional": true,
+    "synopsis": "Dans un New York alternatif des années 1930 , Ben Reilly a longtemps été le seul et unique super-héros de la ville. Aujourd'hui, il a raccroché depuis 5 ans et le décès de celle qu'il voulait épouser. Il est aujourd'hui un détective privé vieillissant et malchanceux. Sa secrétaire Janet Ruiz tente tant bien que mal de faire tourner ses affaires. Une affaire le mène à se mêler des affaires de l'homme le plus puissant de la ville, Silvermane . Ben peut compter sur l'aide de Janet et de son meilleur ami, le journaliste Robbie Robertson ."
   },
   {
     "id": "daredevil-s1-2015",
@@ -1727,7 +1829,8 @@
     "track": "street",
     "studio": "netflix",
     "format": "live",
-    "dependsOn": []
+    "dependsOn": [],
+    "synopsis": "Aveugle depuis ses neuf ans à la suite d'un accident, Matt Murdock bénéficie d'une acuité extraordinaire de ses autres sens. Avocat le jour, il devient le super-héros Daredevil lorsque la nuit tombe, afin de lutter contre l’injustice à New York , plus particulièrement dans le quartier de Hell's Kitchen , corrompu par la criminalité depuis sa reconstruction après l'attaque des Chitauris (lors des événements du film Avengers )."
   },
   {
     "id": "jessica-jones-s1-2015",
@@ -1739,7 +1842,8 @@
     "track": "street",
     "studio": "netflix",
     "format": "live",
-    "dependsOn": []
+    "dependsOn": [],
+    "synopsis": "Jessica Jones , souffrant de stress post-traumatique à la suite d'une confrontation avec Kilgrave , a remis au placard ses envies d'être une super-héroïne, afin d'ouvrir une agence de détective située dans le quartier d' East Village . Malgré le soutien de Trish Walker , sa sœur adoptive, elle ne parvient pas totalement à tourner la page. Lors d'une nouvelle enquête, ses anciens démons vont ressurgir."
   },
   {
     "id": "daredevil-s2-2016",
@@ -1753,7 +1857,8 @@
     "format": "live",
     "dependsOn": [
       "daredevil-s1-2015"
-    ]
+    ],
+    "synopsis": "Aveugle depuis ses neuf ans à la suite d'un accident, Matt Murdock bénéficie d'une acuité extraordinaire de ses autres sens. Avocat le jour, il devient le super-héros Daredevil lorsque la nuit tombe, afin de lutter contre l’injustice à New York , plus particulièrement dans le quartier de Hell's Kitchen , corrompu par la criminalité depuis sa reconstruction après l'attaque des Chitauris (lors des événements du film Avengers )."
   },
   {
     "id": "luke-cage-s1-2016",
@@ -1767,7 +1872,8 @@
     "format": "live",
     "dependsOn": [
       "jessica-jones-s1-2015"
-    ]
+    ],
+    "synopsis": "À la suite d'une expérience qui lui a donné une force surhumaine et une peau indestructible, Luke Cage (né Carl Lucas) s'est réfugié à Harlem où il multiplie les petits boulots. Quand une nouvelle guerre de gangs se prépare, il va devoir choisir d'utiliser ou non ses pouvoirs pour combattre le crime et protéger son quartier."
   },
   {
     "id": "iron-fist-s1-2017",
@@ -1780,7 +1886,8 @@
     "studio": "netflix",
     "format": "live",
     "dependsOn": [],
-    "optional": true
+    "optional": true,
+    "synopsis": "Le milliardaire disparu, Daniel \"Danny\" Rand, est de retour à New York, après quinze ans d'absence, pour reprendre l'entreprise familiale. Mais pour y parvenir, il devra affronter la corruption et le crime qui gangrènent ses proches. Pour cela, il pourra compter sur sa connaissance des arts martiaux et sa capacité à utiliser le Poing d'acier , une technique étudiée auprès des moines de K'un L'un. Il aura dans son combat de précieuses alliées telles que Colleen Wing et Claire Temple."
   },
   {
     "id": "the-defenders-2017",
@@ -1797,7 +1904,8 @@
       "jessica-jones-s1-2015",
       "luke-cage-s1-2016",
       "iron-fist-s1-2017"
-    ]
+    ],
+    "synopsis": "Iron Fist assemble autour de lui une équipe de super-héros composée de Jessica Jones , Luke Cage et Daredevil dans le but de protéger New York d'une terrible menace, La Main , dirigée par Alexandra Reid."
   },
   {
     "id": "the-punisher-s1-2017",
@@ -1811,7 +1919,8 @@
     "format": "live",
     "dependsOn": [
       "daredevil-s2-2016"
-    ]
+    ],
+    "synopsis": "Hanté par l'assassinat de sa famille, l'ancien Marine Frank Castle devient un justicier connu dans le milieu criminel comme le Punisher , qui vise à venger le meurtre des siens par tous les moyens nécessaires. ↑ (en) « Jon Bernthal Cast as Frank Castle in the Netflix Original Series Marvel's Daredevil », Marvel Comics , 9 juin 2015 (consulté le 3 novembre 2016 ) ↑ (en) « The Punisher Netflix Series Updates: Is Jon Bernthal Filming Now? », Den of Geek, 3 octobre 2016 (consulté le 3 novembre 2016 )"
   },
   {
     "id": "jessica-jones-s2-2018",
@@ -1826,7 +1935,8 @@
     "dependsOn": [
       "the-defenders-2017"
     ],
-    "optional": true
+    "optional": true,
+    "synopsis": "Jessica Jones , souffrant de stress post-traumatique à la suite d'une confrontation avec Kilgrave , a remis au placard ses envies d'être une super-héroïne, afin d'ouvrir une agence de détective située dans le quartier d' East Village . Malgré le soutien de Trish Walker , sa sœur adoptive, elle ne parvient pas totalement à tourner la page. Lors d'une nouvelle enquête, ses anciens démons vont ressurgir."
   },
   {
     "id": "luke-cage-s2-2018",
@@ -1841,7 +1951,8 @@
     "dependsOn": [
       "the-defenders-2017"
     ],
-    "optional": true
+    "optional": true,
+    "synopsis": "À la suite d'une expérience qui lui a donné une force surhumaine et une peau indestructible, Luke Cage (né Carl Lucas) s'est réfugié à Harlem où il multiplie les petits boulots. Quand une nouvelle guerre de gangs se prépare, il va devoir choisir d'utiliser ou non ses pouvoirs pour combattre le crime et protéger son quartier."
   },
   {
     "id": "iron-fist-s2-2018",
@@ -1856,7 +1967,8 @@
     "dependsOn": [
       "the-defenders-2017"
     ],
-    "optional": true
+    "optional": true,
+    "synopsis": "Le milliardaire disparu, Daniel \"Danny\" Rand, est de retour à New York, après quinze ans d'absence, pour reprendre l'entreprise familiale. Mais pour y parvenir, il devra affronter la corruption et le crime qui gangrènent ses proches. Pour cela, il pourra compter sur sa connaissance des arts martiaux et sa capacité à utiliser le Poing d'acier , une technique étudiée auprès des moines de K'un L'un. Il aura dans son combat de précieuses alliées telles que Colleen Wing et Claire Temple."
   },
   {
     "id": "daredevil-s3-2018",
@@ -1870,7 +1982,8 @@
     "format": "live",
     "dependsOn": [
       "the-defenders-2017"
-    ]
+    ],
+    "synopsis": "Aveugle depuis ses neuf ans à la suite d'un accident, Matt Murdock bénéficie d'une acuité extraordinaire de ses autres sens. Avocat le jour, il devient le super-héros Daredevil lorsque la nuit tombe, afin de lutter contre l’injustice à New York , plus particulièrement dans le quartier de Hell's Kitchen , corrompu par la criminalité depuis sa reconstruction après l'attaque des Chitauris (lors des événements du film Avengers )."
   },
   {
     "id": "the-punisher-s2-2019",
@@ -1884,7 +1997,8 @@
     "format": "live",
     "dependsOn": [
       "the-punisher-s1-2017"
-    ]
+    ],
+    "synopsis": "Hanté par l'assassinat de sa famille, l'ancien Marine Frank Castle devient un justicier connu dans le milieu criminel comme le Punisher , qui vise à venger le meurtre des siens par tous les moyens nécessaires. ↑ (en) « Jon Bernthal Cast as Frank Castle in the Netflix Original Series Marvel's Daredevil », Marvel Comics , 9 juin 2015 (consulté le 3 novembre 2016 ) ↑ (en) « The Punisher Netflix Series Updates: Is Jon Bernthal Filming Now? », Den of Geek, 3 octobre 2016 (consulté le 3 novembre 2016 )"
   },
   {
     "id": "jessica-jones-s3-2019",
@@ -1899,7 +2013,8 @@
     "dependsOn": [
       "jessica-jones-s2-2018"
     ],
-    "optional": true
+    "optional": true,
+    "synopsis": "Jessica Jones , souffrant de stress post-traumatique à la suite d'une confrontation avec Kilgrave , a remis au placard ses envies d'être une super-héroïne, afin d'ouvrir une agence de détective située dans le quartier d' East Village . Malgré le soutien de Trish Walker , sa sœur adoptive, elle ne parvient pas totalement à tourner la page. Lors d'une nouvelle enquête, ses anciens démons vont ressurgir."
   },
   {
     "id": "spider-man-into-the-spider-verse-2018",
@@ -1912,7 +2027,8 @@
     "studio": "sony-animation",
     "format": "animated",
     "dependsOn": [],
-    "optional": true
+    "optional": true,
+    "synopsis": "Le film commence par un monologue au cours duquel Peter Parker, alias Spider-Man, se présente au spectateur, en retraçant les moments les plus marquants de sa vie de super-héros. Miles Morales , adolescent habitant le quartier de Brooklyn, à New York, vient de rejoindre la prestigieuse Visions Academy, dans laquelle ses parents, le lieutenant de police Jefferson et l'infirmière Rio, l'ont inscrit. Mais le jeune garçon ne se sent pas à sa place au sein de cette école dans laquelle il n'a aucun ami et qu'il juge élitiste, au point de chercher à n'obtenir que de mauvais résultats pour en être expulsé."
   },
   {
     "id": "spider-man-across-the-spider-verse-2023",
@@ -1930,7 +2046,8 @@
     "optional": true,
     "dependsOnOptional": [
       "spider-man-no-way-home-2021"
-    ]
+    ],
+    "synopsis": "À la suite des événements du premier film , tous les Spider-Men sont retournés dans leurs univers respectifs et Miles Morales est devenu le Spider-Man de sa dimension. Sur la Terre-65B, Gwen Stacy, alias Spider-Woman , n'arrive pas à oublier son nouvel ami et tente difficilement de revenir à ses activités super-héroïques. Elle se rappelle son meilleur ami, le Peter Parker de son univers, devenu le Lézard après avoir bu un sérum pour devenir un super-héros peu de temps après que Gwen soit devenue Spider-Woman. Peter attaque alors sous sa nouvelle forme les élèves qui le harcelaient lors de la fête du lycée."
   },
   {
     "id": "spider-man-beyond-the-spider-verse-2027",
@@ -1945,7 +2062,8 @@
     "dependsOn": [
       "spider-man-across-the-spider-verse-2023"
     ],
-    "optional": true
+    "optional": true,
+    "synopsis": "Cette section est vide, insuffisamment détaillée ou incomplète. Votre aide est la bienvenue ! Comment faire ?"
   },
   {
     "id": "fantastic-four-2005",
@@ -1957,7 +2075,8 @@
     "track": "fantastic",
     "studio": "fox",
     "format": "live",
-    "dependsOn": []
+    "dependsOn": [],
+    "synopsis": "Reed Richards , un savant, son ami Ben Grimm , son ex Susan Storm , une spécialiste en génétique, et le frère pilote de cette dernière, Johnny Storm , partent dans l'espace, avec leur sponsor Victor Von Fatalis , afin d'étudier les effets d'une tempête cosmique que Reed suspecte d'être la cause de l'évolution des organismes vivants. Alors que Fatalis fait à Susan une demande en mariage, la perturbation arrive plus tôt que prévu. Ben, à l'extérieur, est le plus exposé aux rayons cosmiques , tandis que Fatalis, qui tente de s'isoler et d'abandonner les autres, est moins touché."
   },
   {
     "id": "fantastic-four-rise-of-the-silver-surfer-2007",
@@ -1971,7 +2090,8 @@
     "format": "live",
     "dependsOn": [
       "fantastic-four-2005"
-    ]
+    ],
+    "synopsis": "Le gouvernement américain demande à Reed Richards de traquer un mystérieux objet ressemblant à une météorite qui a pénétré l' atmosphère terrestre . Ce dernier crée de vastes cratères et sa présence semble provoquer des fluctuations météorologiques et des coupures de courant. Pendant ce temps, Reed et sa fiancée, Susan Storm , qui préparent leur mariage, envisagent de mettre un terme à leurs activités de super-héros au sein des Quatre Fantastiques . La cérémonie de mariage de Reed et Susan est interrompue par un phénomène qui approche New York ."
   },
   {
     "id": "fant4stic-2015",
@@ -1984,7 +2104,8 @@
     "studio": "fox",
     "format": "live",
     "dependsOn": [],
-    "optional": true
+    "optional": true,
+    "synopsis": "Les 4 Fantastiques (Fantastic Four) est un film de super-héros américano-germano-britannique réalisé par Josh Trank et sorti en 2015. Le film met en vedette Les Quatre Fantastiques, une équipe de super-héros créée par Jack Kirby et Stan Lee pour les comics Marvel. C'est le troisième film sur ces personnages développé par la 20th Century Fox après Les Quatre Fantastiques (2005) et Les Quatre Fantastiques et le Surfer d'argent (2007)."
   },
   {
     "id": "agents-of-shield-s1-2013",
@@ -1999,7 +2120,8 @@
     "dependsOn": [
       "the-avengers-2012"
     ],
-    "optional": true
+    "optional": true,
+    "synopsis": "Marvel : Les Agents du SHIELD (Marvel's Agents of S.H.I.E.L.D.) est une série télévisée américaine de super-héros en 136 épisodes de 45 minutes déclinés en sept saisons, créée par Joss Whedon, Jed Whedon et Maurissa Tancharoen d'après les comics Marvel de Stan Lee et Jack Kirby. Produite par Marvel Television et ABC Studios. C'est une série dérivée du film Avengers et fait partie de l'univers cinématographique Marvel."
   },
   {
     "id": "agents-of-shield-s2-2014",
@@ -2017,7 +2139,8 @@
     "optional": true,
     "dependsOnOptional": [
       "captain-america-the-winter-soldier-2014"
-    ]
+    ],
+    "synopsis": "Après la mort du traître John Garrett et le démantèlement de la Cellule Centipède d'HYDRA, Phil Coulson se donne pour mission de reconstruire le S.H.I.E.L.D. ; une mission particulièrement difficile : beaucoup de personnes sont mortes, la tentative d'assassinat sur Fitz et Simmons a causé de graves séquelles au premier, et le nouveau directeur de l'agence ne sait plus à qui se fier après la trahison de Ward. D'autant qu'il reste de très nombreux partisans d'HYDRA parmi les survivants."
   },
   {
     "id": "agents-of-shield-double-agent-2015",
@@ -2050,7 +2173,8 @@
     "optional": true,
     "dependsOnOptional": [
       "agent-carter-one-shot-2013"
-    ]
+    ],
+    "synopsis": "En 1946 , à la suite de la Seconde Guerre mondiale , la paix n'a pas aidé Peggy Carter qui se retrouve marginalisée au retour des hommes, rentrés du combat. Alors qu'elle travaille pour la SSR ( Section Scientifique de Réserve ), Peggy doit trouver un équilibre entre un poste administratif et des missions secrètes qu'elle effectue pour Howard Stark , tout en tentant de vivre sa vie de femme célibataire dans les États-Unis des années 1940 , après avoir perdu l’homme de sa vie, Steve Rogers alias Captain America . ↑ Erreur de référence : Balise &lt;ref&gt; incorrecte : aucun texte n’a été fourni pour les références nommées \"Synopsis\""
   },
   {
     "id": "agent-carter-s2-2016",
@@ -2065,7 +2189,8 @@
     "dependsOn": [
       "agent-carter-s1-2015"
     ],
-    "optional": true
+    "optional": true,
+    "synopsis": "En 1946 , à la suite de la Seconde Guerre mondiale , la paix n'a pas aidé Peggy Carter qui se retrouve marginalisée au retour des hommes, rentrés du combat. Alors qu'elle travaille pour la SSR ( Section Scientifique de Réserve ), Peggy doit trouver un équilibre entre un poste administratif et des missions secrètes qu'elle effectue pour Howard Stark , tout en tentant de vivre sa vie de femme célibataire dans les États-Unis des années 1940 , après avoir perdu l’homme de sa vie, Steve Rogers alias Captain America . ↑ Erreur de référence : Balise &lt;ref&gt; incorrecte : aucun texte n’a été fourni pour les références nommées \"Synopsis\""
   },
   {
     "id": "agents-of-shield-s3-2015",
@@ -2080,7 +2205,8 @@
     "dependsOn": [
       "agents-of-shield-s2-2014"
     ],
-    "optional": true
+    "optional": true,
+    "synopsis": "Après la victoire du SHIELD face aux Inhumains d'Outre-Monde, Coulson et son agence doivent maintenant faire face à de nombreuses apparitions de nouveaux Inhumains. Par ailleurs, ils n'auront plus aucun soutien du gouvernement après les évènements de Sokovie et la création d'une unité gouvernementale pour faire face à la menace des Inhumains, l'ATCU ( Advanced Threat Containement Unit , traduit par Agence Tactique de Confinement d'Urgence dans la version française)."
   },
   {
     "id": "agents-of-shield-s4-2016",
@@ -2095,7 +2221,8 @@
     "dependsOn": [
       "agents-of-shield-s3-2015"
     ],
-    "optional": true
+    "optional": true,
+    "synopsis": "Après avoir signé les Accords de Sokovie et réussi – définitivement – à éradiquer HYDRA , le SHIELD est redevenu une agence légale de renseignement, et n’a donc plus besoin d’opérer dans l’ombre. Alors que le reste du monde est persuadé que Coulson est mort au cours de l’invasion des Chitauris à New-York ( Avengers ) , ce dernier a cédé son poste de directeur du SHIELD à Jeffrey Mace, un Membre de la délégation américaine à l'ONU qui s'est distingué lors de l’attentat de Vienne . Coulson est ainsi redevenu un simple agent de terrain dont la principale mission est de surveiller et d’entrer en contact avec les Inhumains avec l’aide de Mack."
   },
   {
     "id": "agents-of-shield-slingshot-2016",
@@ -2125,7 +2252,8 @@
     "dependsOn": [
       "agents-of-shield-s4-2016"
     ],
-    "optional": true
+    "optional": true,
+    "synopsis": "Après s'être fait arrêter par les autorités pour les événements liés à AIDA et à la Charpente, l'équipe du SHIELD se fait avaler par un monolithe blanc qui les fait voyager dans le temps : ils se retrouvent en 2091 dans une station spatiale dirigée par les Krees, alors que la Terre a été détruite. Ils vont devoir découvrir comment retourner dans leur époque, tout en aidant les derniers humains et inhumains opprimés par Kasius et Sinara, les deux Krees aux commandes de la station."
   },
   {
     "id": "agents-of-shield-s6-2019",
@@ -2140,7 +2268,8 @@
     "dependsOn": [
       "agents-of-shield-s5-2017"
     ],
-    "optional": true
+    "optional": true,
+    "synopsis": "Un an a passé et l'équipe est divisée en deux. Dans l'espace, Daisy et Jemma sont à la recherche du vaisseau où se trouve Fitz qui est cryogénisé et vont se retrouver face à des traqueurs Chronicoms qui veulent le capturer. Sur Terre, Mack doit à présent assumer les commandes et enquêter sur d'étranges évènements qui se produisent à travers le pays et qui semblent liés à une équipe d'aliens dont le chef n'est autre que la copie de Coulson, appelé \"Sarge\"."
   },
   {
     "id": "agents-of-shield-s7-2020",
@@ -2158,7 +2287,8 @@
     "optional": true,
     "dependsOnOptional": [
       "agent-carter-s2-2016"
-    ]
+    ],
+    "synopsis": "Rejoints par un LMD amélioré à l'apparence de Phil Coulson , les agents du SHIELD sont transportés dans le temps et atterrissent à New York en 1931. Avec leur tout nouveau Zephyr capable de voyager dans le temps, ils se lancent à la poursuite des Chronicoms, déterminés à détruire l'agence avant même qu'elle ne soit créée."
   },
   {
     "id": "inhumans-2017",
@@ -2173,7 +2303,8 @@
     "dependsOn": [
       "agents-of-shield-s3-2015"
     ],
-    "optional": true
+    "optional": true,
+    "synopsis": "Sur la face cachée de la Lune, la cité d'Attilan cache une communauté d'Inhumains vivant depuis plusieurs générations loin de la Terre. Alors que des Inhumains réapparaissent sur Terre après que des cristaux tératogènes ont été libérés en mer, le règne du roi Blackagar Boltagon, à la voix destructrice, est menacé par son frère Maximus, un Inhumain sans pouvoirs qui aspire à ce que ses semblables reprennent leur place sur Terre. La conspiration va forcer le roi, la reine Médusa, son conseiller Karnak et le chef de la garde royale Gorgone à trouver refuge sur Terre, sur l'île d'Oahu, pendant que Maximus prend le pouvoir."
   },
   {
     "id": "cloak-and-dagger-s1-2018",
@@ -2186,7 +2317,8 @@
     "studio": "freeform",
     "format": "live",
     "dependsOn": [],
-    "optional": true
+    "optional": true,
+    "synopsis": "À La Nouvelle-Orléans , deux adolescents originaires de milieux différents semblent liés par des super-pouvoirs acquis lors de la mystérieuse explosion d'une plateforme pétrolière de la Roxxon Corporation. Tandy Bowen est la fille d'un employé de la compagnie mort lors de l'explosion. Enfant, elle faisait partie de la haute société de la ville. Aujourd'hui, la jeune fille est une voleuse qui détrousse les riches avec son petit ami Liam pour gagner sa vie. Tyrone Johnson vient d'une famille qui a su gravir les échelons grâce au courage de sa mère."
   },
   {
     "id": "cloak-and-dagger-s2-2019",
@@ -2201,7 +2333,8 @@
     "dependsOn": [
       "cloak-and-dagger-s1-2018"
     ],
-    "optional": true
+    "optional": true,
+    "synopsis": "À La Nouvelle-Orléans , deux adolescents originaires de milieux différents semblent liés par des super-pouvoirs acquis lors de la mystérieuse explosion d'une plateforme pétrolière de la Roxxon Corporation. Tandy Bowen est la fille d'un employé de la compagnie mort lors de l'explosion. Enfant, elle faisait partie de la haute société de la ville. Aujourd'hui, la jeune fille est une voleuse qui détrousse les riches avec son petit ami Liam pour gagner sa vie. Tyrone Johnson vient d'une famille qui a su gravir les échelons grâce au courage de sa mère."
   },
   {
     "id": "runaways-s1-2017",
@@ -2214,7 +2347,8 @@
     "studio": "hulu",
     "format": "live",
     "dependsOn": [],
-    "optional": true
+    "optional": true,
+    "synopsis": "Tous les adolescents pensent leurs parents diaboliques, mais s'ils l'étaient vraiment ? Six ados de Los Angeles découvrent un terrible secret et comprennent que leurs parents leur mentent depuis toujours. Mais que cherchent ces derniers ? Et pourquoi ? Tandis que les jeunes enquêtent, les adultes commencent à soupçonner leurs enfants de leur cacher quelque chose. Au moment où les adultes se rapprochent de la vérité, les jeunes mettent au jour un plan aux conséquences dévastatrices. Désormais, l'improbable groupe d'ados doit faire équipe pour arrêter les parents avant qu'il ne soit trop tard."
   },
   {
     "id": "runaways-s2-2018",
@@ -2229,7 +2363,8 @@
     "dependsOn": [
       "runaways-s1-2017"
     ],
-    "optional": true
+    "optional": true,
+    "synopsis": "Tous les adolescents pensent leurs parents diaboliques, mais s'ils l'étaient vraiment ? Six ados de Los Angeles découvrent un terrible secret et comprennent que leurs parents leur mentent depuis toujours. Mais que cherchent ces derniers ? Et pourquoi ? Tandis que les jeunes enquêtent, les adultes commencent à soupçonner leurs enfants de leur cacher quelque chose. Au moment où les adultes se rapprochent de la vérité, les jeunes mettent au jour un plan aux conséquences dévastatrices. Désormais, l'improbable groupe d'ados doit faire équipe pour arrêter les parents avant qu'il ne soit trop tard."
   },
   {
     "id": "runaways-s3-2019",
@@ -2245,7 +2380,8 @@
       "runaways-s2-2018",
       "cloak-and-dagger-s2-2019"
     ],
-    "optional": true
+    "optional": true,
+    "synopsis": "Tous les adolescents pensent leurs parents diaboliques, mais s'ils l'étaient vraiment ? Six ados de Los Angeles découvrent un terrible secret et comprennent que leurs parents leur mentent depuis toujours. Mais que cherchent ces derniers ? Et pourquoi ? Tandis que les jeunes enquêtent, les adultes commencent à soupçonner leurs enfants de leur cacher quelque chose. Au moment où les adultes se rapprochent de la vérité, les jeunes mettent au jour un plan aux conséquences dévastatrices. Désormais, l'improbable groupe d'ados doit faire équipe pour arrêter les parents avant qu'il ne soit trop tard."
   },
   {
     "id": "legion-s1-2017",
@@ -2258,7 +2394,8 @@
     "studio": "fox",
     "format": "live",
     "dependsOn": [],
-    "optional": true
+    "optional": true,
+    "synopsis": "David Haller a été diagnostiqué schizophrène pendant son jeune âge, et a donc été interné dans différents hôpitaux psychiatriques depuis. Mais à la suite d'une rencontre inattendue avec un autre patient, Haller se rend compte qu'il a bien plus qu'une maladie mentale."
   },
   {
     "id": "legion-s2-2018",
@@ -2273,7 +2410,8 @@
     "dependsOn": [
       "legion-s1-2017"
     ],
-    "optional": true
+    "optional": true,
+    "synopsis": "David Haller a été diagnostiqué schizophrène pendant son jeune âge, et a donc été interné dans différents hôpitaux psychiatriques depuis. Mais à la suite d'une rencontre inattendue avec un autre patient, Haller se rend compte qu'il a bien plus qu'une maladie mentale."
   },
   {
     "id": "legion-s3-2019",
@@ -2288,7 +2426,8 @@
     "dependsOn": [
       "legion-s2-2018"
     ],
-    "optional": true
+    "optional": true,
+    "synopsis": "David Haller a été diagnostiqué schizophrène pendant son jeune âge, et a donc été interné dans différents hôpitaux psychiatriques depuis. Mais à la suite d'une rencontre inattendue avec un autre patient, Haller se rend compte qu'il a bien plus qu'une maladie mentale."
   },
   {
     "id": "the-gifted-s1-2017",
@@ -2301,7 +2440,8 @@
     "studio": "fox",
     "format": "live",
     "dependsOn": [],
-    "optional": true
+    "optional": true,
+    "synopsis": "Reed et Caitlin Strucker prennent la fuite quand ils découvrent que leurs enfants, Lauren et Andy, sont des mutants . Alors que les X-Men ont disparu, ils rejoignent un groupe de mutants fuyant le gouvernement, et s'efforcent dès lors de survivre."
   },
   {
     "id": "the-gifted-s2-2018",
@@ -2316,7 +2456,8 @@
     "dependsOn": [
       "the-gifted-s1-2017"
     ],
-    "optional": true
+    "optional": true,
+    "synopsis": "Reed et Caitlin Strucker prennent la fuite quand ils découvrent que leurs enfants, Lauren et Andy, sont des mutants . Alors que les X-Men ont disparu, ils rejoignent un groupe de mutants fuyant le gouvernement, et s'efforcent dès lors de survivre."
   },
   {
     "id": "blade-1998",
@@ -2329,7 +2470,8 @@
     "studio": "new-line",
     "format": "live",
     "dependsOn": [],
-    "optional": true
+    "optional": true,
+    "synopsis": "Blade est un film américain réalisé par Stephen Norrington et sorti en 1998. Il met en scène le personnage du même nom créé par Marv Wolfman et Gene Colan en 1973 et édité par Marvel Comics. Wesley Snipes tient le rôle-titre, un être mi-humain, mi-vampire, dont la mère, mordue pendant sa grossesse, est malheureusement morte en couches. Kris Kristofferson incarne quant à lui Abraham Whistler, qui l'a recueilli lors de son adolescence."
   },
   {
     "id": "blade-ii-2002",
@@ -2344,7 +2486,8 @@
     "dependsOn": [
       "blade-1998"
     ],
-    "optional": true
+    "optional": true,
+    "synopsis": "Deux années se sont écoulées depuis la victoire de Blade sur Deacon Frost, le « diurnambule » continue sa chasse aux suceurs de sang tout en cherchant Abraham Whistler , son père adoptif et mentor, laissé pour mort dans le premier film. En réalité celui-ci a succombé au virus du vampirisme et donc survécu. Blade l’a cherché à travers la Russie et en Europe de l'Est , enrôlant au passage un jeune homme surnommé Scud afin de lui concevoir une nouvelle ligne d’équipements et d’armes. Dans la première scène du film, Blade combat une grande bande de vampires, n’en laissant qu'un seul vivant."
   },
   {
     "id": "blade-trinity-2004",
@@ -2359,7 +2502,8 @@
     "dependsOn": [
       "blade-ii-2002"
     ],
-    "optional": true
+    "optional": true,
+    "synopsis": "Quelque part en Syrie , des vampires explorent une ancienne tombe dans le désert, supposée appartenir à Dracula , le premier de tous les vampires. Aux États-Unis, pour ôter toute liberté de mouvement à Blade, les vampires lui tendent un piège afin qu'il tue un familier humain, ce qui déclenche une chasse à l'homme mené par l'agent Ray Cumberland, qui prend Blade pour un dangereux psychopathe. Les agents du FBI réussissent à localiser le repaire de Blade, et dans le raid qui s'ensuit, Abraham Whistler, son mentor de toujours, est tué. Dévasté par le chagrin et encerclé, Blade est arrêté."
   },
   {
     "id": "blade-the-series-2006",
@@ -2387,7 +2531,8 @@
     "studio": "fox",
     "format": "live",
     "dependsOn": [],
-    "optional": true
+    "optional": true,
+    "synopsis": "Matt Murdock est un petit garçon solitaire, timide et faible, souvent malmené par les petits délinquants de son quartier de Hell's Kitchen à Manhattan . Un jour, il surprend son père en train de racketter et s'enfuit. Peu de temps après, il perd la vue à la suite d'une exposition à des déchets radioactifs. Toutefois, à son réveil, tous ses autres sens sont exacerbés et il en découvre un sixième : un sens radar semblable à celui des chauve-souris qui lui permet de voir sans ses yeux."
   },
   {
     "id": "elektra-2005",
@@ -2402,7 +2547,8 @@
     "dependsOn": [
       "daredevil-2003"
     ],
-    "optional": true
+    "optional": true,
+    "synopsis": "Des années après avoir été assassinée par le tireur ( Colin Farrell ) et après avoir quitté le monde des vivants dans les bras de Daredevil ( Ben Affleck ) Elektra ( Jennifer Garner ) est ramenée d'entre les morts et apprend les Arts martiaux . Elle devient alors tueuse à gages. Mais un jour, elle est amenée à sauver la vie de ses proies, dont une mystérieuse adolescente qui lui ressemble."
   },
   {
     "id": "the-punisher-1989",
@@ -2428,7 +2574,8 @@
     "studio": "sony",
     "format": "live",
     "dependsOn": [],
-    "optional": true
+    "optional": true,
+    "synopsis": "Le film débute à l'époque de la conquête de l'Ouest . Le Diable, Méphisto ( Peter Fonda ), envoie son chasseur de primes , le Ghost Rider , dans la ville de San Venganza pour convaincre un millier d'âmes corrompues de signer un contrat avec le Diable. Comprenant que ses âmes donneraient à Méphisto la puissance nécessaire pour ramener l' Enfer sur Terre , le Ghost Rider refuse de lui donner ce contrat et part en cavale. Un siècle plus tard, Johnny Blaze ( Matt Long ), âgé de dix-sept ans, vit et travaille avec son père, un cascadeur et fumeur invétéré. Johnny est amoureux de Roxanne Simpson ( Raquel Alessi )."
   },
   {
     "id": "ghost-rider-spirit-of-vengeance-2012",
@@ -2443,7 +2590,8 @@
     "dependsOn": [
       "ghost-rider-2007"
     ],
-    "optional": true
+    "optional": true,
+    "synopsis": "Huit ans après les événements de San Venganza, Johnny Blaze alias Ghost Rider, isolé en Roumanie , tente de se séparer de sa malédiction. Un jour il reçoit la visite de Moreau, un homme de Dieu lui demandant de sauver Danny, un enfant capturé par Roarke (Méphisto) dans le but de renaître en lui. Il lui propose en échange de purifier son âme afin de renvoyer le démon qui est en lui en enfer. Une proposition que Johnny accepte, mais les choses vont se compliquer lorsque les hommes de Roarke les poursuivent."
   },
   {
     "id": "hulk-2003",
@@ -2456,7 +2604,8 @@
     "studio": "universal",
     "format": "live",
     "dependsOn": [],
-    "optional": true
+    "optional": true,
+    "synopsis": "David Banner est un chercheur en génétique qui s'intéresse aux processus de régénération et souhaite améliorer l' ADN humain. Il fait des recherches et expérimentations sur son propre corps. Sa femme, Edith Banner, donne naissance à leur fils Bruce. David Banner se rend compte que son ADN mutant s'est transmis à son fils. Il tente de trouver un remède à l'état de Bruce. En 1973, le gouvernement, représenté par le lieutenant-colonel Thaddeus « Thunderbolt » Ross , arrête ses recherches après avoir pris connaissance de ses dangereuses expériences."
   },
   {
     "id": "howard-the-duck-1986",
@@ -2482,7 +2631,8 @@
     "studio": "lionsgate",
     "format": "live",
     "dependsOn": [],
-    "optional": true
+    "optional": true,
+    "synopsis": "Ancien membre de la Delta Force , puis agent spécial du FBI , Frank Castle s'apprête à prendre sa retraite pour vivre une vie paisible aux côtés de sa femme et de son fils. Sa dernière opération a coûté la vie d'un des deux fils de Howard Saint ( John Travolta ), parrain de la mafia, et celui-ci veut se venger. Son deuxième fils et ses hommes tuent la femme et le fils de Frank Castle ainsi que toute sa famille, et laissent ce dernier pour mort. Mais Frank survit, et décide de se venger à son tour de Saint, sous le costume du justicier The Punisher ."
   },
   {
     "id": "helstrom-2020",
@@ -2495,7 +2645,8 @@
     "studio": "hulu",
     "format": "live",
     "dependsOn": [],
-    "optional": true
+    "optional": true,
+    "synopsis": "Helstrom est une série télévisée créée par Paul Zbyszewski pour le service de vidéo à la demande Hulu et diffusée à partir d'octobre 2020. Ne faisant pas partie de l'Univers cinématographique Marvel, elle met en scène les personnages de Daimon et Satana Hellstrom. Tous deux, enfants d'un serial killer et d'une femme possédée par un démon, enquêtent sur des affaires liées au surnaturel."
   },
   {
     "id": "x-men-tas-s1-1992",
@@ -2508,7 +2659,8 @@
     "studio": "fox",
     "format": "animated",
     "dependsOn": [],
-    "optional": true
+    "optional": true,
+    "synopsis": "Les mutants sont rejetés par la société et doivent ainsi vivre dans la clandestinité. Le professeur Charles Xavier , également mutant, décide alors de créer une école pour mutants, où ils pourront mener une « vie » normale tout en développant et maitrisant leurs pouvoirs. Charles Xavier se heurte cependant à la population et à des groupes extrémistes, mais également à d'autres mutants qui veulent combattre les humains."
   },
   {
     "id": "x-men-tas-s2-1993",
@@ -2523,7 +2675,8 @@
     "dependsOn": [
       "x-men-tas-s1-1992"
     ],
-    "optional": true
+    "optional": true,
+    "synopsis": "Les mutants sont rejetés par la société et doivent ainsi vivre dans la clandestinité. Le professeur Charles Xavier , également mutant, décide alors de créer une école pour mutants, où ils pourront mener une « vie » normale tout en développant et maitrisant leurs pouvoirs. Charles Xavier se heurte cependant à la population et à des groupes extrémistes, mais également à d'autres mutants qui veulent combattre les humains."
   },
   {
     "id": "x-men-tas-s3-1994",
@@ -2538,7 +2691,8 @@
     "dependsOn": [
       "x-men-tas-s2-1993"
     ],
-    "optional": true
+    "optional": true,
+    "synopsis": "Les mutants sont rejetés par la société et doivent ainsi vivre dans la clandestinité. Le professeur Charles Xavier , également mutant, décide alors de créer une école pour mutants, où ils pourront mener une « vie » normale tout en développant et maitrisant leurs pouvoirs. Charles Xavier se heurte cependant à la population et à des groupes extrémistes, mais également à d'autres mutants qui veulent combattre les humains."
   },
   {
     "id": "x-men-tas-s4-1995",
@@ -2553,7 +2707,8 @@
     "dependsOn": [
       "x-men-tas-s3-1994"
     ],
-    "optional": true
+    "optional": true,
+    "synopsis": "Les mutants sont rejetés par la société et doivent ainsi vivre dans la clandestinité. Le professeur Charles Xavier , également mutant, décide alors de créer une école pour mutants, où ils pourront mener une « vie » normale tout en développant et maitrisant leurs pouvoirs. Charles Xavier se heurte cependant à la population et à des groupes extrémistes, mais également à d'autres mutants qui veulent combattre les humains."
   },
   {
     "id": "x-men-tas-s5-1996",
@@ -2568,7 +2723,8 @@
     "dependsOn": [
       "x-men-tas-s4-1995"
     ],
-    "optional": true
+    "optional": true,
+    "synopsis": "Les mutants sont rejetés par la société et doivent ainsi vivre dans la clandestinité. Le professeur Charles Xavier , également mutant, décide alors de créer une école pour mutants, où ils pourront mener une « vie » normale tout en développant et maitrisant leurs pouvoirs. Charles Xavier se heurte cependant à la population et à des groupes extrémistes, mais également à d'autres mutants qui veulent combattre les humains."
   },
   {
     "id": "modok-2021",

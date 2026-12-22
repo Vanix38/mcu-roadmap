@@ -1491,6 +1491,18 @@ body::before {
   line-height: 1.4;
 }
 
+.journey-hero-synopsis {
+  margin: 0;
+  font-size: 0.85rem;
+  line-height: 1.45;
+  color: var(--text);
+  opacity: 0.88;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 5;
+  overflow: hidden;
+}
+
 .journey-hero-btn {
   align-self: flex-start;
   margin-top: 0.25rem;
@@ -2089,6 +2101,14 @@ body::before {
   font-size: 0.7rem;
   color: var(--muted);
   text-align: center;
+}
+
+.detail-synopsis {
+  margin: 0;
+  font-size: 0.85rem;
+  line-height: 1.45;
+  color: var(--text);
+  opacity: 0.9;
 }
 
 /* Search results */

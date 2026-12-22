@@ -95,6 +95,13 @@ export function ItemDetailSheet({
         <p className="detail-hint">Contenu optionnel — ne bloque aucun parcours.</p>
       ) : null}
 
+      {item.synopsis ? (
+        <section className="detail-section">
+          <h4 className="detail-section-title">Synopsis</h4>
+          <p className="detail-synopsis">{item.synopsis}</p>
+        </section>
+      ) : null}
+
       {item.dependsOn.length > 0 ? (
         <section className="detail-section">
           <h4 className="detail-section-title">Prérequis</h4>

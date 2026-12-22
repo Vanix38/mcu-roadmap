@@ -198,6 +198,9 @@ export function RoadmapJourney({
                 {journey.next.releaseDate.slice(0, 4)} ·{" "}
                 {STUDIO_LABELS[journey.next.studio]} · {journey.next.phase}
               </p>
+              {journey.next.synopsis ? (
+                <p className="journey-hero-synopsis">{journey.next.synopsis}</p>
+              ) : null}
               {nextUnlocks.length > 0 ? (
                 <div className="journey-unlocks">
                   <span className="text-xs text-[var(--muted)]">Débloque :</span>

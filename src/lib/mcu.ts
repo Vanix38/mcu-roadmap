@@ -254,6 +254,8 @@ export const McuItemSchema = z.object({
   dependsOnOptional: z.array(z.string()).default([]),
   /** Contenu satellite (badge Opt. sur la carte) */
   optional: z.boolean().default(false),
+  /** Résumé / intrigue (affiché dans Parcours → Prochain à voir) */
+  synopsis: z.string().default(""),
   runtimeMin: z.number().int().positive().optional(),
 });
 
