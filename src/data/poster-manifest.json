@@ -63,7 +63,15 @@
     "ext": "webp",
     "thumb": true
   },
+  "whih-newsfront-s1-2015": {
+    "ext": "webp",
+    "thumb": true
+  },
   "ant-man-2015": {
+    "ext": "webp",
+    "thumb": true
+  },
+  "whih-newsfront-s2-2016": {
     "ext": "webp",
     "thumb": true
   },
@@ -89,6 +97,10 @@
   },
   "spider-man-homecoming-2017": {
     "ext": "jpg",
+    "thumb": true
+  },
+  "mighty-thor-battle-royale-2017": {
+    "ext": "webp",
     "thumb": true
   },
   "thor-ragnarok-2017": {
@@ -120,6 +132,10 @@
     "thumb": true
   },
   "spider-man-far-from-home-2019": {
+    "ext": "webp",
+    "thumb": true
+  },
+  "peters-to-do-list-2019": {
     "ext": "webp",
     "thumb": true
   },
@@ -156,6 +172,10 @@
     "thumb": true
   },
   "spider-man-no-way-home-2021": {
+    "ext": "webp",
+    "thumb": true
+  },
+  "untold-tales-of-the-eternals-2022": {
     "ext": "webp",
     "thumb": true
   },
@@ -256,6 +276,10 @@
     "thumb": true
   },
   "ironheart-2025": {
+    "ext": "webp",
+    "thumb": true
+  },
+  "meet-the-fantastic-four-2025": {
     "ext": "webp",
     "thumb": true
   },
@@ -493,6 +517,10 @@
   },
   "agents-of-shield-s2-2014": {
     "ext": "jpg",
+    "thumb": true
+  },
+  "agents-of-shield-double-agent-2015": {
+    "ext": "webp",
     "thumb": true
   },
   "agent-carter-s1-2015": {

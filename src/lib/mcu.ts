@@ -121,6 +121,7 @@ export const MCU_STUDIOS = [
   "universal",
   "lionsgate",
   "new-world",
+  "disney",
 ] as const;
 
 export type McuStudio = (typeof MCU_STUDIOS)[number];
@@ -139,6 +140,7 @@ export const STUDIO_BADGE: Record<McuStudio, string> = {
   universal: "UNI",
   lionsgate: "LG",
   "new-world": "NW",
+  disney: "DIS",
 };
 
 export const STUDIO_LABELS: Record<McuStudio, string> = {
@@ -154,6 +156,7 @@ export const STUDIO_LABELS: Record<McuStudio, string> = {
   universal: "Universal",
   lionsgate: "Lionsgate",
   "new-world": "New World",
+  disney: "Disney Channel",
 };
 
 export const STUDIO_COLORS: Record<McuStudio, string> = {
@@ -169,6 +172,7 @@ export const STUDIO_COLORS: Record<McuStudio, string> = {
   universal: "var(--studio-universal)",
   lionsgate: "var(--studio-lionsgate)",
   "new-world": "var(--studio-new-world)",
+  disney: "var(--studio-disney)",
 };
 
 export const MCU_FORMATS = ["live", "animated"] as const;

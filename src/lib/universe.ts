@@ -26,6 +26,7 @@ const STUDIO_TO_UNIVERSE: Record<McuStudio, ConcreteUniverseId> = {
   abc: "tv",
   freeform: "tv",
   hulu: "tv",
+  disney: "tv",
   "new-line": "legacy",
   universal: "legacy",
   lionsgate: "legacy",

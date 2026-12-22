@@ -63,6 +63,7 @@ const STUDIO_RANK: Record<McuStudio, number> = {
   universal: 9,
   lionsgate: 10,
   "new-world": 11,
+  disney: 12,
 };
 
 /** Ajustements manuels optionnels (sous-ligne forcée au sein de la piste) */
