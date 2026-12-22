@@ -44,8 +44,10 @@ export function resolveMcuPosterSrc(
   );
 }
 
-/** Logos studio — déposer dans `public/images/studios/{file}.(svg|webp|png)` */
+/** Logos studio — `public/images/studios/{file}_white.(svg|webp|png)` (variante blanche affichée) */
 export const STUDIO_LOGO_EXTENSIONS = ["svg", "webp", "png"] as const;
+
+const STUDIO_LOGO_SUFFIX = "_white";
 
 /**
  * Nom de fichier (sans extension) quand il diffère de l'id `studio`.
@@ -62,21 +64,21 @@ export const STUDIO_LOGO_EXT: Record<
   string,
   (typeof STUDIO_LOGO_EXTENSIONS)[number]
 > = {
-  marvel: "png",
-  fox: "png",
-  sony: "png",
+  marvel: "svg",
+  fox: "svg",
+  sony: "svg",
   "sony-animation": "svg",
-  netflix: "png",
-  abc: "png",
-  freeform: "png",
-  hulu: "webp",
-  "new-line": "png",
-  universal: "png",
-  lionsgate: "png",
+  netflix: "svg",
+  abc: "svg",
+  freeform: "svg",
+  hulu: "svg",
+  "new-line": "svg",
+  universal: "svg",
+  lionsgate: "svg",
 };
 
 export function getStudioLogoFileBase(studio: string) {
-  return STUDIO_LOGO_FILE[studio] ?? studio;
+  return `${STUDIO_LOGO_FILE[studio] ?? studio}${STUDIO_LOGO_SUFFIX}`;
 }
 
 export function getStudioLogoSrc(
