@@ -2462,3 +2462,210 @@ body::before {
 .locked-check-year {
   color: var(--muted);
 }
+
+/* ---- Toast « Annuler » ---- */
+
+.undo-toast {
+  position: fixed;
+  left: 50%;
+  bottom: calc(1rem + var(--safe-bottom, 0px));
+  z-index: 60; /* au-dessus des panneaux (50) */
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  max-width: calc(100vw - 2rem);
+  padding: 0.6rem 0.6rem 0.6rem 1rem;
+  border: 1px solid var(--edge);
+  border-radius: 0.75rem;
+  background: var(--surface);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  color: var(--foreground);
+  font-size: 0.85rem;
+  transform: translateX(-50%);
+  animation: undo-toast-in 0.2s ease-out;
+}
+
+.has-action-bar .undo-toast {
+  bottom: calc(var(--action-bar-h) + var(--safe-bottom, 0px) + 0.75rem);
+}
+
+.undo-toast-btn {
+  padding: 0.3rem 0.7rem;
+  border-radius: 0.5rem;
+  background: var(--accent-gold);
+  color: #111;
+  font-weight: 700;
+}
+
+.undo-toast-close {
+  padding: 0 0.35rem;
+  color: var(--muted);
+  font-size: 1.1rem;
+  line-height: 1;
+}
+
+.undo-toast-btn:focus-visible,
+.undo-toast-close:focus-visible {
+  outline: 2px solid var(--accent-gold);
+  outline-offset: 2px;
+}
+
+@keyframes undo-toast-in {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 0.5rem);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .undo-toast {
+    animation: none;
+  }
+}
+
+/* ---- En-tête compact (partie 2) ---- */
+
+.header-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.75rem;
+  margin: 0;
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
+.header-stats-urgent {
+  color: var(--urgent);
+  font-weight: 600;
+}
+
+.phase-chip--btn {
+  cursor: pointer;
+}
+
+.phase-chip--btn:hover,
+.phase-chip--btn:focus-visible {
+  border-color: var(--accent-gold);
+  color: var(--foreground);
+}
+
+.phase-chip--btn:focus-visible,
+.header-panel-btn:focus-visible {
+  outline: 2px solid var(--accent-gold);
+  outline-offset: 2px;
+}
+
+.header-panel-btn {
+  flex-shrink: 0;
+  height: 2.5rem;
+  min-width: 2.5rem;
+  padding: 0 0.85rem;
+  border: 1px solid var(--edge);
+  border-radius: 0.5rem;
+  background: var(--surface);
+  color: var(--foreground);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.header-panel-btn:hover,
+.header-panel-btn--active {
+  border-color: var(--accent-gold);
+}
+
+.header-panel-btn--active {
+  color: var(--accent-gold);
+}
+
+/* ---- Parcours : mode soirée ---- */
+
+.journey-evening {
+  margin-bottom: 1.25rem;
+}
+
+.journey-evening-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+}
+
+.journey-evening-bar .journey-section-title {
+  margin: 0;
+}
+
+.journey-evening-total {
+  margin: 0.5rem 0;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+/* ---- Mobile : fiche détail plein écran, affiche plus grande ---- */
+
+@media (max-width: 767px) {
+  .bottom-sheet.detail-sheet {
+    height: 100dvh;
+    max-height: 100dvh;
+    border-radius: 0;
+  }
+
+  .detail-sheet .detail-poster {
+    width: 9rem;
+  }
+}
+
+/* ---- Liste : glisser vers la droite pour marquer comme vu (tactile) ---- */
+
+.list-row {
+  touch-action: pan-y;
+}
+
+.list-row[data-swipe] {
+  background: linear-gradient(90deg, rgba(52, 211, 153, 0.18), transparent 70%);
+}
+
+.list-row[data-swipe="ready"] {
+  background: linear-gradient(90deg, rgba(52, 211, 153, 0.45), transparent 80%);
+}
+
+/* ---- Thème : jaquettes plus grandes, couleur par phase (--phase posé en inline) ---- */
+
+.list-poster {
+  width: 4.25rem;
+  height: 6.375rem;
+}
+
+@media (max-width: 767px) {
+  .list-poster {
+    width: 3.75rem;
+    height: 5.625rem;
+  }
+}
+
+.list-phase {
+  border-left: 4px solid var(--phase, var(--edge));
+  background:
+    linear-gradient(90deg, color-mix(in srgb, var(--phase, transparent) 18%, transparent), transparent 60%),
+    rgba(13, 20, 36, 0.96);
+}
+
+.list-phase-title {
+  color: var(--phase, var(--foreground));
+}
+
+.list-phase-fill {
+  background: var(--phase, var(--accent-gold));
+}
+
+.phase-chip {
+  border-color: color-mix(in srgb, var(--phase, var(--edge)) 55%, transparent);
+}
+
+.phase-chip strong {
+  color: var(--phase, var(--accent-gold));
+}
+
+.journey-card,
+.journey-hero {
+  border-top: 3px solid var(--phase, var(--edge));
+}

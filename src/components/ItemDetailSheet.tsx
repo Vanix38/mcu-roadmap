@@ -76,7 +76,13 @@ export function ItemDetailSheet({
   }
 
   return (
-    <BottomSheet open={Boolean(item)} onClose={onClose} title="Détail" size="half">
+    <BottomSheet
+      open={Boolean(item)}
+      onClose={onClose}
+      title="Détail"
+      size="half"
+      className="detail-sheet"
+    >
       <div className="detail-hero">
         <div className="detail-poster">
           <McuPoster item={item} priority quality="full" />

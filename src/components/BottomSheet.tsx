@@ -12,6 +12,8 @@ type Props = {
   onClose: () => void;
   title: string;
   size?: "half" | "full";
+  /** Classe en plus sur le panneau (ex. fiche détail plein écran sur mobile) */
+  className?: string;
   children: ReactNode;
 };
 
@@ -20,6 +22,7 @@ export function BottomSheet({
   onClose,
   title,
   size = "half",
+  className = "",
   children,
 }: Props) {
   const titleId = useId();
@@ -64,6 +67,7 @@ export function BottomSheet({
         className={[
           "bottom-sheet",
           size === "full" ? "bottom-sheet--full" : "bottom-sheet--half",
+          className,
         ].join(" ")}
         role="dialog"
         aria-modal="true"

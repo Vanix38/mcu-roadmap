@@ -8,12 +8,20 @@ export interface RoadmapFilters {
   type: FilterType;
   status: FilterStatus;
   phases: ReadonlySet<string>;
+  /** Note critiques RT minimale (0 = désactivé) ; titres sans note conservés */
+  minCritics: number;
+  /** Masque les titres optionnels notés < 60 % par la critique */
+  hideWeakOptional: boolean;
 }
+
+export const WEAK_RATING = 60;
 
 export const DEFAULT_FILTERS: RoadmapFilters = {
   type: "All",
   status: "all",
   phases: new Set(),
+  minCritics: 0,
+  hideWeakOptional: false,
 };
 
 export function applyFilters(
@@ -25,6 +33,12 @@ export function applyFilters(
     if (filters.type !== "All" && item.type !== filters.type) return false;
 
     if (filters.phases.size > 0 && !filters.phases.has(item.phase)) return false;
+
+    const critics = item.rtCritics ?? null;
+    if (filters.minCritics > 0 && critics !== null && critics < filters.minCritics) return false;
+    if (filters.hideWeakOptional && item.optional && critics !== null && critics < WEAK_RATING) {
+      return false;
+    }
 
     if (filters.status !== "all") {
       const isDone = checked.has(item.id);
@@ -45,9 +59,11 @@ export function countActiveFilters(filters: RoadmapFilters): number {
   if (filters.type !== "All") count += 1;
   if (filters.status !== "all") count += 1;
   if (filters.phases.size > 0) count += 1;
+  if (filters.minCritics > 0) count += 1;
+  if (filters.hideWeakOptional) count += 1;
   return count;
 }
 
 export function resetFilters(): RoadmapFilters {
-  return { type: "All", status: "all", phases: new Set() };
+  return { ...DEFAULT_FILTERS, phases: new Set() };
 }

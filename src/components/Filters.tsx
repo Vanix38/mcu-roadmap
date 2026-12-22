@@ -11,7 +11,25 @@ type Props = {
   showSearch?: boolean;
   compact?: boolean;
   hideStatus?: boolean;
+  /** Tri de la liste ; le groupe n'apparaît que si onSort est fourni */
+  sort?: ListSort;
+  onSort?: (next: ListSort) => void;
 };
+
+export type ListSort = "order" | "critics" | "audience";
+
+const SORT_OPTIONS: { value: ListSort; label: string }[] = [
+  { value: "order", label: "Ordre de visionnage" },
+  { value: "critics", label: "🍅 Critiques" },
+  { value: "audience", label: "🍿 Public" },
+];
+
+const MIN_CRITICS_OPTIONS = [
+  { value: 0, label: "Toutes" },
+  { value: 60, label: "≥ 60 %" },
+  { value: 75, label: "≥ 75 %" },
+  { value: 90, label: "≥ 90 %" },
+];
 
 const TYPE_OPTIONS: { value: FilterType; label: string }[] = [
   { value: "All", label: "Tous" },
@@ -36,6 +54,8 @@ export function Filters({
   showSearch = true,
   compact = false,
   hideStatus = false,
+  sort = "order",
+  onSort,
 }: Props) {
   const togglePhase = (phase: string) => {
     const next = new Set(filters.phases);
@@ -97,6 +117,59 @@ export function Filters({
                     ].join(" ")}
                     onClick={() => onChange({ ...filters, status: opt.value })}
                     aria-pressed={filters.status === opt.value}
+                  >
+                    {opt.label}
+                  </button>
+                ))}
+              </div>
+            </div>
+          ) : null}
+
+          <div className="filter-group">
+            <span className="filter-group-label">Note critiques</span>
+            <div className="filter-chips" role="group" aria-label="Note Rotten Tomatoes minimale">
+              {MIN_CRITICS_OPTIONS.map((opt) => (
+                <button
+                  key={opt.value}
+                  type="button"
+                  className={[
+                    "filter-chip",
+                    filters.minCritics === opt.value ? "filter-chip--active" : "",
+                  ].join(" ")}
+                  onClick={() => onChange({ ...filters, minCritics: opt.value })}
+                  aria-pressed={filters.minCritics === opt.value}
+                >
+                  {opt.label}
+                </button>
+              ))}
+              <button
+                type="button"
+                className={[
+                  "filter-chip",
+                  filters.hideWeakOptional ? "filter-chip--active" : "",
+                ].join(" ")}
+                onClick={() =>
+                  onChange({ ...filters, hideWeakOptional: !filters.hideWeakOptional })
+                }
+                aria-pressed={filters.hideWeakOptional}
+                title="Masque les contenus optionnels notés moins de 60 % par la critique"
+              >
+                Passer les optionnels mal notés
+              </button>
+            </div>
+          </div>
+
+          {onSort ? (
+            <div className="filter-group">
+              <span className="filter-group-label">Tri</span>
+              <div className="filter-chips" role="group" aria-label="Trier la liste">
+                {SORT_OPTIONS.map((opt) => (
+                  <button
+                    key={opt.value}
+                    type="button"
+                    className={["filter-chip", sort === opt.value ? "filter-chip--active" : ""].join(" ")}
+                    onClick={() => onSort(opt.value)}
+                    aria-pressed={sort === opt.value}
                   >
                     {opt.label}
                   </button>

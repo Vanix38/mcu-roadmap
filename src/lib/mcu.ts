@@ -360,3 +360,31 @@ export function formatRuntime(minutes: number) {
   const m = minutes % 60;
   return m ? `${h} h ${String(m).padStart(2, "0")}` : `${h} h`;
 }
+
+/** Couleur d'accent par phase / regroupement (liste, puces de phase, parcours) */
+const PHASE_COLORS: Record<string, string> = {
+  "Phase One": "#60a5fa",
+  "Phase Two": "#a78bfa",
+  "Phase Three": "#f472b6",
+  "Phase Four": "#2dd4bf",
+  "Phase Five": "#fbbf24",
+  "Phase Six": "#f87171",
+  "X-Men Saga": "#facc15",
+  "Spider-Man Legacy": "#ef4444",
+  SSU: "#dc2626",
+  "Marvel Netflix": "#e11d48",
+  "Spider-Verse": "#ec4899",
+  "Fantastic Four Legacy": "#38bdf8",
+  "ABC / Freeform": "#818cf8",
+  Hulu: "#4ade80",
+  "Blade Legacy": "#a3a3a3",
+  "Street Legacy": "#fb923c",
+  "Ghost Rider Legacy": "#f97316",
+  "Hulk Legacy": "#22c55e",
+  "Howard Legacy": "#d6d3d1",
+  "Marvel Hors MCU": "#94a3b8",
+};
+
+export function getPhaseColor(phase: string) {
+  return PHASE_COLORS[phase] ?? "var(--muted)";
+}

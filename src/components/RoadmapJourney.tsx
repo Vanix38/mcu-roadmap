@@ -1,9 +1,9 @@
 "use client";
 
-import { useEffect, useMemo, useRef } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import type { McuItem } from "@/lib/mcu";
-import { STUDIO_LABELS, getSeasonLabel } from "@/lib/mcu";
-import { buildJourney } from "@/lib/journey";
+import { STUDIO_LABELS, formatRuntime, getPhaseColor, getSeasonLabel } from "@/lib/mcu";
+import { buildJourney, planEvening } from "@/lib/journey";
 import { McuPoster } from "./McuPoster";
 import { StudioBadge } from "./StudioBadge";
 import { UrgentBadge } from "./UrgentBadge";
@@ -45,6 +45,7 @@ function JourneyCard({
         isSoon ? "journey-card--soon" : "",
         urgent ? "journey-card--urgent" : "",
       ].join(" ")}
+      style={{ "--phase": getPhaseColor(item.phase) } as React.CSSProperties}
     >
       <button
         type="button"
@@ -66,6 +67,7 @@ function JourneyCard({
           <span>{year}</span>
           <StudioBadge studio={item.studio} compact />
           {season ? <span>{season}</span> : null}
+          {item.runtimeMin ? <span>{formatRuntime(item.runtimeMin)}</span> : null}
         </div>
         {urgent ? <UrgentBadge /> : null}
         {isSoon && soonMissing ? (
@@ -126,6 +128,14 @@ export function RoadmapJourney({
     return map;
   }, [allItems]);
 
+  /** Mode soirée : temps disponible en minutes (null = désactivé) */
+  const [eveningBudget, setEveningBudget] = useState<number | null>(null);
+  const eveningPicks = useMemo(() => {
+    if (!eveningBudget) return [];
+    const candidates = journey.next ? [journey.next, ...journey.available] : journey.available;
+    return planEvening(candidates, eveningBudget);
+  }, [eveningBudget, journey]);
+
   const scrollRef = useRef<HTMLDivElement>(null);
   const itemRefs = useRef(new Map<string, HTMLElement>());
 
@@ -185,9 +195,57 @@ export function RoadmapJourney({
 
   return (
     <div className="journey-scroll" ref={scrollRef}>
+      <section className="journey-evening" aria-labelledby="journey-evening-title">
+        <div className="journey-evening-bar">
+          <h3 id="journey-evening-title" className="journey-section-title">
+            Ce soir, j&apos;ai
+          </h3>
+          <div className="filter-chips" role="group" aria-label="Temps disponible">
+            {[60, 120, 180, 300].map((min) => (
+              <button
+                key={min}
+                type="button"
+                className={["filter-chip", eveningBudget === min ? "filter-chip--active" : ""].join(" ")}
+                aria-pressed={eveningBudget === min}
+                onClick={() => setEveningBudget((b) => (b === min ? null : min))}
+              >
+                {min / 60} h
+              </button>
+            ))}
+          </div>
+        </div>
+        {eveningBudget ? (
+          eveningPicks.length > 0 ? (
+            <>
+              <p className="journey-evening-total">
+                {eveningPicks.length} titre{eveningPicks.length > 1 ? "s" : ""} ·{" "}
+                {formatRuntime(eveningPicks.reduce((s, it) => s + (it.runtimeMin ?? 0), 0))}
+              </p>
+              <div className="journey-grid">
+                {eveningPicks.map((item) => (
+                  <JourneyCard
+                    key={item.id}
+                    item={item}
+                    unlocks={unlocksFromAll.get(item.id) ?? []}
+                    urgent={urgentIds.has(item.id)}
+                    onToggle={onToggle}
+                    onSelect={onSelect}
+                  />
+                ))}
+              </div>
+            </>
+          ) : (
+            <p className="journey-evening-total">
+              Rien de disponible ne tient en {formatRuntime(eveningBudget)} (les saisons comptent en entier).
+            </p>
+          )
+        ) : null}
+      </section>
+
       {journey.next ? (
         <section
           className="journey-hero"
+          style={{ "--phase": getPhaseColor(journey.next.phase) } as React.CSSProperties}
           ref={(el) => setItemRef(journey.next!.id, el)}
           aria-labelledby="journey-next-title"
         >
@@ -214,6 +272,7 @@ export function RoadmapJourney({
               <p className="journey-hero-meta">
                 {journey.next.releaseDate.slice(0, 4)} ·{" "}
                 {STUDIO_LABELS[journey.next.studio]} · {journey.next.phase}
+                {journey.next.runtimeMin ? ` · ${formatRuntime(journey.next.runtimeMin)}` : ""}
               </p>
               {journey.next.synopsis ? (
                 <p className="journey-hero-synopsis">{journey.next.synopsis}</p>

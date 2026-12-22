@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useRef } from "react";
 import type { McuItem } from "@/lib/mcu";
-import { getContainerKind, getSeasonLabel } from "@/lib/mcu";
+import { getContainerKind, getPhaseColor, getSeasonLabel } from "@/lib/mcu";
 import { canCheckItem } from "@/lib/dependency-graph";
 import { McuPoster } from "./McuPoster";
 import { StudioBadge } from "./StudioBadge";
@@ -13,6 +13,8 @@ type Props = {
   allItems: McuItem[];
   checked: Set<string>;
   focusId: string | null;
+  /** Incrémenté pour re-centrer même si focusId n'a pas changé */
+  focusNonce?: number;
   urgentIds: Set<string>;
   onToggle: (item: McuItem) => void;
   onSelect: (item: McuItem) => void;
@@ -25,6 +27,9 @@ type PhaseGroup = {
   done: number;
   total: number;
 };
+
+/** Distance de glissement (px) au-delà de laquelle le titre est marqué vu */
+const SWIPE_COMMIT_PX = 80;
 
 function groupByPhase(items: McuItem[], checked: Set<string>): PhaseGroup[] {
   const groups: PhaseGroup[] = [];
@@ -51,6 +56,7 @@ export function RoadmapList({
   allItems,
   checked,
   focusId,
+  focusNonce = 0,
   urgentIds,
   onToggle,
   onSelect,
@@ -62,6 +68,23 @@ export function RoadmapList({
   );
   const groups = useMemo(() => groupByPhase(items, checked), [items, checked]);
   const itemRefs = useRef(new Map<string, HTMLElement>());
+  /** Glissement tactile en cours (une ligne à la fois) */
+  const swipe = useRef<{ id: string; x: number; y: number; dx: number; active: boolean } | null>(
+    null,
+  );
+  /** Empêche le clic « détails » qui suit un glissement validé */
+  const swallowClick = useRef(false);
+
+  const endSwipe = (el: HTMLElement, item: McuItem, commit: boolean) => {
+    const s = swipe.current;
+    swipe.current = null;
+    el.style.transform = "";
+    delete el.dataset.swipe;
+    if (!s?.active) return;
+    swallowClick.current = true;
+    window.setTimeout(() => (swallowClick.current = false), 300);
+    if (commit && s.dx > SWIPE_COMMIT_PX) onToggle(item);
+  };
 
   useEffect(() => {
     if (!focusId) return;
@@ -73,7 +96,7 @@ export function RoadmapList({
       el.classList.remove("list-item--flash");
     }, 1500);
     return () => window.clearTimeout(timer);
-  }, [focusId]);
+  }, [focusId, focusNonce]);
 
   const scrollToItem = (id: string) => {
     const el = itemRefs.current.get(id);
@@ -103,7 +126,11 @@ export function RoadmapList({
   return (
     <div className="list-scroll" role="list" aria-label="Liste MCU">
       {groups.map((group) => (
-        <section key={group.phase} aria-labelledby={`phase-${group.phase}`}>
+        <section
+          key={group.phase}
+          aria-labelledby={`phase-${group.phase}`}
+          style={{ "--phase": getPhaseColor(group.phase) } as React.CSSProperties}
+        >
           <header className="list-phase">
             <h2 id={`phase-${group.phase}`} className="list-phase-title">
               {group.phase}
@@ -141,6 +168,36 @@ export function RoadmapList({
                 ref={(el) => {
                   if (el) itemRefs.current.set(item.id, el);
                   else itemRefs.current.delete(item.id);
+                }}
+                onPointerDown={(e) => {
+                  // Tactile seulement, et seulement pour marquer comme vu
+                  if (e.pointerType !== "touch" || isChecked) return;
+                  swipe.current = { id: item.id, x: e.clientX, y: e.clientY, dx: 0, active: false };
+                }}
+                onPointerMove={(e) => {
+                  const s = swipe.current;
+                  if (!s || s.id !== item.id) return;
+                  const dx = e.clientX - s.x;
+                  const dy = e.clientY - s.y;
+                  if (!s.active) {
+                    if (Math.abs(dy) > 12) {
+                      swipe.current = null; // défilement vertical : on laisse faire
+                      return;
+                    }
+                    if (dx < 12) return;
+                    s.active = true;
+                  }
+                  s.dx = Math.max(0, dx);
+                  const el = e.currentTarget;
+                  el.style.transform = `translateX(${Math.min(s.dx, 140)}px)`;
+                  el.dataset.swipe = s.dx > SWIPE_COMMIT_PX ? "ready" : "on";
+                }}
+                onPointerUp={(e) => endSwipe(e.currentTarget, item, true)}
+                onPointerCancel={(e) => endSwipe(e.currentTarget, item, false)}
+                onClickCapture={(e) => {
+                  if (!swallowClick.current) return;
+                  e.stopPropagation();
+                  e.preventDefault();
                 }}
                 className={[
                   "list-row",

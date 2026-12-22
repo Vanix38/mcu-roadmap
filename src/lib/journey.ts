@@ -79,3 +79,19 @@ export function buildJourney(
 
   return { next, available, soon, done, unlocksById };
 }
+
+/**
+ * Mode soirée : remplit le temps dispo avec les titres proposés, dans l'ordre du parcours
+ * (on saute ceux qui ne rentrent pas ; les titres sans durée connue sont ignorés).
+ */
+export function planEvening(candidates: readonly McuItem[], budgetMin: number): McuItem[] {
+  const picks: McuItem[] = [];
+  let used = 0;
+  for (const item of candidates) {
+    const rt = item.runtimeMin;
+    if (!rt || used + rt > budgetMin) continue;
+    picks.push(item);
+    used += rt;
+  }
+  return picks;
+}

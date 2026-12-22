@@ -59,12 +59,17 @@ export function useCheckedSession(items: readonly McuItem[]) {
     setChecked((prev) => new Set([...prev, ...ids]));
   }
 
+  /** Remet un état antérieur (bouton « Annuler » du toast) */
+  function restore(ids: Set<string>) {
+    setChecked(new Set(ids));
+  }
+
+  /** Confirmation gérée par l'appelant (modale) */
   function resetAll() {
-    if (!window.confirm("Tout décocher et effacer la session ?")) return;
     setChecked(new Set());
     clearRoadmapSession();
     setLoadedAt(null);
   }
 
-  return { checked, loadedAt, toggle, checkIds, resetAll };
+  return { checked, loadedAt, toggle, checkIds, restore, resetAll };
 }

@@ -240,16 +240,26 @@ export function RoadmapItem({
       onFocus={() => onHover?.(item.id)}
       onBlur={() => onHover?.(null)}
     >
-      <label className="relative block cursor-pointer">
-        <input
-          type="checkbox"
-          checked={checked}
-          onChange={onToggle}
-          className="node-check"
-          aria-label={`Marquer ${item.title} comme vu`}
-        />
+      {/* Carte = ouvrir la fiche ; seule la case en coin coche/décoche */}
+      <div
+        className="relative block cursor-pointer"
+        role="button"
+        tabIndex={0}
+        aria-label={`Détails de ${item.title}`}
+        onClick={() => onSelect?.()}
+        onKeyDown={interactiveProps.onKeyDown}
+      >
         {body}
-      </label>
+      </div>
+      <input
+        type="checkbox"
+        checked={checked}
+        onChange={onToggle}
+        onClick={(e) => e.stopPropagation()}
+        onPointerDown={(e) => e.stopPropagation()}
+        className="node-check"
+        aria-label={checked ? `Retirer ${item.title}` : `Marquer ${item.title} comme vu`}
+      />
       {isLocked ? (
         <p className="node-hint">
           {item.dependsOn.length > 1
