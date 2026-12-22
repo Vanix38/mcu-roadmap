@@ -4,16 +4,33 @@ export function canCheckItem(item: McuItem, checked: Set<string>) {
   return item.dependsOn.every((dependencyId) => checked.has(dependencyId));
 }
 
-/** Premier item non vu dont les prérequis sont tous cochés, trié par `order`. */
+function isAvailable(item: McuItem, checked: Set<string>) {
+  return !checked.has(item.id) && canCheckItem(item, checked);
+}
+
+/** True si tous les titres non optionnels de la liste sont cochés. */
+export function allRequiredDone(
+  items: readonly McuItem[],
+  checked: Set<string>,
+) {
+  return items.every((item) => item.optional || checked.has(item.id));
+}
+
+/**
+ * Premier item non vu dont les prérequis sont tous cochés, trié par `order`.
+ * Les contenus optionnels ne sont proposés qu'une fois tout le nécessaire vu.
+ */
 export function getNextAvailable(
   items: readonly McuItem[],
   checked: Set<string>,
 ): McuItem | null {
   const sorted = [...items].sort((a, b) => a.order - b.order);
-  return (
-    sorted.find((item) => !checked.has(item.id) && canCheckItem(item, checked)) ??
-    null
+  const nextRequired = sorted.find(
+    (item) => !item.optional && isAvailable(item, checked),
   );
+  if (nextRequired) return nextRequired;
+  if (!allRequiredDone(items, checked)) return null;
+  return sorted.find((item) => item.optional && isAvailable(item, checked)) ?? null;
 }
 
 export function getAncestorIds(items: readonly McuItem[], id: string) {

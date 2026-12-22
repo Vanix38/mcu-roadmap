@@ -1,5 +1,9 @@
 import type { McuItem } from "./mcu";
-import { canCheckItem, getNextAvailable } from "./dependency-graph";
+import {
+  allRequiredDone,
+  canCheckItem,
+  getNextAvailable,
+} from "./dependency-graph";
 
 export interface JourneySoonEntry {
   item: McuItem;
@@ -24,6 +28,7 @@ export function buildJourney(
 ): Journey {
   const byId = new Map(items.map((item) => [item.id, item]));
   const unlocksById = new Map<string, McuItem[]>();
+  const requiredComplete = allRequiredDone(items, checked);
 
   for (const item of items) {
     for (const depId of item.dependsOn) {
@@ -44,6 +49,10 @@ export function buildJourney(
       done.push(item);
       continue;
     }
+
+    // Les optionnels restent hors du parcours principal tant que le nécessaire
+    // n'est pas entièrement vu (ils peuvent toujours être cochés via liste/graphe).
+    if (item.optional && !requiredComplete) continue;
 
     if (canCheckItem(item, checked)) {
       availableAll.push(item);
