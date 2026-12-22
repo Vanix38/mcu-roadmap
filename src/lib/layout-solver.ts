@@ -4,7 +4,7 @@ import { MOVIE_CHAIN_WHITELIST, seriesBaseTitle } from "./mcu";
 export type GridPos = { row: number; col: number };
 
 /** Incrémenter quand la logique de grille change — force recentrage du graphe */
-export const LAYOUT_REVISION = "2026-10-29-weighted-crossings-span-v2";
+export const LAYOUT_REVISION = "2026-12-22-bands-dense-cols";
 
 /** Première année de la grille : col 1 = 2000 */
 export const GRID_BASE_YEAR = 2000;
@@ -48,6 +48,36 @@ export const TRACK_ROW_ORDER: readonly McuTrack[] = [
   "blade",
   "street",
 ];
+
+/**
+ * Bandes horizontales (haut → bas). Les pistes d'une même bande partagent des lignes
+ * quand leurs périodes ne se chevauchent pas : le graphe est bien moins haut et les
+ * liens entre pistes voisines plus courts. Les couleurs de piste restent sur les cartes.
+ */
+export const TRACK_BANDS: readonly { label: string; tracks: readonly McuTrack[] }[] = [
+  { label: "Animation & jeunes héros", tracks: ["young-heroes", "spiderverse", "animation"] },
+  {
+    label: "Avengers",
+    tracks: ["hulk", "guardians", "iron", "antman", "thor", "wakanda", "cosmic", "merge", "cap"],
+  },
+  {
+    label: "Séries, magie & Loki",
+    tracks: ["shield", "agent-carter", "series-misc", "mystic", "falcon", "misc", "magic", "loki"],
+  },
+  {
+    label: "Spider-Man",
+    tracks: ["spidey", "raimi", "amazing", "venom", "spider-misc"],
+  },
+  { label: "Mutants", tracks: ["xmen", "wolverine", "deadpool"] },
+  { label: "4 Fantastiques, Blade & Ghost Rider", tracks: ["fantastic", "blade", "ghost-rider"] },
+  { label: "Street level", tracks: ["street"] },
+];
+
+/** Index de bande d'une piste (pistes non listées : bande à part, en fin) */
+export function bandIndexOfTrack(track: McuTrack): number {
+  const index = TRACK_BANDS.findIndex((band) => band.tracks.includes(track));
+  return index === -1 ? TRACK_BANDS.length + TRACK_ROW_ORDER.indexOf(track) : index;
+}
 
 /** Ordre des studios au sein d'une piste (sous-lignes) */
 const STUDIO_RANK: Record<McuStudio, number> = {
@@ -261,6 +291,106 @@ function assignLanes(
 }
 
 /**
+ * Bande multi-pistes : chaque famille va sur la première sous-ligne libre.
+ * Même piste → conflit si une année est commune (comme avant) ;
+ * pistes différentes → conflit si les périodes se chevauchent (évite d'intercaler
+ * une autre saga entre deux films d'une même famille).
+ */
+function assignBandLanes(families: (Family & { track: McuTrack; trackIndex: number })[]) {
+  const lanes: (typeof families)[] = [];
+  const laneByFamily = new Map<string, number>();
+  const sorted = [...families].sort(
+    (a, b) =>
+      a.trackIndex - b.trackIndex ||
+      a.studioRank - b.studioRank ||
+      a.firstYear - b.firstYear ||
+      a.order - b.order,
+  );
+  const lastYear = (f: Family) => Math.max(...f.years);
+  const conflicts = (a: (typeof families)[number], b: (typeof families)[number]) =>
+    a.track === b.track
+      ? [...a.years].some((year) => b.years.has(year))
+      : !(lastYear(a) < b.firstYear || lastYear(b) < a.firstYear);
+
+  for (const family of sorted) {
+    let lane = 0;
+    while (lanes[lane]?.some((other) => conflicts(family, other))) lane += 1;
+    (lanes[lane] ??= []).push(family);
+    laneByFamily.set(family.key, lane);
+  }
+  return { laneByFamily, laneCount: lanes.length };
+}
+
+/** Grille par bandes (affichage par défaut du graphe) */
+function buildYearBandGrid(items: readonly McuItem[]): Record<string, GridPos> {
+  const byBand = new Map<number, McuItem[]>();
+  for (const item of items) {
+    const band = bandIndexOfTrack(item.track);
+    const list = byBand.get(band);
+    if (list) list.push(item);
+    else byBand.set(band, [item]);
+  }
+
+  const positions: Record<string, GridPos> = {};
+  let rowCursor = 1;
+  for (const band of [...byBand.keys()].sort((a, b) => a - b)) {
+    const bandItems = byBand.get(band)!;
+    const tracks = [...new Set(bandItems.map((item) => item.track))];
+    let laneCount: number;
+    let place: (item: McuItem) => number;
+
+    if (tracks.length === 1) {
+      // Piste seule : règles fines d'origine (sous-lignes exclusives, alias…)
+      const grid = buildYearTrackGrid(bandItems, { trackOrder: tracks });
+      const rows = Object.values(grid).map((p) => p.row);
+      laneCount = Math.max(...rows);
+      place = (item) => grid[item.id].row - 1;
+    } else {
+      const trackIndex = (t: McuTrack) => {
+        const i = TRACK_BANDS[band]?.tracks.indexOf(t) ?? -1;
+        return i === -1 ? TRACK_ROW_ORDER.indexOf(t) : i;
+      };
+      const families = tracks.flatMap((track) =>
+        buildFamilies(bandItems.filter((item) => item.track === track)).map((f) => ({
+          ...f,
+          track,
+          trackIndex: trackIndex(track),
+        })),
+      );
+      const result = assignBandLanes(families);
+      laneCount = result.laneCount;
+      const laneByMember = new Map<string, number>();
+      for (const family of families) {
+        for (const member of family.members) {
+          laneByMember.set(member.id, result.laneByFamily.get(family.key) ?? 0);
+        }
+      }
+      place = (item) => laneByMember.get(item.id) ?? 0;
+    }
+
+    for (const item of bandItems) {
+      positions[item.id] = { row: rowCursor + place(item), col: yearToCol(yearOf(item)) };
+    }
+    rowCursor += laneCount;
+  }
+  return positions;
+}
+
+/**
+ * Colonnes denses : une colonne par année réellement présente (les années vides
+ * de 1986–2000 ne coûtent plus de largeur). L'ordre est conservé.
+ */
+function compressColumns(positions: Record<string, GridPos>): Record<string, GridPos> {
+  const cols = [...new Set(Object.values(positions).map((p) => p.col))].sort((a, b) => a - b);
+  const colIndex = new Map(cols.map((col, i) => [col, i + 1]));
+  const result: Record<string, GridPos> = {};
+  for (const [id, pos] of Object.entries(positions)) {
+    result[id] = { row: pos.row, col: colIndex.get(pos.col)! };
+  }
+  return result;
+}
+
+/**
  * Grille année × piste : col = année de sortie, row = piste (+ sous-lignes
  * quand plusieurs sorties la même année sur la même piste).
  */
@@ -339,10 +469,13 @@ export function getGridPositions(
   items: readonly McuItem[],
   options?: GridBuildOptions,
 ): Record<string, GridPos> {
-  const positions = buildYearTrackGrid(items, {
-    trackOrder: options?.trackOrder,
-    exclusiveLanes: options?.exclusiveLanes,
-  });
+  // Ordre de pistes explicite (scripts d'optimisation) : grille par piste d'origine
+  const positions = options?.trackOrder || options?.exclusiveLanes
+    ? buildYearTrackGrid(items, {
+        trackOrder: options?.trackOrder,
+        exclusiveLanes: options?.exclusiveLanes,
+      })
+    : compressColumns(buildYearBandGrid(items));
 
   if (options?.extraOverrides) {
     for (const [id, pos] of Object.entries(options.extraOverrides)) {

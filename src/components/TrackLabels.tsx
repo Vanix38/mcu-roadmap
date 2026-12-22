@@ -2,33 +2,37 @@
 
 import { useMemo } from "react";
 import type { PositionedNode } from "@/lib/dependencies";
-import { TRACK_LABELS, type McuTrack } from "@/lib/mcu";
-import { TRACK_ROW_ORDER } from "@/lib/layout-solver";
+import { TRACK_LABELS } from "@/lib/mcu";
+import { bandIndexOfTrack, TRACK_BANDS } from "@/lib/layout-solver";
 import type { GraphView } from "@/lib/graph-view";
 
 type TrackBand = {
-  track: McuTrack;
+  /** Clé stable (index de bande) */
+  track: string;
+  label: string;
   minY: number;
   maxY: number;
 };
 
-/** Étendue verticale (centres de nœuds) de chaque piste, dans l'ordre des lignes. */
+/** Étendue verticale (centres de nœuds) de chaque bande, de haut en bas. */
 function computeTrackBands(nodes: PositionedNode[]): TrackBand[] {
-  const byTrack = new Map<McuTrack, { minY: number; maxY: number }>();
+  const byBand = new Map<number, TrackBand>();
   for (const node of nodes) {
-    const band = byTrack.get(node.item.track);
+    const index = bandIndexOfTrack(node.item.track);
+    const band = byBand.get(index);
     if (!band) {
-      byTrack.set(node.item.track, { minY: node.y, maxY: node.y });
+      byBand.set(index, {
+        track: String(index),
+        label: TRACK_BANDS[index]?.label ?? TRACK_LABELS[node.item.track],
+        minY: node.y,
+        maxY: node.y,
+      });
       continue;
     }
     band.minY = Math.min(band.minY, node.y);
     band.maxY = Math.max(band.maxY, node.y);
   }
-
-  return TRACK_ROW_ORDER.flatMap((track) => {
-    const band = byTrack.get(track);
-    return band ? [{ track, ...band }] : [];
-  });
+  return [...byBand.values()].sort((a, b) => a.minY - b.minY);
 }
 
 type LabelProps = {
@@ -61,7 +65,7 @@ export function TrackLabels({ nodes, view, containerH, rowHeight }: LabelProps) 
         {
           track: band.track,
           top: stickyTop,
-          label: TRACK_LABELS[band.track],
+          label: band.label,
         },
       ];
     });
@@ -72,7 +76,7 @@ export function TrackLabels({ nodes, view, containerH, rowHeight }: LabelProps) 
       {labels.map((label) => (
         <span
           key={label.track}
-          className={`track-labels-item track-labels-item--${label.track}`}
+          className="track-labels-item"
           style={{ top: label.top }}
         >
           {label.label}

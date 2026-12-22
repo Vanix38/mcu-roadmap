@@ -1,9 +1,9 @@
 /** Constantes de grille LTR — col = temps (gauche→droite), row = piste (haut→bas) */
 
 /** Espacement horizontal (axe temps) */
-export const GRID_COL_WIDTH = 220;
+export const GRID_COL_WIDTH = 190;
 /** Espacement vertical (axe piste) */
-export const GRID_ROW_HEIGHT = 280;
+export const GRID_ROW_HEIGHT = 240;
 export const GRID_PADDING_X = 96;
 export const GRID_PADDING_Y = 72;
 

@@ -8,7 +8,7 @@ import {
   useState,
   type PointerEvent,
 } from "react";
-import type { McuItem } from "@/lib/mcu";
+import { isMilestone, type McuItem } from "@/lib/mcu";
 import {
   canCheckItem,
   getHighlightIds,
@@ -50,6 +50,8 @@ import { TimelineAxis } from "./TimelineAxis";
 import { TrackBands, TrackLabels } from "./TrackLabels";
 
 const TAP_MAX_DIST = 8;
+/** Zoom d'ouverture sur ordinateur : cartes complètes (LOD « high ») */
+const DESKTOP_START_SCALE = 0.8;
 const TAP_MAX_MS = 300;
 
 type Props = {
@@ -76,6 +78,7 @@ function edgeClassName(
   highlightIds: Set<string> | null,
   hoveredEdgeId: string | null,
   hoveredNodeId: string | null,
+  nextNodeId: string | null,
 ) {
   const classes = ["graph-line", `graph-line--${edge.zLayer}`];
   if (edge.optional) classes.push("graph-line--optional");
@@ -96,6 +99,9 @@ function edgeClassName(
     else classes.push("graph-line--dimmed");
     return classes.join(" ");
   }
+
+  // Chemin vers le prochain titre à voir : toujours bien visible
+  if (nextNodeId && edge.to === nextNodeId) classes.push("graph-line--next");
 
   if (checked.has(edge.from) && checked.has(edge.to)) {
     classes.push("graph-line--done");
@@ -185,6 +191,15 @@ export function RoadmapTree({
   const [dragging, setDragging] = useState(false);
   const [hoveredId, setHoveredId] = useState<string | null>(null);
   const [hoveredEdgeId, setHoveredEdgeId] = useState<string | null>(null);
+  /** Focus persistant : garde la chaîne d'un titre en avant après fermeture de sa fiche */
+  const [pinnedId, setPinnedId] = useState<string | null>(null);
+  const [lastSelectedId, setLastSelectedId] = useState(selectedId);
+  if (selectedId !== lastSelectedId) {
+    setLastSelectedId(selectedId);
+    if (selectedId) setPinnedId(selectedId);
+  }
+  /** false = liens discrets (seuls focus et chemin du prochain titre ressortent) */
+  const [showAllEdges, setShowAllEdges] = useState(false);
   const [containerSize, setContainerSize] = useState({ w: 800, h: 600 });
 
   const pointers = useRef(new Map<number, { x: number; y: number }>());
@@ -210,7 +225,15 @@ export function RoadmapTree({
     viewRef.current = view;
   }, [view]);
 
-  const highlightSource = hoveredId ?? selectedId;
+  const highlightSource = hoveredId ?? selectedId ?? pinnedId;
+
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setPinnedId(null);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, []);
   const highlightIds = useMemo(
     () => getHighlightIds(layout.collapse.layoutItems, highlightSource),
     [layout.collapse.layoutItems, highlightSource],
@@ -282,6 +305,43 @@ export function RoadmapTree({
     return iron ?? layout.nodes[0] ?? null;
   }, [layoutChecked, layout.collapse.layoutItems, layout.nodes]);
 
+  const progressNodeId = useMemo(() => findProgressNode()?.item.id ?? null, [findProgressNode]);
+
+  const lod = getGraphLod(view.scale);
+
+  /**
+   * Titres affichés au zoom minimal : prochain titre d'abord, puis grands films,
+   * seulement s'ils ne chevauchent pas un titre déjà placé (largeur estimée).
+   */
+  const lowLabelIds = useMemo(() => {
+    const ids = new Set<string>();
+    if (lod !== "low") return ids;
+    const candidates = layout.nodes
+      .filter(
+        (n) =>
+          visibleIds.has(n.item.id) &&
+          (n.item.id === progressNodeId || isMilestone(n.item.id)),
+      )
+      .sort(
+        (a, b) =>
+          Number(b.item.id === progressNodeId) - Number(a.item.id === progressNodeId) ||
+          a.item.order - b.item.order,
+      );
+    const boxes: { x0: number; x1: number; y0: number; y1: number }[] = [];
+    for (const n of candidates) {
+      const title = titleById.get(n.item.id) ?? "";
+      const half = (title.length * 7 + 12) / view.scale / 2;
+      const box = { x0: n.x - half, x1: n.x + half, y0: n.y, y1: n.y + 20 / view.scale };
+      const overlaps = boxes.some(
+        (b) => box.x0 < b.x1 && b.x0 < box.x1 && box.y0 < b.y1 && b.y0 < box.y1,
+      );
+      if (overlaps) continue;
+      boxes.push(box);
+      ids.add(n.item.id);
+    }
+    return ids;
+  }, [lod, layout.nodes, visibleIds, progressNodeId, titleById, view.scale]);
+
   const resetOverview = useCallback(() => {
     const el = viewportRef.current;
     if (!el) return;
@@ -318,15 +378,12 @@ export function RoadmapTree({
         centerOn({ w: el.clientWidth, h: el.clientHeight }, node, scale),
       );
     } else {
-      applyView(
-        fitOverview(
-          { w: el.clientWidth, h: el.clientHeight },
-          canvasSize,
-          DEFAULT_SCALE,
-        ),
-      );
+      // Bureau aussi : on démarre lisible sur le prochain titre (vue d'ensemble via ⊙)
+      const node = findProgressNode();
+      if (!node) return;
+      applyView(centerOn({ w: el.clientWidth, h: el.clientHeight }, node, DESKTOP_START_SCALE));
     }
-  }, [applyView, canvasSize, findProgressNode, isMobile]);
+  }, [applyView, findProgressNode, isMobile]);
 
   useEffect(() => {
     initialized.current = false;
@@ -363,7 +420,6 @@ export function RoadmapTree({
     // eslint-disable-next-line react-hooks/exhaustive-deps -- only re-center when focus changes
   }, [focusNodeId, focusNonce]);
 
-  const lod = getGraphLod(view.scale);
 
   const zoomBy = useCallback(
     (factor: number) => {
@@ -411,7 +467,7 @@ export function RoadmapTree({
   const onPointerDown = (e: PointerEvent<HTMLDivElement>) => {
     if (
       (e.target as HTMLElement).closest(
-        "button, input, label, .graph-minimap, .minimap-wrap, .phase-jump, .graph-controls, .node-portal, .timeline-axis, .track-labels",
+        "button, input, label, .graph-minimap, .minimap-wrap, .phase-jump, .graph-controls, .node-portal, .timeline-axis, .track-labels, .graph-focus-chip",
       )
     ) {
       return;
@@ -512,6 +568,8 @@ export function RoadmapTree({
           e.clientY - wasTap.y,
         );
         const dt = Date.now() - wasTap.t;
+        // Tap dans le vide : sortie du focus
+        if (dist < TAP_MAX_DIST && dt < TAP_MAX_MS && !wasTap.nodeId) setPinnedId(null);
         if (dist < TAP_MAX_DIST && dt < TAP_MAX_MS && wasTap.nodeId) {
           const chain = layout.collapse.chainsById.get(wasTap.nodeId);
           if (chain) onSelectChain?.(chain);
@@ -588,6 +646,7 @@ export function RoadmapTree({
         dragging ? "graph-viewport--dragging" : "",
         isTouch ? "graph-viewport--touch" : "",
         isMobile ? "has-action-bar" : "",
+        showAllEdges ? "" : "graph--quiet-edges",
       ].join(" ")}
       data-lod={lod}
       onPointerDown={onPointerDown}
@@ -628,6 +687,7 @@ export function RoadmapTree({
                     highlightIds,
                     hoveredEdgeId,
                     hoveredId,
+                    progressNodeId,
                   ),
                 ),
               )}
@@ -642,6 +702,7 @@ export function RoadmapTree({
                     highlightIds,
                     hoveredEdgeId,
                     hoveredId,
+                    progressNodeId,
                   ),
                 ),
               )}
@@ -725,6 +786,7 @@ export function RoadmapTree({
                       ? chain.members.some((m) => urgentIds?.has(m.id))
                       : Boolean(urgentIds?.has(node.item.id))
                   }
+                  emphasized={node.item.id === progressNodeId}
                   highlighted={isHighlighted || isFocused}
                   chain={chain}
                   chainChecked={checked}
@@ -749,6 +811,15 @@ export function RoadmapTree({
                   onPortalNavigate={onPortalNavigate}
                   variant="tree"
                 />
+                {lowLabelIds.has(node.item.id) ? (
+                  // Titre lisible même dézoomé (taille compensée par l'échelle)
+                  <span
+                    className="graph-node-label"
+                    style={{ fontSize: 12 / view.scale }}
+                  >
+                    {titleById.get(node.item.id)}
+                  </span>
+                ) : null}
               </div>
             );
           })}
@@ -781,7 +852,20 @@ export function RoadmapTree({
         onZoomOut={() => zoomBy(0.87)}
         onProgress={goToProgress}
         onOverview={resetOverview}
+        allEdges={showAllEdges}
+        onToggleEdges={() => setShowAllEdges((v) => !v)}
       />
+
+      {pinnedId && !selectedId ? (
+        <div className="graph-focus-chip" role="status">
+          <span>
+            Focus : <strong>{titleById.get(pinnedId) ?? pinnedId}</strong>
+          </span>
+          <button type="button" onClick={() => setPinnedId(null)} aria-label="Quitter le focus">
+            ✕
+          </button>
+        </div>
+      ) : null}
 
       <GraphMinimap
         layout={layout}

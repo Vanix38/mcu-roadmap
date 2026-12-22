@@ -2669,3 +2669,101 @@ body::before {
 .journey-hero {
   border-top: 3px solid var(--phase, var(--edge));
 }
+
+/* ---- Graphe : liens discrets, focus, titres au zoom minimal ---- */
+
+/* Par défaut, les liens s'effacent ; seuls le focus et le chemin du prochain titre ressortent */
+.graph--quiet-edges .graph-line {
+  opacity: 0.14 !important;
+  stroke-width: 1.5;
+}
+
+.graph--quiet-edges .graph-line--dimmed {
+  opacity: 0.05 !important;
+}
+
+.graph-line--next {
+  stroke: var(--accent-gold) !important;
+  stroke-width: 3 !important;
+}
+
+.graph--quiet-edges .graph-line--next {
+  opacity: 0.95 !important;
+}
+
+.graph--quiet-edges .graph-line--highlight,
+.graph--quiet-edges .graph-line--edge-hover {
+  opacity: 1 !important;
+  stroke-width: 3 !important;
+}
+
+/* Focus : le reste du graphe s'efface davantage */
+.graph-node--dimmed {
+  opacity: 0.15;
+}
+
+.graph-btn--active {
+  border-color: var(--accent-gold) !important;
+  color: var(--accent-gold) !important;
+}
+
+.graph-focus-chip {
+  position: absolute;
+  top: 2.75rem;
+  left: 50%;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  max-width: calc(100% - 2rem);
+  padding: 0.35rem 0.4rem 0.35rem 0.85rem;
+  border: 1px solid var(--accent-gold);
+  border-radius: 9999px;
+  background: var(--surface);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45);
+  font-size: 0.8rem;
+  white-space: nowrap;
+  transform: translateX(-50%);
+}
+
+.graph-focus-chip span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.graph-focus-chip button {
+  display: grid;
+  place-items: center;
+  width: 1.6rem;
+  height: 1.6rem;
+  border-radius: 9999px;
+  color: var(--muted);
+}
+
+.graph-focus-chip button:hover,
+.graph-focus-chip button:focus-visible {
+  color: var(--foreground);
+  outline: 2px solid var(--accent-gold);
+}
+
+/* Titre sous les grands films et le prochain titre quand le graphe est dézoomé */
+.graph-node-label {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  margin-top: 0.25em;
+  padding: 0.1em 0.45em;
+  border-radius: 0.3em;
+  background: rgba(7, 11, 20, 0.85);
+  color: var(--foreground);
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: nowrap;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+/* Étiquettes de bandes : noms plus longs que les anciennes pistes */
+.track-labels-item {
+  max-width: 12rem;
+}

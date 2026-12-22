@@ -129,9 +129,13 @@ export function getHighlightIds(
 ) {
   if (!hoveredId) return null;
 
+  // Tous les requis + ce que le titre débloque directement (toute la descendance
+  // allumait la moitié du graphe pour un film de 2018)
   const related = new Set<string>([hoveredId]);
   for (const id of getAncestorIds(items, hoveredId)) related.add(id);
-  for (const id of getDescendantIds(items, hoveredId)) related.add(id);
+  for (const item of items) {
+    if (item.dependsOn.includes(hoveredId)) related.add(item.id);
+  }
 
   return related;
 }

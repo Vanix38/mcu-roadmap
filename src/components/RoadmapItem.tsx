@@ -28,6 +28,8 @@ type Props = {
   disabled: boolean;
   /** Prérequis d'un titre déjà coché : à voir en priorité */
   urgent?: boolean;
+  /** Prochain titre à voir : jamais réduit à un point au zoom minimal */
+  emphasized?: boolean;
   highlighted?: boolean;
   chain?: CollapsedChain | null;
   chainChecked?: Set<string>;
@@ -79,6 +81,7 @@ export function RoadmapItem({
   checked,
   disabled,
   urgent = false,
+  emphasized = false,
   highlighted = false,
   chain = null,
   chainChecked,
@@ -107,7 +110,7 @@ export function RoadmapItem({
   const spine = isSpine(displayItem.id) || displayItem.track === "merge";
   const season = isChain ? null : getSeasonLabel(displayItem);
   const kind = getContainerKind(displayItem);
-  const showAsDot = lod === "low" && !milestone;
+  const showAsDot = lod === "low" && !milestone && !emphasized;
 
   const cardClass = [
     "node-card",

@@ -4,6 +4,9 @@ type Props = {
   onZoomOut: () => void;
   onProgress?: () => void;
   onOverview: () => void;
+  /** Liens : tous visibles ou discrets */
+  allEdges?: boolean;
+  onToggleEdges?: () => void;
 };
 
 export function GraphControls({
@@ -12,6 +15,8 @@ export function GraphControls({
   onZoomOut,
   onProgress,
   onOverview,
+  allEdges = false,
+  onToggleEdges,
 }: Props) {
   return (
     <div className="graph-controls" role="toolbar" aria-label="Contrôles du graphe">
@@ -55,6 +60,19 @@ export function GraphControls({
       >
         ⊙
       </button>
+      {onToggleEdges ? (
+        <button
+          type="button"
+          className={["graph-btn", allEdges ? "graph-btn--active" : ""].join(" ")}
+          onClick={onToggleEdges}
+          aria-pressed={allEdges}
+          aria-label="Afficher tous les liens"
+          title={allEdges ? "Liens discrets" : "Afficher tous les liens"}
+          style={{ fontSize: "0.85rem" }}
+        >
+          ⤳
+        </button>
+      ) : null}
       <span
         className="text-center text-[0.65rem] text-[var(--muted)]"
         aria-live="polite"
