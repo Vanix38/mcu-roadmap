@@ -257,6 +257,11 @@ export const McuItemSchema = z.object({
   /** Résumé / intrigue (affiché dans Parcours → Prochain à voir) */
   synopsis: z.string().default(""),
   runtimeMin: z.number().int().positive().optional(),
+  /** Rotten Tomatoes : Tomatometer (critiques) / Popcornmeter (public), en % */
+  rtCritics: z.number().int().min(0).max(100).nullable().optional(),
+  rtAudience: z.number().int().min(0).max(100).nullable().optional(),
+  /** Chemin rottentomatoes.com (ex. `m/iron_man`, `tv/loki/s01`) */
+  rtPath: z.string().optional(),
 });
 
 export const McuDataSchema = z
@@ -346,4 +351,12 @@ export function getContainerKind(item: Pick<McuItem, "type" | "format">): Contai
     return item.format === "animated" ? "anim" : "tv";
   }
   return "film";
+}
+
+/** 126 → "2 h 06", 45 → "45 min" */
+export function formatRuntime(minutes: number) {
+  if (minutes < 60) return `${minutes} min`;
+  const h = Math.floor(minutes / 60);
+  const m = minutes % 60;
+  return m ? `${h} h ${String(m).padStart(2, "0")}` : `${h} h`;
 }
