@@ -12,6 +12,9 @@ Utilise l'`id` depuis `src/data/mcu.json` :
 
 Extensions supportées : `.webp`, `.jpg`, `.jpeg`, `.png`, `.avif`
 
+Après un téléchargement, lancer `npm run images:optimize` : convertit tout en
+WebP (1200 px de haut max), supprime l'original et régénère vignettes + manifeste.
+
 ## Téléchargement auto (wiki Fandom)
 
 ```bash

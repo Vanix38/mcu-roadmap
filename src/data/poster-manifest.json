@@ -36,7 +36,7 @@
     "thumb": true
   },
   "guardians-of-the-galaxy-2014": {
-    "ext": "avif",
+    "ext": "webp",
     "thumb": true
   },
   "avengers-age-of-ultron-2015": {
@@ -60,11 +60,11 @@
     "thumb": true
   },
   "spider-man-homecoming-2017": {
-    "ext": "jpg",
+    "ext": "webp",
     "thumb": true
   },
   "thor-ragnarok-2017": {
-    "ext": "jpg",
+    "ext": "webp",
     "thumb": true
   },
   "black-panther-2018": {
@@ -92,7 +92,7 @@
     "thumb": true
   },
   "wandavision-2021": {
-    "ext": "jpg",
+    "ext": "webp",
     "thumb": true
   },
   "falcon-winter-soldier-2021": {
@@ -100,7 +100,7 @@
     "thumb": true
   },
   "loki-s1-2021": {
-    "ext": "jpg",
+    "ext": "webp",
     "thumb": true
   },
   "black-widow-2021": {
@@ -176,7 +176,7 @@
     "thumb": true
   },
   "loki-s2-2023": {
-    "ext": "jpg",
+    "ext": "webp",
     "thumb": true
   },
   "the-marvels-2023": {
@@ -200,7 +200,7 @@
     "thumb": true
   },
   "what-if-s3-2024": {
-    "ext": "jpg",
+    "ext": "webp",
     "thumb": true
   },
   "captain-america-brave-new-world-2025": {
@@ -240,7 +240,7 @@
     "thumb": true
   },
   "daredevil-born-again-s2-2026": {
-    "ext": "jpg",
+    "ext": "webp",
     "thumb": true
   },
   "punisher-one-last-kill-2026": {
@@ -260,11 +260,11 @@
     "thumb": true
   },
   "avengers-secret-wars-2027": {
-    "ext": "jpg",
+    "ext": "webp",
     "thumb": true
   },
   "x-men-2000": {
-    "ext": "jpg",
+    "ext": "webp",
     "thumb": true
   },
   "x2-2003": {
@@ -292,23 +292,23 @@
     "thumb": true
   },
   "deadpool-2016": {
-    "ext": "jpg",
+    "ext": "webp",
     "thumb": true
   },
   "x-men-apocalypse-2016": {
-    "ext": "jpg",
+    "ext": "webp",
     "thumb": true
   },
   "logan-2017": {
-    "ext": "jpg",
+    "ext": "webp",
     "thumb": true
   },
   "deadpool-2-2018": {
-    "ext": "jpg",
+    "ext": "webp",
     "thumb": true
   },
   "x-men-dark-phoenix-2019": {
-    "ext": "jpg",
+    "ext": "webp",
     "thumb": true
   },
   "the-new-mutants-2020": {
@@ -320,7 +320,7 @@
     "thumb": true
   },
   "spider-man-2-2004": {
-    "ext": "jpg",
+    "ext": "webp",
     "thumb": true
   },
   "spider-man-3-2007": {
@@ -332,7 +332,7 @@
     "thumb": true
   },
   "the-amazing-spider-man-2-2014": {
-    "ext": "jpg",
+    "ext": "webp",
     "thumb": true
   },
   "i-am-groot-s2-2023": {
@@ -340,19 +340,19 @@
     "thumb": true
   },
   "x-men-97-s1-2024": {
-    "ext": "jpg",
+    "ext": "webp",
     "thumb": true
   },
   "x-men-97-s2-2026": {
-    "ext": "jpg",
+    "ext": "webp",
     "thumb": true
   },
   "venom-2018": {
-    "ext": "png",
+    "ext": "webp",
     "thumb": true
   },
   "venom-let-there-be-carnage-2021": {
-    "ext": "jpg",
+    "ext": "webp",
     "thumb": true
   },
   "morbius-2022": {
@@ -372,11 +372,11 @@
     "thumb": true
   },
   "spider-noir-2026": {
-    "ext": "jpg",
+    "ext": "webp",
     "thumb": true
   },
   "daredevil-s1-2015": {
-    "ext": "jpg",
+    "ext": "webp",
     "thumb": true
   },
   "jessica-jones-s1-2015": {
@@ -384,15 +384,15 @@
     "thumb": true
   },
   "daredevil-s2-2016": {
-    "ext": "png",
+    "ext": "webp",
     "thumb": true
   },
   "luke-cage-s1-2016": {
-    "ext": "avif",
+    "ext": "webp",
     "thumb": true
   },
   "iron-fist-s1-2017": {
-    "ext": "jpg",
+    "ext": "webp",
     "thumb": true
   },
   "the-defenders-2017": {
@@ -400,11 +400,11 @@
     "thumb": true
   },
   "the-punisher-s1-2017": {
-    "ext": "jpg",
+    "ext": "webp",
     "thumb": true
   },
   "jessica-jones-s2-2018": {
-    "ext": "jpg",
+    "ext": "webp",
     "thumb": true
   },
   "luke-cage-s2-2018": {
@@ -424,7 +424,7 @@
     "thumb": true
   },
   "jessica-jones-s3-2019": {
-    "ext": "avif",
+    "ext": "webp",
     "thumb": true
   },
   "spider-man-into-the-spider-verse-2018": {
@@ -456,11 +456,11 @@
     "thumb": true
   },
   "agents-of-shield-s2-2014": {
-    "ext": "jpg",
+    "ext": "webp",
     "thumb": true
   },
   "agent-carter-s1-2015": {
-    "ext": "jpg",
+    "ext": "webp",
     "thumb": true
   },
   "agent-carter-s2-2016": {
@@ -476,11 +476,11 @@
     "thumb": true
   },
   "agents-of-shield-s5-2017": {
-    "ext": "jpg",
+    "ext": "webp",
     "thumb": true
   },
   "agents-of-shield-s6-2019": {
-    "ext": "jpg",
+    "ext": "webp",
     "thumb": true
   },
   "agents-of-shield-s7-2020": {
@@ -500,11 +500,11 @@
     "thumb": true
   },
   "runaways-s1-2017": {
-    "ext": "jpg",
+    "ext": "webp",
     "thumb": true
   },
   "runaways-s2-2018": {
-    "ext": "jpg",
+    "ext": "webp",
     "thumb": true
   },
   "runaways-s3-2019": {
@@ -512,27 +512,27 @@
     "thumb": true
   },
   "legion-s1-2017": {
-    "ext": "jpg",
+    "ext": "webp",
     "thumb": true
   },
   "legion-s2-2018": {
-    "ext": "jpg",
+    "ext": "webp",
     "thumb": true
   },
   "legion-s3-2019": {
-    "ext": "jpg",
+    "ext": "webp",
     "thumb": true
   },
   "the-gifted-s1-2017": {
-    "ext": "jpg",
+    "ext": "webp",
     "thumb": true
   },
   "the-gifted-s2-2018": {
-    "ext": "jpg",
+    "ext": "webp",
     "thumb": true
   },
   "blade-1998": {
-    "ext": "jpg",
+    "ext": "webp",
     "thumb": true
   },
   "blade-ii-2002": {
@@ -564,31 +564,31 @@
     "thumb": true
   },
   "the-punisher-2004": {
-    "ext": "png",
+    "ext": "webp",
     "thumb": true
   },
   "helstrom-2020": {
-    "ext": "jpg",
+    "ext": "webp",
     "thumb": true
   },
   "x-men-tas-s1-1992": {
-    "ext": "jpg",
+    "ext": "webp",
     "thumb": true
   },
   "x-men-tas-s2-1993": {
-    "ext": "jpg",
+    "ext": "webp",
     "thumb": true
   },
   "x-men-tas-s3-1994": {
-    "ext": "jpg",
+    "ext": "webp",
     "thumb": true
   },
   "x-men-tas-s4-1995": {
-    "ext": "jpg",
+    "ext": "webp",
     "thumb": true
   },
   "x-men-tas-s5-1996": {
-    "ext": "jpg",
+    "ext": "webp",
     "thumb": true
   },
   "the-consultant-2011": {
