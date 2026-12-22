@@ -19,7 +19,19 @@
     "ext": "webp",
     "thumb": true
   },
+  "the-consultant-2011": {
+    "ext": "webp",
+    "thumb": true
+  },
+  "a-funny-thing-happened-2011": {
+    "ext": "webp",
+    "thumb": true
+  },
   "the-avengers-2012": {
+    "ext": "webp",
+    "thumb": true
+  },
+  "item-47-2012": {
     "ext": "webp",
     "thumb": true
   },
@@ -27,7 +39,15 @@
     "ext": "webp",
     "thumb": true
   },
+  "agent-carter-one-shot-2013": {
+    "ext": "webp",
+    "thumb": true
+  },
   "thor-the-dark-world-2013": {
+    "ext": "webp",
+    "thumb": true
+  },
+  "all-hail-the-king-2014": {
     "ext": "webp",
     "thumb": true
   },
@@ -51,7 +71,15 @@
     "ext": "webp",
     "thumb": true
   },
+  "team-thor-2016": {
+    "ext": "webp",
+    "thumb": true
+  },
   "doctor-strange-2016": {
+    "ext": "webp",
+    "thumb": true
+  },
+  "team-thor-part-2-2017": {
     "ext": "webp",
     "thumb": true
   },
@@ -68,6 +96,10 @@
     "thumb": true
   },
   "black-panther-2018": {
+    "ext": "webp",
+    "thumb": true
+  },
+  "team-darryl-2018": {
     "ext": "webp",
     "thumb": true
   },
@@ -175,6 +207,10 @@
     "ext": "webp",
     "thumb": true
   },
+  "i-am-groot-s2-2023": {
+    "ext": "webp",
+    "thumb": true
+  },
   "loki-s2-2023": {
     "ext": "jpg",
     "thumb": true
@@ -201,6 +237,10 @@
   },
   "what-if-s3-2024": {
     "ext": "jpg",
+    "thumb": true
+  },
+  "your-friendly-neighborhood-spiderman-s1-2025": {
+    "ext": "webp",
     "thumb": true
   },
   "captain-america-brave-new-world-2025": {
@@ -231,10 +271,6 @@
     "ext": "webp",
     "thumb": true
   },
-  "your-friendly-neighborhood-spiderman-s1-2025": {
-    "ext": "webp",
-    "thumb": true
-  },
   "wonder-man-2026": {
     "ext": "webp",
     "thumb": true
@@ -256,6 +292,10 @@
     "thumb": true
   },
   "avengers-doomsday-2026": {
+    "ext": "webp",
+    "thumb": true
+  },
+  "your-friendly-neighborhood-spiderman-s2-2027": {
     "ext": "webp",
     "thumb": true
   },
@@ -333,10 +373,6 @@
   },
   "the-amazing-spider-man-2-2014": {
     "ext": "jpg",
-    "thumb": true
-  },
-  "i-am-groot-s2-2023": {
-    "ext": "webp",
     "thumb": true
   },
   "x-men-97-s1-2024": {
@@ -475,6 +511,10 @@
     "ext": "webp",
     "thumb": true
   },
+  "agents-of-shield-slingshot-2016": {
+    "ext": "webp",
+    "thumb": true
+  },
   "agents-of-shield-s5-2017": {
     "ext": "jpg",
     "thumb": true
@@ -589,38 +629,6 @@
   },
   "x-men-tas-s5-1996": {
     "ext": "jpg",
-    "thumb": true
-  },
-  "the-consultant-2011": {
-    "ext": "webp",
-    "thumb": true
-  },
-  "a-funny-thing-happened-2011": {
-    "ext": "webp",
-    "thumb": true
-  },
-  "item-47-2012": {
-    "ext": "webp",
-    "thumb": true
-  },
-  "agent-carter-one-shot-2013": {
-    "ext": "webp",
-    "thumb": true
-  },
-  "all-hail-the-king-2014": {
-    "ext": "webp",
-    "thumb": true
-  },
-  "team-thor-2016": {
-    "ext": "webp",
-    "thumb": true
-  },
-  "team-thor-part-2-2017": {
-    "ext": "webp",
-    "thumb": true
-  },
-  "team-darryl-2018": {
-    "ext": "webp",
     "thumb": true
   }
 }

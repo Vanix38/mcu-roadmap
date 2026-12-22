@@ -29,6 +29,7 @@ const STUDIO_TO_UNIVERSE: Record<McuStudio, ConcreteUniverseId> = {
   "new-line": "legacy",
   universal: "legacy",
   lionsgate: "legacy",
+  "new-world": "legacy",
 };
 
 export function isUniverseId(value: unknown): value is UniverseId {

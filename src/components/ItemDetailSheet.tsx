@@ -57,7 +57,11 @@ export function ItemDetailSheet({
   const locked = !isChecked && !canCheckItem(item, checked);
   const dateLabel = new Date(item.releaseDate + "T12:00:00").toLocaleDateString(
     "fr-FR",
-    { year: "numeric", month: "long", day: "numeric" },
+    {
+      year: "numeric",
+      month: item.releasePrecision === "year" ? undefined : "long",
+      day: item.releasePrecision === "day" ? "numeric" : undefined,
+    },
   );
 
   let toggleLabel = "Marquer comme vu";

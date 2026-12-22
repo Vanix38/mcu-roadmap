@@ -8,9 +8,9 @@ import {
   TRACK_EXCLUSIVE_LANES,
   TRACK_ROW_ORDER,
 } from "../src/lib/layout-solver";
-import type { McuItem, McuTrack } from "../src/lib/mcu";
+import { McuDataSchema, type McuTrack } from "../src/lib/mcu";
 
-const items = itemsJson as McuItem[];
+const items = McuDataSchema.parse(itemsJson);
 
 function countCrossings(
   trackOrder: readonly McuTrack[],

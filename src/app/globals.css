@@ -59,6 +59,7 @@
   --studio-new-line: #f59e0b;
   --studio-universal: #38bdf8;
   --studio-lionsgate: #a78bfa;
+  --studio-new-world: #2dd4bf;
   --background: var(--bg);
 }
 
@@ -750,6 +751,7 @@ body::before {
 .node-studio--new-line { --studio-color: var(--studio-new-line); }
 .node-studio--universal { --studio-color: var(--studio-universal); }
 .node-studio--lionsgate { --studio-color: var(--studio-lionsgate); }
+.node-studio--new-world { --studio-color: var(--studio-new-world); }
 
 .node-studio--logo {
   width: 32px;

@@ -62,6 +62,7 @@ const STUDIO_RANK: Record<McuStudio, number> = {
   "new-line": 8,
   universal: 9,
   lionsgate: 10,
+  "new-world": 11,
 };
 
 /** Ajustements manuels optionnels (sous-ligne forcée au sein de la piste) */
@@ -106,7 +107,7 @@ const TRACK_LANE_ALIASES: Partial<
 
 /** Familles placées seules sur la dernière sous-ligne de leur piste */
 const TRACK_SOLO_FAMILIES: Partial<Record<McuTrack, readonly string[]>> = {
-  magic: ["series:Vision Quest"],
+  magic: ["series:VisionQuest"],
   animation: ["series:X-Men '97"],
 };
 
