@@ -75,14 +75,14 @@ function resolveRowCollision(
   item: McuItem,
   positioned: Map<string, PositionedNode>,
 ) {
-  const { width, height } = getNodeDimensions(item);
+  const { width, height } = getNodeDimensions();
   let resolvedX = x;
   let attempts = 0;
 
   while (attempts < 10) {
     const collision = [...positioned.values()].some((node) => {
       if (node.item.id === item.id) return false;
-      const other = getNodeDimensions(node.item);
+      const other = getNodeDimensions();
       const dx = Math.abs(node.x - resolvedX);
       const dy = Math.abs(node.y - y);
       return (

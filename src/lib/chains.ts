@@ -173,7 +173,6 @@ function remapDep(
 /** Construit un McuItem synthétique représentant une chaîne. */
 export function chainToLayoutItem(chain: CollapsedChain): McuItem {
   const first = chain.members[0];
-  const last = chain.members[chain.members.length - 1];
   const memberIds = new Set(chain.members.map((m) => m.id));
   const externalDeps = first.dependsOn.filter((id) => !memberIds.has(id));
   const externalOptional = first.dependsOnOptional.filter(
@@ -189,7 +188,6 @@ export function chainToLayoutItem(chain: CollapsedChain): McuItem {
     dependsOn: externalDeps,
     dependsOnOptional: externalOptional,
     optional: chain.members.every((member) => member.optional),
-    // Keep last release for timeline median bias toward span end when needed
     runtimeMin: first.runtimeMin,
   };
 }
@@ -198,7 +196,6 @@ export function collapseItems(
   items: readonly McuItem[],
   options?: { movies?: boolean; series?: boolean },
 ): CollapseResult {
-  const byId = new Map(items.map((item) => [item.id, item]));
   const chains = detectChains(items, options);
   const memberToChain = new Map<string, string>();
   const chainsById = new Map<string, CollapsedChain>();

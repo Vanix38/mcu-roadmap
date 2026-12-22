@@ -83,7 +83,7 @@ export function edgeId(edge: DependencyEdge) {
 }
 
 function nodeRect(node: PositionedNodeInput): NodeRect {
-  const { width, height } = getNodeDimensions(node.item);
+  const { width, height } = getNodeDimensions();
   const pad = NODE_CLEARANCE;
   return {
     id: node.item.id,
@@ -428,8 +428,8 @@ function planDraft(
   to: PositionedNodeInput,
   rects: NodeRect[],
 ): EdgeDraft {
-  const fromSize = getNodeDimensions(from.item);
-  const toSize = getNodeDimensions(to.item);
+  const fromSize = getNodeDimensions();
+  const toSize = getNodeDimensions();
 
   let startX = from.x + fromSize.width / 2;
   const startY = from.y;
