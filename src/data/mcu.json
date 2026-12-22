@@ -62,12 +62,45 @@
     "dependsOn": []
   },
   {
+    "id": "the-consultant-2011",
+    "title": "The Consultant",
+    "type": "special",
+    "releaseDate": "2011-09-13",
+    "phase": "Phase One",
+    "order": 6,
+    "track": "shield",
+    "studio": "marvel",
+    "format": "live",
+    "dependsOn": [
+      "the-incredible-hulk-2008",
+      "iron-man-2-2010"
+    ],
+    "optional": true,
+    "runtimeMin": 4
+  },
+  {
+    "id": "a-funny-thing-happened-2011",
+    "title": "A Funny Thing Happened on the Way to Thor's Hammer",
+    "type": "special",
+    "releaseDate": "2011-10-25",
+    "phase": "Phase One",
+    "order": 7,
+    "track": "shield",
+    "studio": "marvel",
+    "format": "live",
+    "dependsOn": [
+      "iron-man-2-2010"
+    ],
+    "optional": true,
+    "runtimeMin": 4
+  },
+  {
     "id": "the-avengers-2012",
     "title": "The Avengers",
     "type": "movie",
     "releaseDate": "2012-05-04",
     "phase": "Phase One",
-    "order": 6,
+    "order": 8,
     "track": "merge",
     "studio": "marvel",
     "format": "live",
@@ -82,12 +115,28 @@
     ]
   },
   {
+    "id": "item-47-2012",
+    "title": "Item 47",
+    "type": "special",
+    "releaseDate": "2012-09-25",
+    "phase": "Phase One",
+    "order": 9,
+    "track": "shield",
+    "studio": "marvel",
+    "format": "live",
+    "dependsOn": [
+      "the-avengers-2012"
+    ],
+    "optional": true,
+    "runtimeMin": 12
+  },
+  {
     "id": "iron-man-3-2013",
     "title": "Iron Man 3",
     "type": "movie",
     "releaseDate": "2013-05-03",
     "phase": "Phase Two",
-    "order": 7,
+    "order": 10,
     "track": "iron",
     "studio": "marvel",
     "format": "live",
@@ -96,12 +145,28 @@
     ]
   },
   {
+    "id": "agent-carter-one-shot-2013",
+    "title": "Agent Carter (One-Shot)",
+    "type": "special",
+    "releaseDate": "2013-09-03",
+    "phase": "Phase Two",
+    "order": 11,
+    "track": "agent-carter",
+    "studio": "marvel",
+    "format": "live",
+    "dependsOn": [
+      "captain-america-the-first-avenger-2011"
+    ],
+    "optional": true,
+    "runtimeMin": 15
+  },
+  {
     "id": "thor-the-dark-world-2013",
     "title": "Thor: The Dark World",
     "type": "movie",
     "releaseDate": "2013-11-08",
     "phase": "Phase Two",
-    "order": 8,
+    "order": 12,
     "track": "thor",
     "studio": "marvel",
     "format": "live",
@@ -110,12 +175,28 @@
     ]
   },
   {
+    "id": "all-hail-the-king-2014",
+    "title": "All Hail the King",
+    "type": "special",
+    "releaseDate": "2014-02-04",
+    "phase": "Phase Two",
+    "order": 13,
+    "track": "iron",
+    "studio": "marvel",
+    "format": "live",
+    "dependsOn": [
+      "iron-man-3-2013"
+    ],
+    "optional": true,
+    "runtimeMin": 14
+  },
+  {
     "id": "captain-america-the-winter-soldier-2014",
     "title": "Captain America: The Winter Soldier",
     "type": "movie",
     "releaseDate": "2014-04-04",
     "phase": "Phase Two",
-    "order": 9,
+    "order": 14,
     "track": "cap",
     "studio": "marvel",
     "format": "live",
@@ -129,7 +210,7 @@
     "type": "movie",
     "releaseDate": "2014-08-01",
     "phase": "Phase Two",
-    "order": 10,
+    "order": 15,
     "track": "guardians",
     "studio": "marvel",
     "format": "live",
@@ -141,7 +222,7 @@
     "type": "movie",
     "releaseDate": "2015-05-01",
     "phase": "Phase Two",
-    "order": 11,
+    "order": 16,
     "track": "merge",
     "studio": "marvel",
     "format": "live",
@@ -152,12 +233,27 @@
     ]
   },
   {
+    "id": "whih-newsfront-s1-2015",
+    "title": "WHiH Newsfront (Saison 1)",
+    "type": "series",
+    "releaseDate": "2015-07-02",
+    "phase": "Phase Two",
+    "order": 17,
+    "track": "series-misc",
+    "studio": "marvel",
+    "format": "live",
+    "dependsOn": [
+      "avengers-age-of-ultron-2015"
+    ],
+    "optional": true
+  },
+  {
     "id": "ant-man-2015",
     "title": "Ant-Man",
     "type": "movie",
     "releaseDate": "2015-07-17",
     "phase": "Phase Two",
-    "order": 12,
+    "order": 18,
     "track": "antman",
     "studio": "marvel",
     "format": "live",
@@ -166,18 +262,51 @@
     ]
   },
   {
+    "id": "whih-newsfront-s2-2016",
+    "title": "WHiH Newsfront (Saison 2)",
+    "type": "series",
+    "releaseDate": "2016-04-01",
+    "releasePrecision": "month",
+    "phase": "Phase Three",
+    "order": 19,
+    "track": "series-misc",
+    "studio": "marvel",
+    "format": "live",
+    "dependsOn": [
+      "whih-newsfront-s1-2015"
+    ],
+    "optional": true
+  },
+  {
     "id": "captain-america-civil-war-2016",
     "title": "Captain America: Civil War",
     "type": "movie",
     "releaseDate": "2016-05-06",
     "phase": "Phase Three",
-    "order": 13,
+    "order": 20,
     "track": "cap",
     "studio": "marvel",
     "format": "live",
     "dependsOn": [
-      "avengers-age-of-ultron-2015"
+      "avengers-age-of-ultron-2015",
+      "ant-man-2015"
     ]
+  },
+  {
+    "id": "team-thor-2016",
+    "title": "Team Thor",
+    "type": "special",
+    "releaseDate": "2016-08-28",
+    "phase": "Phase Three",
+    "order": 21,
+    "track": "thor",
+    "studio": "marvel",
+    "format": "live",
+    "dependsOn": [
+      "avengers-age-of-ultron-2015"
+    ],
+    "optional": true,
+    "runtimeMin": 4
   },
   {
     "id": "doctor-strange-2016",
@@ -185,11 +314,27 @@
     "type": "movie",
     "releaseDate": "2016-11-04",
     "phase": "Phase Three",
-    "order": 14,
+    "order": 22,
     "track": "magic",
     "studio": "marvel",
     "format": "live",
     "dependsOn": []
+  },
+  {
+    "id": "team-thor-part-2-2017",
+    "title": "Team Thor: Part 2",
+    "type": "special",
+    "releaseDate": "2017-02-14",
+    "phase": "Phase Three",
+    "order": 23,
+    "track": "thor",
+    "studio": "marvel",
+    "format": "live",
+    "dependsOn": [
+      "team-thor-2016"
+    ],
+    "optional": true,
+    "runtimeMin": 5
   },
   {
     "id": "guardians-of-the-galaxy-vol-2-2017",
@@ -197,7 +342,7 @@
     "type": "movie",
     "releaseDate": "2017-05-05",
     "phase": "Phase Three",
-    "order": 15,
+    "order": 24,
     "track": "guardians",
     "studio": "marvel",
     "format": "live",
@@ -211,7 +356,7 @@
     "type": "movie",
     "releaseDate": "2017-07-07",
     "phase": "Phase Three",
-    "order": 16,
+    "order": 25,
     "track": "spidey",
     "studio": "marvel",
     "format": "live",
@@ -220,12 +365,27 @@
     ]
   },
   {
+    "id": "mighty-thor-battle-royale-2017",
+    "title": "Mighty Thor: Battle Royale",
+    "type": "special",
+    "releaseDate": "2017-10-27",
+    "phase": "Phase Three",
+    "order": 26,
+    "track": "thor",
+    "studio": "marvel",
+    "format": "animated",
+    "dependsOn": [
+      "avengers-age-of-ultron-2015"
+    ],
+    "optional": true
+  },
+  {
     "id": "thor-ragnarok-2017",
     "title": "Thor: Ragnarok",
     "type": "movie",
     "releaseDate": "2017-11-03",
     "phase": "Phase Three",
-    "order": 17,
+    "order": 27,
     "track": "thor",
     "studio": "marvel",
     "format": "live",
@@ -239,7 +399,7 @@
     "type": "movie",
     "releaseDate": "2018-02-16",
     "phase": "Phase Three",
-    "order": 18,
+    "order": 28,
     "track": "wakanda",
     "studio": "marvel",
     "format": "live",
@@ -248,12 +408,28 @@
     ]
   },
   {
+    "id": "team-darryl-2018",
+    "title": "Team Darryl",
+    "type": "special",
+    "releaseDate": "2018-02-20",
+    "phase": "Phase Three",
+    "order": 29,
+    "track": "thor",
+    "studio": "marvel",
+    "format": "live",
+    "dependsOn": [
+      "team-thor-part-2-2017"
+    ],
+    "optional": true,
+    "runtimeMin": 3
+  },
+  {
     "id": "avengers-infinity-war-2018",
     "title": "Avengers: Infinity War",
     "type": "movie",
     "releaseDate": "2018-04-27",
     "phase": "Phase Three",
-    "order": 19,
+    "order": 30,
     "track": "merge",
     "studio": "marvel",
     "format": "live",
@@ -271,7 +447,7 @@
     "type": "movie",
     "releaseDate": "2018-07-06",
     "phase": "Phase Three",
-    "order": 20,
+    "order": 31,
     "track": "antman",
     "studio": "marvel",
     "format": "live",
@@ -286,7 +462,7 @@
     "type": "movie",
     "releaseDate": "2019-03-08",
     "phase": "Phase Three",
-    "order": 21,
+    "order": 32,
     "track": "cosmic",
     "studio": "marvel",
     "format": "live",
@@ -298,7 +474,7 @@
     "type": "movie",
     "releaseDate": "2019-04-26",
     "phase": "Phase Three",
-    "order": 22,
+    "order": 33,
     "track": "merge",
     "studio": "marvel",
     "format": "live",
@@ -314,7 +490,7 @@
     "type": "movie",
     "releaseDate": "2019-07-02",
     "phase": "Phase Three",
-    "order": 23,
+    "order": 34,
     "track": "spidey",
     "studio": "marvel",
     "format": "live",
@@ -326,12 +502,27 @@
     ]
   },
   {
+    "id": "peters-to-do-list-2019",
+    "title": "Peter's To-Do List",
+    "type": "special",
+    "releaseDate": "2019-10-01",
+    "phase": "Phase Three",
+    "order": 35,
+    "track": "spidey",
+    "studio": "marvel",
+    "format": "live",
+    "dependsOn": [
+      "spider-man-far-from-home-2019"
+    ],
+    "optional": true
+  },
+  {
     "id": "wandavision-2021",
     "title": "WandaVision",
     "type": "series",
     "releaseDate": "2021-01-15",
     "phase": "Phase Four",
-    "order": 24,
+    "order": 36,
     "track": "magic",
     "studio": "marvel",
     "format": "live",
@@ -345,7 +536,7 @@
     "type": "series",
     "releaseDate": "2021-03-19",
     "phase": "Phase Four",
-    "order": 25,
+    "order": 37,
     "track": "falcon",
     "studio": "marvel",
     "format": "live",
@@ -359,7 +550,7 @@
     "type": "series",
     "releaseDate": "2021-06-09",
     "phase": "Phase Four",
-    "order": 26,
+    "order": 38,
     "track": "loki",
     "studio": "marvel",
     "format": "live",
@@ -373,7 +564,7 @@
     "type": "movie",
     "releaseDate": "2021-07-09",
     "phase": "Phase Four",
-    "order": 27,
+    "order": 39,
     "track": "misc",
     "studio": "marvel",
     "format": "live",
@@ -387,7 +578,7 @@
     "type": "series",
     "releaseDate": "2021-08-11",
     "phase": "Phase Four",
-    "order": 28,
+    "order": 40,
     "track": "animation",
     "studio": "marvel",
     "format": "animated",
@@ -402,7 +593,7 @@
     "type": "movie",
     "releaseDate": "2021-09-03",
     "phase": "Phase Four",
-    "order": 29,
+    "order": 41,
     "track": "misc",
     "studio": "marvel",
     "format": "live",
@@ -423,7 +614,7 @@
     "type": "movie",
     "releaseDate": "2021-11-05",
     "phase": "Phase Four",
-    "order": 30,
+    "order": 42,
     "track": "misc",
     "studio": "marvel",
     "format": "live",
@@ -438,7 +629,7 @@
     "type": "series",
     "releaseDate": "2021-11-24",
     "phase": "Phase Four",
-    "order": 31,
+    "order": 43,
     "track": "street",
     "studio": "marvel",
     "format": "live",
@@ -455,7 +646,7 @@
     "type": "movie",
     "releaseDate": "2021-12-17",
     "phase": "Phase Four",
-    "order": 32,
+    "order": 44,
     "track": "spidey",
     "studio": "marvel",
     "format": "live",
@@ -470,12 +661,27 @@
     ]
   },
   {
+    "id": "untold-tales-of-the-eternals-2022",
+    "title": "The Untold Tales of the Eternals",
+    "type": "series",
+    "releaseDate": "2022-01-18",
+    "phase": "Phase Four",
+    "order": 45,
+    "track": "animation",
+    "studio": "marvel",
+    "format": "animated",
+    "dependsOn": [
+      "eternals-2021"
+    ],
+    "optional": true
+  },
+  {
     "id": "moon-knight-2022",
     "title": "Moon Knight",
     "type": "series",
     "releaseDate": "2022-03-30",
     "phase": "Phase Four",
-    "order": 33,
+    "order": 46,
     "track": "mystic",
     "studio": "marvel",
     "format": "live",
@@ -490,7 +696,7 @@
     "type": "movie",
     "releaseDate": "2022-05-06",
     "phase": "Phase Four",
-    "order": 34,
+    "order": 47,
     "track": "magic",
     "studio": "marvel",
     "format": "live",
@@ -508,7 +714,7 @@
     "type": "series",
     "releaseDate": "2022-06-08",
     "phase": "Phase Four",
-    "order": 35,
+    "order": 48,
     "track": "cosmic",
     "studio": "marvel",
     "format": "live",
@@ -525,7 +731,7 @@
     "type": "movie",
     "releaseDate": "2022-07-08",
     "phase": "Phase Four",
-    "order": 36,
+    "order": 49,
     "track": "thor",
     "studio": "marvel",
     "format": "live",
@@ -543,7 +749,7 @@
     "type": "series",
     "releaseDate": "2022-08-10",
     "phase": "Phase Four",
-    "order": 37,
+    "order": 50,
     "track": "guardians",
     "studio": "marvel",
     "format": "animated",
@@ -556,9 +762,9 @@
     "id": "she-hulk-2022",
     "title": "She-Hulk: Attorney at Law",
     "type": "series",
-    "releaseDate": "2022-08-17",
+    "releaseDate": "2022-08-18",
     "phase": "Phase Four",
-    "order": 38,
+    "order": 51,
     "track": "series-misc",
     "studio": "marvel",
     "format": "live",
@@ -578,7 +784,7 @@
     "type": "special",
     "releaseDate": "2022-10-07",
     "phase": "Phase Four",
-    "order": 39,
+    "order": 52,
     "track": "mystic",
     "studio": "marvel",
     "format": "live",
@@ -591,7 +797,7 @@
     "type": "movie",
     "releaseDate": "2022-11-11",
     "phase": "Phase Four",
-    "order": 40,
+    "order": 53,
     "track": "wakanda",
     "studio": "marvel",
     "format": "live",
@@ -608,7 +814,7 @@
     "type": "special",
     "releaseDate": "2022-11-25",
     "phase": "Phase Four",
-    "order": 41,
+    "order": 54,
     "track": "guardians",
     "studio": "marvel",
     "format": "live",
@@ -622,7 +828,7 @@
     "type": "movie",
     "releaseDate": "2023-02-17",
     "phase": "Phase Five",
-    "order": 42,
+    "order": 55,
     "track": "antman",
     "studio": "marvel",
     "format": "live",
@@ -639,12 +845,13 @@
     "type": "movie",
     "releaseDate": "2023-05-05",
     "phase": "Phase Five",
-    "order": 43,
+    "order": 56,
     "track": "guardians",
     "studio": "marvel",
     "format": "live",
     "dependsOn": [
-      "guardians-of-the-galaxy-vol-2-2017"
+      "guardians-of-the-galaxy-vol-2-2017",
+      "avengers-endgame-2019"
     ],
     "dependsOnOptional": [
       "gotg-holiday-special-2022"
@@ -656,7 +863,7 @@
     "type": "series",
     "releaseDate": "2023-06-21",
     "phase": "Phase Five",
-    "order": 44,
+    "order": 57,
     "track": "series-misc",
     "studio": "marvel",
     "format": "live",
@@ -670,12 +877,27 @@
     ]
   },
   {
+    "id": "i-am-groot-s2-2023",
+    "title": "I Am Groot (Saison 2)",
+    "type": "series",
+    "releaseDate": "2023-09-06",
+    "phase": "Phase Five",
+    "order": 58,
+    "track": "guardians",
+    "studio": "marvel",
+    "format": "animated",
+    "dependsOn": [
+      "i-am-groot-2022"
+    ],
+    "optional": true
+  },
+  {
     "id": "loki-s2-2023",
     "title": "Loki (Saison 2)",
     "type": "series",
     "releaseDate": "2023-10-05",
     "phase": "Phase Five",
-    "order": 45,
+    "order": 59,
     "track": "loki",
     "studio": "marvel",
     "format": "live",
@@ -689,17 +911,19 @@
     "type": "movie",
     "releaseDate": "2023-11-10",
     "phase": "Phase Five",
-    "order": 46,
+    "order": 60,
     "track": "cosmic",
     "studio": "marvel",
     "format": "live",
     "dependsOn": [
-      "ms-marvel-2022"
+      "ms-marvel-2022",
+      "wandavision-2021"
     ],
     "optional": true,
     "dependsOnOptional": [
       "captain-marvel-2019",
-      "x-men-first-class-2011"
+      "secret-invasion-2023",
+      "x-men-last-stand-2006"
     ]
   },
   {
@@ -708,7 +932,7 @@
     "type": "series",
     "releaseDate": "2023-12-22",
     "phase": "Phase Five",
-    "order": 47,
+    "order": 61,
     "track": "animation",
     "studio": "marvel",
     "format": "animated",
@@ -723,7 +947,7 @@
     "type": "series",
     "releaseDate": "2024-01-09",
     "phase": "Phase Five",
-    "order": 48,
+    "order": 62,
     "track": "street",
     "studio": "marvel",
     "format": "live",
@@ -741,16 +965,14 @@
     "type": "movie",
     "releaseDate": "2024-07-26",
     "phase": "Phase Five",
-    "order": 49,
+    "order": 63,
     "track": "deadpool",
     "studio": "marvel",
     "format": "live",
     "dependsOn": [
       "deadpool-2-2018",
-      "x-men-origins-wolverine-2009",
       "logan-2017",
-      "loki-s2-2023",
-      "fantastic-four-rise-of-the-silver-surfer-2007"
+      "loki-s2-2023"
     ],
     "dependsOnOptional": [
       "blade-1998",
@@ -760,7 +982,9 @@
       "x-men-last-stand-2006",
       "x-men-first-class-2011",
       "x-men-apocalypse-2016",
-      "the-punisher-2004"
+      "the-punisher-2004",
+      "x-men-origins-wolverine-2009",
+      "fantastic-four-rise-of-the-silver-surfer-2007"
     ]
   },
   {
@@ -769,7 +993,7 @@
     "type": "series",
     "releaseDate": "2024-09-18",
     "phase": "Phase Five",
-    "order": 50,
+    "order": 64,
     "track": "magic",
     "studio": "marvel",
     "format": "live",
@@ -787,7 +1011,7 @@
     "type": "series",
     "releaseDate": "2024-12-24",
     "phase": "Phase Five",
-    "order": 51,
+    "order": 65,
     "track": "animation",
     "studio": "marvel",
     "format": "animated",
@@ -797,12 +1021,25 @@
     "optional": true
   },
   {
+    "id": "your-friendly-neighborhood-spiderman-s1-2025",
+    "title": "Your Friendly Neighborhood Spider-Man (Saison 1)",
+    "type": "series",
+    "releaseDate": "2025-01-29",
+    "phase": "Phase Six",
+    "order": 66,
+    "track": "animation",
+    "studio": "marvel",
+    "format": "animated",
+    "dependsOn": [],
+    "optional": true
+  },
+  {
     "id": "captain-america-brave-new-world-2025",
     "title": "Captain America: Brave New World",
     "type": "movie",
     "releaseDate": "2025-02-14",
     "phase": "Phase Five",
-    "order": 52,
+    "order": 67,
     "track": "falcon",
     "studio": "marvel",
     "format": "live",
@@ -810,7 +1047,8 @@
       "falcon-winter-soldier-2021"
     ],
     "dependsOnOptional": [
-      "the-incredible-hulk-2008"
+      "the-incredible-hulk-2008",
+      "eternals-2021"
     ]
   },
   {
@@ -819,7 +1057,7 @@
     "type": "series",
     "releaseDate": "2025-03-04",
     "phase": "Phase Five",
-    "order": 53,
+    "order": 68,
     "track": "street",
     "studio": "marvel",
     "format": "live",
@@ -840,7 +1078,7 @@
     "type": "movie",
     "releaseDate": "2025-05-02",
     "phase": "Phase Five",
-    "order": 54,
+    "order": 69,
     "track": "misc",
     "studio": "marvel",
     "format": "live",
@@ -849,7 +1087,8 @@
       "captain-america-brave-new-world-2025"
     ],
     "dependsOnOptional": [
-      "ant-man-quantumania-2023"
+      "hawkeye-2021",
+      "ant-man-and-the-wasp-2018"
     ]
   },
   {
@@ -858,7 +1097,7 @@
     "type": "series",
     "releaseDate": "2025-06-24",
     "phase": "Phase Five",
-    "order": 55,
+    "order": 70,
     "track": "series-misc",
     "studio": "marvel",
     "format": "live",
@@ -871,12 +1110,25 @@
     ]
   },
   {
+    "id": "meet-the-fantastic-four-2025",
+    "title": "Meet the Fantastic Four",
+    "type": "series",
+    "releaseDate": "2025-07-04",
+    "phase": "Phase Six",
+    "order": 71,
+    "track": "animation",
+    "studio": "marvel",
+    "format": "animated",
+    "dependsOn": [],
+    "optional": true
+  },
+  {
     "id": "fantastic-four-first-steps-2025",
     "title": "The Fantastic Four: First Steps",
     "type": "movie",
     "releaseDate": "2025-07-25",
     "phase": "Phase Six",
-    "order": 56,
+    "order": 72,
     "track": "fantastic",
     "studio": "marvel",
     "format": "live",
@@ -888,7 +1140,7 @@
     "type": "series",
     "releaseDate": "2025-08-01",
     "phase": "Phase Six",
-    "order": 57,
+    "order": 73,
     "track": "animation",
     "studio": "marvel",
     "format": "animated",
@@ -903,27 +1155,13 @@
     "type": "series",
     "releaseDate": "2025-09-24",
     "phase": "Phase Six",
-    "order": 58,
+    "order": 74,
     "track": "animation",
     "studio": "marvel",
     "format": "animated",
     "dependsOn": [
-      "what-if-s1-2021",
-      "ant-man-quantumania-2023"
+      "what-if-s1-2021"
     ],
-    "optional": true
-  },
-  {
-    "id": "your-friendly-neighborhood-spiderman-s1-2025",
-    "title": "Your Friendly Neighborhood Spider-Man (Saison 1)",
-    "type": "series",
-    "releaseDate": "2025-10-29",
-    "phase": "Phase Six",
-    "order": 59,
-    "track": "animation",
-    "studio": "marvel",
-    "format": "animated",
-    "dependsOn": [],
     "optional": true
   },
   {
@@ -932,7 +1170,7 @@
     "type": "series",
     "releaseDate": "2026-01-27",
     "phase": "Phase Six",
-    "order": 60,
+    "order": 75,
     "track": "series-misc",
     "studio": "marvel",
     "format": "live",
@@ -941,7 +1179,10 @@
     ],
     "optional": true,
     "dependsOnOptional": [
-      "she-hulk-2022"
+      "she-hulk-2022",
+      "iron-man-3-2013",
+      "all-hail-the-king-2014",
+      "shang-chi-2021"
     ]
   },
   {
@@ -950,12 +1191,15 @@
     "type": "series",
     "releaseDate": "2026-03-24",
     "phase": "Phase Six",
-    "order": 61,
+    "order": 76,
     "track": "street",
     "studio": "marvel",
     "format": "live",
     "dependsOn": [
       "daredevil-born-again-s1-2025"
+    ],
+    "dependsOnOptional": [
+      "jessica-jones-s3-2019"
     ]
   },
   {
@@ -964,12 +1208,13 @@
     "type": "special",
     "releaseDate": "2026-05-12",
     "phase": "Phase Six",
-    "order": 62,
+    "order": 77,
     "track": "street",
     "studio": "marvel",
     "format": "live",
     "dependsOn": [
-      "daredevil-born-again-s1-2025"
+      "daredevil-born-again-s1-2025",
+      "the-punisher-s2-2019"
     ],
     "optional": true
   },
@@ -979,7 +1224,7 @@
     "type": "movie",
     "releaseDate": "2026-07-31",
     "phase": "Phase Six",
-    "order": 63,
+    "order": 78,
     "track": "spidey",
     "studio": "marvel",
     "format": "live",
@@ -987,26 +1232,28 @@
       "spider-man-no-way-home-2021"
     ],
     "dependsOnOptional": [
-      "punisher-one-last-kill-2026"
+      "punisher-one-last-kill-2026",
+      "she-hulk-2022",
+      "thunderbolts-2025"
     ]
   },
   {
     "id": "vision-quest-2026",
-    "title": "Vision Quest",
+    "title": "VisionQuest",
     "type": "series",
-    "releaseDate": "2026-10-14",
+    "releaseDate": "2026-10-13",
     "phase": "Phase Six",
-    "order": 64,
+    "order": 79,
     "track": "magic",
     "studio": "marvel",
     "format": "live",
     "dependsOn": [
-      "wandavision-2021"
+      "wandavision-2021",
+      "agatha-all-along-2024"
     ],
     "optional": true,
     "dependsOnOptional": [
-      "doctor-strange-mom-2022",
-      "agatha-all-along-2024"
+      "doctor-strange-mom-2022"
     ]
   },
   {
@@ -1015,7 +1262,7 @@
     "type": "movie",
     "releaseDate": "2026-12-18",
     "phase": "Phase Six",
-    "order": 65,
+    "order": 80,
     "track": "merge",
     "studio": "marvel",
     "format": "live",
@@ -1026,6 +1273,40 @@
       "deadpool-wolverine-2024",
       "shang-chi-2021",
       "black-panther-wakanda-forever-2022"
+    ],
+    "dependsOnOptional": [
+      "thor-love-and-thunder-2022",
+      "ant-man-quantumania-2023"
+    ]
+  },
+  {
+    "id": "your-friendly-neighborhood-spiderman-s2-2027",
+    "title": "Your Friendly Neighborhood Spider-Man (Saison 2)",
+    "type": "series",
+    "releaseDate": "2027-01-13",
+    "phase": "Phase Six",
+    "order": 81,
+    "track": "animation",
+    "studio": "marvel",
+    "format": "animated",
+    "dependsOn": [
+      "your-friendly-neighborhood-spiderman-s1-2025"
+    ],
+    "optional": true
+  },
+  {
+    "id": "daredevil-born-again-s3-2027",
+    "title": "Daredevil: Born Again (Saison 3)",
+    "type": "series",
+    "releaseDate": "2027-03-01",
+    "releasePrecision": "month",
+    "phase": "Phase Six",
+    "order": 82,
+    "track": "street",
+    "studio": "marvel",
+    "format": "live",
+    "dependsOn": [
+      "daredevil-born-again-s2-2026"
     ]
   },
   {
@@ -1034,7 +1315,7 @@
     "type": "movie",
     "releaseDate": "2027-12-17",
     "phase": "Phase Six",
-    "order": 66,
+    "order": 83,
     "track": "merge",
     "studio": "marvel",
     "format": "live",
@@ -1049,7 +1330,7 @@
     "type": "movie",
     "releaseDate": "2000-07-14",
     "phase": "X-Men Saga",
-    "order": 67,
+    "order": 84,
     "track": "xmen",
     "studio": "fox",
     "format": "live",
@@ -1061,7 +1342,7 @@
     "type": "movie",
     "releaseDate": "2003-05-02",
     "phase": "X-Men Saga",
-    "order": 68,
+    "order": 85,
     "track": "xmen",
     "studio": "fox",
     "format": "live",
@@ -1075,7 +1356,7 @@
     "type": "movie",
     "releaseDate": "2006-05-26",
     "phase": "X-Men Saga",
-    "order": 69,
+    "order": 86,
     "track": "xmen",
     "studio": "fox",
     "format": "live",
@@ -1089,7 +1370,7 @@
     "type": "movie",
     "releaseDate": "2009-05-01",
     "phase": "X-Men Saga",
-    "order": 70,
+    "order": 87,
     "track": "wolverine",
     "studio": "fox",
     "format": "live",
@@ -1101,7 +1382,7 @@
     "type": "movie",
     "releaseDate": "2011-06-03",
     "phase": "X-Men Saga",
-    "order": 71,
+    "order": 88,
     "track": "xmen",
     "studio": "fox",
     "format": "live",
@@ -1113,7 +1394,7 @@
     "type": "movie",
     "releaseDate": "2013-07-26",
     "phase": "X-Men Saga",
-    "order": 72,
+    "order": 89,
     "track": "wolverine",
     "studio": "fox",
     "format": "live",
@@ -1127,7 +1408,7 @@
     "type": "movie",
     "releaseDate": "2014-05-23",
     "phase": "X-Men Saga",
-    "order": 73,
+    "order": 90,
     "track": "xmen",
     "studio": "fox",
     "format": "live",
@@ -1142,7 +1423,7 @@
     "type": "movie",
     "releaseDate": "2016-02-12",
     "phase": "X-Men Saga",
-    "order": 74,
+    "order": 91,
     "track": "deadpool",
     "studio": "fox",
     "format": "live",
@@ -1154,7 +1435,7 @@
     "type": "movie",
     "releaseDate": "2016-05-27",
     "phase": "X-Men Saga",
-    "order": 75,
+    "order": 92,
     "track": "xmen",
     "studio": "fox",
     "format": "live",
@@ -1169,7 +1450,7 @@
     "type": "movie",
     "releaseDate": "2017-03-03",
     "phase": "X-Men Saga",
-    "order": 76,
+    "order": 93,
     "track": "wolverine",
     "studio": "fox",
     "format": "live",
@@ -1183,7 +1464,7 @@
     "type": "movie",
     "releaseDate": "2018-05-18",
     "phase": "X-Men Saga",
-    "order": 77,
+    "order": 94,
     "track": "deadpool",
     "studio": "fox",
     "format": "live",
@@ -1197,7 +1478,7 @@
     "type": "movie",
     "releaseDate": "2019-06-07",
     "phase": "X-Men Saga",
-    "order": 78,
+    "order": 95,
     "track": "xmen",
     "studio": "fox",
     "format": "live",
@@ -1212,7 +1493,7 @@
     "type": "movie",
     "releaseDate": "2020-08-28",
     "phase": "X-Men Saga",
-    "order": 79,
+    "order": 96,
     "track": "xmen",
     "studio": "fox",
     "format": "live",
@@ -1225,7 +1506,7 @@
     "type": "movie",
     "releaseDate": "2002-05-03",
     "phase": "Spider-Man Legacy",
-    "order": 80,
+    "order": 97,
     "track": "raimi",
     "studio": "sony",
     "format": "live",
@@ -1237,7 +1518,7 @@
     "type": "movie",
     "releaseDate": "2004-06-30",
     "phase": "Spider-Man Legacy",
-    "order": 81,
+    "order": 98,
     "track": "raimi",
     "studio": "sony",
     "format": "live",
@@ -1251,7 +1532,7 @@
     "type": "movie",
     "releaseDate": "2007-05-04",
     "phase": "Spider-Man Legacy",
-    "order": 82,
+    "order": 99,
     "track": "raimi",
     "studio": "sony",
     "format": "live",
@@ -1265,7 +1546,7 @@
     "type": "movie",
     "releaseDate": "2012-07-03",
     "phase": "Spider-Man Legacy",
-    "order": 83,
+    "order": 100,
     "track": "amazing",
     "studio": "sony",
     "format": "live",
@@ -1277,7 +1558,7 @@
     "type": "movie",
     "releaseDate": "2014-05-02",
     "phase": "Spider-Man Legacy",
-    "order": 84,
+    "order": 101,
     "track": "amazing",
     "studio": "sony",
     "format": "live",
@@ -1286,27 +1567,12 @@
     ]
   },
   {
-    "id": "i-am-groot-s2-2023",
-    "title": "I Am Groot (Saison 2)",
-    "type": "series",
-    "releaseDate": "2023-09-06",
-    "phase": "Phase Five",
-    "order": 85,
-    "track": "guardians",
-    "studio": "marvel",
-    "format": "animated",
-    "dependsOn": [
-      "i-am-groot-2022"
-    ],
-    "optional": true
-  },
-  {
     "id": "x-men-97-s1-2024",
     "title": "X-Men '97 (Saison 1)",
     "type": "series",
     "releaseDate": "2024-03-20",
     "phase": "X-Men Saga",
-    "order": 86,
+    "order": 102,
     "track": "animation",
     "studio": "fox",
     "format": "animated",
@@ -1324,7 +1590,7 @@
     "type": "series",
     "releaseDate": "2026-07-01",
     "phase": "X-Men Saga",
-    "order": 87,
+    "order": 103,
     "track": "animation",
     "studio": "fox",
     "format": "animated",
@@ -1334,12 +1600,28 @@
     "optional": true
   },
   {
+    "id": "x-men-97-s3-2027",
+    "title": "X-Men '97 (Saison 3)",
+    "type": "series",
+    "releaseDate": "2027-07-01",
+    "releasePrecision": "year",
+    "phase": "X-Men Saga",
+    "order": 104,
+    "track": "animation",
+    "studio": "fox",
+    "format": "animated",
+    "dependsOn": [
+      "x-men-97-s2-2026"
+    ],
+    "optional": true
+  },
+  {
     "id": "venom-2018",
     "title": "Venom",
     "type": "movie",
     "releaseDate": "2018-10-05",
     "phase": "SSU",
-    "order": 88,
+    "order": 105,
     "track": "venom",
     "studio": "sony",
     "format": "live",
@@ -1352,7 +1634,7 @@
     "type": "movie",
     "releaseDate": "2021-10-01",
     "phase": "SSU",
-    "order": 89,
+    "order": 106,
     "track": "venom",
     "studio": "sony",
     "format": "live",
@@ -1367,7 +1649,7 @@
     "type": "movie",
     "releaseDate": "2022-04-01",
     "phase": "SSU",
-    "order": 90,
+    "order": 107,
     "track": "spider-misc",
     "studio": "sony",
     "format": "live",
@@ -1384,15 +1666,12 @@
     "type": "movie",
     "releaseDate": "2024-02-14",
     "phase": "SSU",
-    "order": 91,
+    "order": 108,
     "track": "spider-misc",
     "studio": "sony",
     "format": "live",
     "dependsOn": [],
-    "optional": true,
-    "dependsOnOptional": [
-      "spider-man-no-way-home-2021"
-    ]
+    "optional": true
   },
   {
     "id": "venom-the-last-dance-2024",
@@ -1400,14 +1679,17 @@
     "type": "movie",
     "releaseDate": "2024-10-25",
     "phase": "SSU",
-    "order": 92,
+    "order": 109,
     "track": "venom",
     "studio": "sony",
     "format": "live",
     "dependsOn": [
       "venom-let-there-be-carnage-2021"
     ],
-    "optional": true
+    "optional": true,
+    "dependsOnOptional": [
+      "spider-man-no-way-home-2021"
+    ]
   },
   {
     "id": "kraven-the-hunter-2024",
@@ -1415,15 +1697,12 @@
     "type": "movie",
     "releaseDate": "2024-12-13",
     "phase": "SSU",
-    "order": 93,
+    "order": 110,
     "track": "spider-misc",
     "studio": "sony",
     "format": "live",
     "dependsOn": [],
-    "optional": true,
-    "dependsOnOptional": [
-      "spider-man-no-way-home-2021"
-    ]
+    "optional": true
   },
   {
     "id": "spider-noir-2026",
@@ -1431,7 +1710,7 @@
     "type": "series",
     "releaseDate": "2026-05-27",
     "phase": "SSU",
-    "order": 128,
+    "order": 111,
     "track": "spider-misc",
     "studio": "sony",
     "format": "live",
@@ -1444,7 +1723,7 @@
     "type": "series",
     "releaseDate": "2015-04-10",
     "phase": "Marvel Netflix",
-    "order": 94,
+    "order": 112,
     "track": "street",
     "studio": "netflix",
     "format": "live",
@@ -1456,7 +1735,7 @@
     "type": "series",
     "releaseDate": "2015-11-20",
     "phase": "Marvel Netflix",
-    "order": 95,
+    "order": 113,
     "track": "street",
     "studio": "netflix",
     "format": "live",
@@ -1468,7 +1747,7 @@
     "type": "series",
     "releaseDate": "2016-03-18",
     "phase": "Marvel Netflix",
-    "order": 96,
+    "order": 114,
     "track": "street",
     "studio": "netflix",
     "format": "live",
@@ -1482,7 +1761,7 @@
     "type": "series",
     "releaseDate": "2016-09-30",
     "phase": "Marvel Netflix",
-    "order": 97,
+    "order": 115,
     "track": "street",
     "studio": "netflix",
     "format": "live",
@@ -1496,7 +1775,7 @@
     "type": "series",
     "releaseDate": "2017-03-17",
     "phase": "Marvel Netflix",
-    "order": 98,
+    "order": 116,
     "track": "street",
     "studio": "netflix",
     "format": "live",
@@ -1509,16 +1788,14 @@
     "type": "series",
     "releaseDate": "2017-08-18",
     "phase": "Marvel Netflix",
-    "order": 99,
+    "order": 117,
     "track": "street",
     "studio": "netflix",
     "format": "live",
     "dependsOn": [
       "daredevil-s2-2016",
       "jessica-jones-s1-2015",
-      "luke-cage-s1-2016"
-    ],
-    "dependsOnOptional": [
+      "luke-cage-s1-2016",
       "iron-fist-s1-2017"
     ]
   },
@@ -1528,7 +1805,7 @@
     "type": "series",
     "releaseDate": "2017-11-17",
     "phase": "Marvel Netflix",
-    "order": 100,
+    "order": 118,
     "track": "street",
     "studio": "netflix",
     "format": "live",
@@ -1542,7 +1819,7 @@
     "type": "series",
     "releaseDate": "2018-03-08",
     "phase": "Marvel Netflix",
-    "order": 101,
+    "order": 119,
     "track": "street",
     "studio": "netflix",
     "format": "live",
@@ -1557,7 +1834,7 @@
     "type": "series",
     "releaseDate": "2018-06-22",
     "phase": "Marvel Netflix",
-    "order": 102,
+    "order": 120,
     "track": "street",
     "studio": "netflix",
     "format": "live",
@@ -1572,7 +1849,7 @@
     "type": "series",
     "releaseDate": "2018-09-07",
     "phase": "Marvel Netflix",
-    "order": 103,
+    "order": 121,
     "track": "street",
     "studio": "netflix",
     "format": "live",
@@ -1587,7 +1864,7 @@
     "type": "series",
     "releaseDate": "2018-10-19",
     "phase": "Marvel Netflix",
-    "order": 104,
+    "order": 122,
     "track": "street",
     "studio": "netflix",
     "format": "live",
@@ -1601,7 +1878,7 @@
     "type": "series",
     "releaseDate": "2019-01-18",
     "phase": "Marvel Netflix",
-    "order": 105,
+    "order": 123,
     "track": "street",
     "studio": "netflix",
     "format": "live",
@@ -1615,7 +1892,7 @@
     "type": "series",
     "releaseDate": "2019-06-14",
     "phase": "Marvel Netflix",
-    "order": 106,
+    "order": 124,
     "track": "street",
     "studio": "netflix",
     "format": "live",
@@ -1630,7 +1907,7 @@
     "type": "movie",
     "releaseDate": "2018-12-14",
     "phase": "Spider-Verse",
-    "order": 107,
+    "order": 125,
     "track": "spiderverse",
     "studio": "sony-animation",
     "format": "animated",
@@ -1643,7 +1920,7 @@
     "type": "movie",
     "releaseDate": "2023-06-02",
     "phase": "Spider-Verse",
-    "order": 108,
+    "order": 126,
     "track": "spiderverse",
     "studio": "sony-animation",
     "format": "animated",
@@ -1661,7 +1938,7 @@
     "type": "movie",
     "releaseDate": "2027-06-18",
     "phase": "Spider-Verse",
-    "order": 109,
+    "order": 127,
     "track": "spiderverse",
     "studio": "sony-animation",
     "format": "animated",
@@ -1676,7 +1953,7 @@
     "type": "movie",
     "releaseDate": "2005-07-08",
     "phase": "Fantastic Four Legacy",
-    "order": 110,
+    "order": 128,
     "track": "fantastic",
     "studio": "fox",
     "format": "live",
@@ -1688,7 +1965,7 @@
     "type": "movie",
     "releaseDate": "2007-06-15",
     "phase": "Fantastic Four Legacy",
-    "order": 111,
+    "order": 129,
     "track": "fantastic",
     "studio": "fox",
     "format": "live",
@@ -1702,7 +1979,7 @@
     "type": "movie",
     "releaseDate": "2015-08-07",
     "phase": "Fantastic Four Legacy",
-    "order": 112,
+    "order": 130,
     "track": "fantastic",
     "studio": "fox",
     "format": "live",
@@ -1715,7 +1992,7 @@
     "type": "series",
     "releaseDate": "2013-09-24",
     "phase": "ABC / Freeform",
-    "order": 113,
+    "order": 131,
     "track": "shield",
     "studio": "abc",
     "format": "live",
@@ -1730,7 +2007,25 @@
     "type": "series",
     "releaseDate": "2014-09-23",
     "phase": "ABC / Freeform",
-    "order": 114,
+    "order": 132,
+    "track": "shield",
+    "studio": "abc",
+    "format": "live",
+    "dependsOn": [
+      "agents-of-shield-s1-2013"
+    ],
+    "optional": true,
+    "dependsOnOptional": [
+      "captain-america-the-winter-soldier-2014"
+    ]
+  },
+  {
+    "id": "agents-of-shield-double-agent-2015",
+    "title": "Agents of S.H.I.E.L.D.: Double Agent",
+    "type": "series",
+    "releaseDate": "2015-03-04",
+    "phase": "ABC / Freeform",
+    "order": 133,
     "track": "shield",
     "studio": "abc",
     "format": "live",
@@ -1745,7 +2040,7 @@
     "type": "series",
     "releaseDate": "2015-01-06",
     "phase": "ABC / Freeform",
-    "order": 123,
+    "order": 134,
     "track": "agent-carter",
     "studio": "abc",
     "format": "live",
@@ -1763,7 +2058,7 @@
     "type": "series",
     "releaseDate": "2016-01-19",
     "phase": "ABC / Freeform",
-    "order": 124,
+    "order": 135,
     "track": "agent-carter",
     "studio": "abc",
     "format": "live",
@@ -1778,7 +2073,7 @@
     "type": "series",
     "releaseDate": "2015-09-29",
     "phase": "ABC / Freeform",
-    "order": 115,
+    "order": 136,
     "track": "shield",
     "studio": "abc",
     "format": "live",
@@ -1793,7 +2088,7 @@
     "type": "series",
     "releaseDate": "2016-09-20",
     "phase": "ABC / Freeform",
-    "order": 116,
+    "order": 137,
     "track": "shield",
     "studio": "abc",
     "format": "live",
@@ -1803,12 +2098,27 @@
     "optional": true
   },
   {
+    "id": "agents-of-shield-slingshot-2016",
+    "title": "Agents of S.H.I.E.L.D.: Slingshot",
+    "type": "series",
+    "releaseDate": "2016-12-13",
+    "phase": "ABC / Freeform",
+    "order": 138,
+    "track": "shield",
+    "studio": "abc",
+    "format": "live",
+    "dependsOn": [
+      "agents-of-shield-s4-2016"
+    ],
+    "optional": true
+  },
+  {
     "id": "agents-of-shield-s5-2017",
     "title": "Agents of S.H.I.E.L.D. (Saison 5)",
     "type": "series",
     "releaseDate": "2017-12-01",
     "phase": "ABC / Freeform",
-    "order": 117,
+    "order": 139,
     "track": "shield",
     "studio": "abc",
     "format": "live",
@@ -1823,7 +2133,7 @@
     "type": "series",
     "releaseDate": "2019-05-10",
     "phase": "ABC / Freeform",
-    "order": 118,
+    "order": 140,
     "track": "shield",
     "studio": "abc",
     "format": "live",
@@ -1838,14 +2148,17 @@
     "type": "series",
     "releaseDate": "2020-05-27",
     "phase": "ABC / Freeform",
-    "order": 119,
+    "order": 141,
     "track": "shield",
     "studio": "abc",
     "format": "live",
     "dependsOn": [
       "agents-of-shield-s6-2019"
     ],
-    "optional": true
+    "optional": true,
+    "dependsOnOptional": [
+      "agent-carter-s2-2016"
+    ]
   },
   {
     "id": "inhumans-2017",
@@ -1853,7 +2166,7 @@
     "type": "series",
     "releaseDate": "2017-09-29",
     "phase": "ABC / Freeform",
-    "order": 120,
+    "order": 142,
     "track": "shield",
     "studio": "abc",
     "format": "live",
@@ -1868,7 +2181,7 @@
     "type": "series",
     "releaseDate": "2018-06-07",
     "phase": "ABC / Freeform",
-    "order": 121,
+    "order": 143,
     "track": "young-heroes",
     "studio": "freeform",
     "format": "live",
@@ -1881,7 +2194,7 @@
     "type": "series",
     "releaseDate": "2019-04-04",
     "phase": "ABC / Freeform",
-    "order": 122,
+    "order": 144,
     "track": "young-heroes",
     "studio": "freeform",
     "format": "live",
@@ -1896,7 +2209,7 @@
     "type": "series",
     "releaseDate": "2017-11-21",
     "phase": "Hulu",
-    "order": 125,
+    "order": 145,
     "track": "young-heroes",
     "studio": "hulu",
     "format": "live",
@@ -1909,7 +2222,7 @@
     "type": "series",
     "releaseDate": "2018-12-21",
     "phase": "Hulu",
-    "order": 126,
+    "order": 146,
     "track": "young-heroes",
     "studio": "hulu",
     "format": "live",
@@ -1924,7 +2237,7 @@
     "type": "series",
     "releaseDate": "2019-12-13",
     "phase": "Hulu",
-    "order": 127,
+    "order": 147,
     "track": "young-heroes",
     "studio": "hulu",
     "format": "live",
@@ -1940,7 +2253,7 @@
     "type": "series",
     "releaseDate": "2017-02-08",
     "phase": "X-Men Saga",
-    "order": 129,
+    "order": 148,
     "track": "xmen",
     "studio": "fox",
     "format": "live",
@@ -1953,7 +2266,7 @@
     "type": "series",
     "releaseDate": "2018-04-03",
     "phase": "X-Men Saga",
-    "order": 130,
+    "order": 149,
     "track": "xmen",
     "studio": "fox",
     "format": "live",
@@ -1968,7 +2281,7 @@
     "type": "series",
     "releaseDate": "2019-06-24",
     "phase": "X-Men Saga",
-    "order": 131,
+    "order": 150,
     "track": "xmen",
     "studio": "fox",
     "format": "live",
@@ -1983,7 +2296,7 @@
     "type": "series",
     "releaseDate": "2017-10-02",
     "phase": "X-Men Saga",
-    "order": 132,
+    "order": 151,
     "track": "xmen",
     "studio": "fox",
     "format": "live",
@@ -1996,7 +2309,7 @@
     "type": "series",
     "releaseDate": "2018-09-25",
     "phase": "X-Men Saga",
-    "order": 133,
+    "order": 152,
     "track": "xmen",
     "studio": "fox",
     "format": "live",
@@ -2011,7 +2324,7 @@
     "type": "movie",
     "releaseDate": "1998-08-21",
     "phase": "Blade Legacy",
-    "order": 134,
+    "order": 153,
     "track": "blade",
     "studio": "new-line",
     "format": "live",
@@ -2024,7 +2337,7 @@
     "type": "movie",
     "releaseDate": "2002-03-22",
     "phase": "Blade Legacy",
-    "order": 135,
+    "order": 154,
     "track": "blade",
     "studio": "new-line",
     "format": "live",
@@ -2039,7 +2352,7 @@
     "type": "movie",
     "releaseDate": "2004-12-08",
     "phase": "Blade Legacy",
-    "order": 136,
+    "order": 155,
     "track": "blade",
     "studio": "new-line",
     "format": "live",
@@ -2049,12 +2362,27 @@
     "optional": true
   },
   {
+    "id": "blade-the-series-2006",
+    "title": "Blade: The Series",
+    "type": "series",
+    "releaseDate": "2006-06-28",
+    "phase": "Blade Legacy",
+    "order": 156,
+    "track": "blade",
+    "studio": "new-line",
+    "format": "live",
+    "dependsOn": [
+      "blade-trinity-2004"
+    ],
+    "optional": true
+  },
+  {
     "id": "daredevil-2003",
     "title": "Daredevil (2003)",
     "type": "movie",
     "releaseDate": "2003-02-14",
     "phase": "Street Legacy",
-    "order": 137,
+    "order": 157,
     "track": "street",
     "studio": "fox",
     "format": "live",
@@ -2067,7 +2395,7 @@
     "type": "movie",
     "releaseDate": "2005-01-14",
     "phase": "Street Legacy",
-    "order": 138,
+    "order": 158,
     "track": "street",
     "studio": "fox",
     "format": "live",
@@ -2077,12 +2405,25 @@
     "optional": true
   },
   {
+    "id": "the-punisher-1989",
+    "title": "The Punisher (1989)",
+    "type": "movie",
+    "releaseDate": "1989-10-05",
+    "phase": "Street Legacy",
+    "order": 159,
+    "track": "street",
+    "studio": "new-world",
+    "format": "live",
+    "dependsOn": [],
+    "optional": true
+  },
+  {
     "id": "ghost-rider-2007",
     "title": "Ghost Rider",
     "type": "movie",
     "releaseDate": "2007-02-16",
     "phase": "Ghost Rider Legacy",
-    "order": 139,
+    "order": 160,
     "track": "ghost-rider",
     "studio": "sony",
     "format": "live",
@@ -2095,7 +2436,7 @@
     "type": "movie",
     "releaseDate": "2012-02-17",
     "phase": "Ghost Rider Legacy",
-    "order": 140,
+    "order": 161,
     "track": "ghost-rider",
     "studio": "sony",
     "format": "live",
@@ -2110,8 +2451,21 @@
     "type": "movie",
     "releaseDate": "2003-06-20",
     "phase": "Hulk Legacy",
-    "order": 141,
+    "order": 162,
     "track": "hulk",
+    "studio": "universal",
+    "format": "live",
+    "dependsOn": [],
+    "optional": true
+  },
+  {
+    "id": "howard-the-duck-1986",
+    "title": "Howard the Duck",
+    "type": "movie",
+    "releaseDate": "1986-08-01",
+    "phase": "Howard Legacy",
+    "order": 163,
+    "track": "misc",
     "studio": "universal",
     "format": "live",
     "dependsOn": [],
@@ -2123,7 +2477,7 @@
     "type": "movie",
     "releaseDate": "2004-04-16",
     "phase": "Street Legacy",
-    "order": 142,
+    "order": 164,
     "track": "street",
     "studio": "lionsgate",
     "format": "live",
@@ -2136,7 +2490,7 @@
     "type": "series",
     "releaseDate": "2020-10-16",
     "phase": "Hulu",
-    "order": 143,
+    "order": 165,
     "track": "mystic",
     "studio": "hulu",
     "format": "live",
@@ -2149,7 +2503,7 @@
     "type": "series",
     "releaseDate": "1992-10-31",
     "phase": "X-Men Saga",
-    "order": 144,
+    "order": 166,
     "track": "animation",
     "studio": "fox",
     "format": "animated",
@@ -2162,7 +2516,7 @@
     "type": "series",
     "releaseDate": "1993-10-23",
     "phase": "X-Men Saga",
-    "order": 145,
+    "order": 167,
     "track": "animation",
     "studio": "fox",
     "format": "animated",
@@ -2177,7 +2531,7 @@
     "type": "series",
     "releaseDate": "1994-07-29",
     "phase": "X-Men Saga",
-    "order": 146,
+    "order": 168,
     "track": "animation",
     "studio": "fox",
     "format": "animated",
@@ -2192,7 +2546,7 @@
     "type": "series",
     "releaseDate": "1995-09-09",
     "phase": "X-Men Saga",
-    "order": 147,
+    "order": 169,
     "track": "animation",
     "studio": "fox",
     "format": "animated",
@@ -2207,7 +2561,7 @@
     "type": "series",
     "releaseDate": "1996-09-07",
     "phase": "X-Men Saga",
-    "order": 148,
+    "order": 170,
     "track": "animation",
     "studio": "fox",
     "format": "animated",
@@ -2217,132 +2571,72 @@
     "optional": true
   },
   {
-    "id": "the-consultant-2011",
-    "title": "The Consultant",
-    "type": "special",
-    "releaseDate": "2011-09-13",
-    "phase": "Phase One",
-    "order": 149,
-    "track": "shield",
-    "studio": "marvel",
-    "format": "live",
-    "dependsOn": [
-      "the-incredible-hulk-2008",
-      "iron-man-2-2010"
-    ],
-    "optional": true,
-    "runtimeMin": 4
+    "id": "modok-2021",
+    "title": "M.O.D.O.K.",
+    "type": "series",
+    "releaseDate": "2021-05-21",
+    "phase": "Marvel Hors MCU",
+    "order": 171,
+    "track": "animation",
+    "studio": "hulu",
+    "format": "animated",
+    "dependsOn": [],
+    "optional": true
   },
   {
-    "id": "a-funny-thing-happened-2011",
-    "title": "A Funny Thing Happened on the Way to Thor's Hammer",
-    "type": "special",
-    "releaseDate": "2011-10-25",
-    "phase": "Phase One",
-    "order": 150,
-    "track": "shield",
-    "studio": "marvel",
-    "format": "live",
-    "dependsOn": [
-      "iron-man-2-2010"
-    ],
-    "optional": true,
-    "runtimeMin": 4
+    "id": "hit-monkey-s1-2021",
+    "title": "Hit-Monkey (Saison 1)",
+    "type": "series",
+    "releaseDate": "2021-11-17",
+    "phase": "Marvel Hors MCU",
+    "order": 172,
+    "track": "animation",
+    "studio": "hulu",
+    "format": "animated",
+    "dependsOn": [],
+    "optional": true
   },
   {
-    "id": "item-47-2012",
-    "title": "Item 47",
-    "type": "special",
-    "releaseDate": "2012-09-25",
-    "phase": "Phase Two",
-    "order": 151,
-    "track": "shield",
-    "studio": "marvel",
-    "format": "live",
+    "id": "hit-monkey-s2-2024",
+    "title": "Hit-Monkey (Saison 2)",
+    "type": "series",
+    "releaseDate": "2024-07-15",
+    "phase": "Marvel Hors MCU",
+    "order": 173,
+    "track": "animation",
+    "studio": "hulu",
+    "format": "animated",
     "dependsOn": [
-      "the-avengers-2012"
+      "hit-monkey-s1-2021"
     ],
-    "optional": true,
-    "runtimeMin": 12
+    "optional": true
   },
   {
-    "id": "agent-carter-one-shot-2013",
-    "title": "Agent Carter (One-Shot)",
-    "type": "special",
-    "releaseDate": "2013-09-03",
-    "phase": "Phase Two",
-    "order": 152,
-    "track": "agent-carter",
-    "studio": "marvel",
-    "format": "live",
-    "dependsOn": [
-      "captain-america-the-first-avenger-2011"
-    ],
-    "optional": true,
-    "runtimeMin": 15
+    "id": "moon-girl-s1-2023",
+    "title": "Moon Girl and Devil Dinosaur (Saison 1)",
+    "type": "series",
+    "releaseDate": "2023-02-10",
+    "phase": "Marvel Hors MCU",
+    "order": 174,
+    "track": "animation",
+    "studio": "disney",
+    "format": "animated",
+    "dependsOn": [],
+    "optional": true
   },
   {
-    "id": "all-hail-the-king-2014",
-    "title": "All Hail the King",
-    "type": "special",
-    "releaseDate": "2014-02-04",
-    "phase": "Phase Two",
-    "order": 153,
-    "track": "iron",
-    "studio": "marvel",
-    "format": "live",
+    "id": "moon-girl-s2-2024",
+    "title": "Moon Girl and Devil Dinosaur (Saison 2)",
+    "type": "series",
+    "releaseDate": "2024-02-02",
+    "phase": "Marvel Hors MCU",
+    "order": 175,
+    "track": "animation",
+    "studio": "disney",
+    "format": "animated",
     "dependsOn": [
-      "iron-man-3-2013"
+      "moon-girl-s1-2023"
     ],
-    "optional": true,
-    "runtimeMin": 14
-  },
-  {
-    "id": "team-thor-2016",
-    "title": "Team Thor",
-    "type": "special",
-    "releaseDate": "2016-08-28",
-    "phase": "Phase Three",
-    "order": 154,
-    "track": "thor",
-    "studio": "marvel",
-    "format": "live",
-    "dependsOn": [
-      "avengers-age-of-ultron-2015"
-    ],
-    "optional": true,
-    "runtimeMin": 4
-  },
-  {
-    "id": "team-thor-part-2-2017",
-    "title": "Team Thor: Part 2",
-    "type": "special",
-    "releaseDate": "2017-02-14",
-    "phase": "Phase Three",
-    "order": 155,
-    "track": "thor",
-    "studio": "marvel",
-    "format": "live",
-    "dependsOn": [
-      "team-thor-2016"
-    ],
-    "optional": true,
-    "runtimeMin": 5
-  },
-  {
-    "id": "team-darryl-2018",
-    "title": "Team Darryl",
-    "type": "special",
-    "releaseDate": "2018-02-20",
-    "phase": "Phase Three",
-    "order": 156,
-    "track": "thor",
-    "studio": "marvel",
-    "format": "live",
-    "dependsOn": [
-      "team-thor-part-2-2017"
-    ],
-    "optional": true,
-    "runtimeMin": 3
+    "optional": true
   }
 ]

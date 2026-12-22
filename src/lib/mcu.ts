@@ -120,6 +120,8 @@ export const MCU_STUDIOS = [
   "new-line",
   "universal",
   "lionsgate",
+  "new-world",
+  "disney",
 ] as const;
 
 export type McuStudio = (typeof MCU_STUDIOS)[number];
@@ -137,6 +139,8 @@ export const STUDIO_BADGE: Record<McuStudio, string> = {
   "new-line": "NL",
   universal: "UNI",
   lionsgate: "LG",
+  "new-world": "NW",
+  disney: "DIS",
 };
 
 export const STUDIO_LABELS: Record<McuStudio, string> = {
@@ -151,6 +155,8 @@ export const STUDIO_LABELS: Record<McuStudio, string> = {
   "new-line": "New Line",
   universal: "Universal",
   lionsgate: "Lionsgate",
+  "new-world": "New World",
+  disney: "Disney Channel",
 };
 
 export const STUDIO_COLORS: Record<McuStudio, string> = {
@@ -165,6 +171,8 @@ export const STUDIO_COLORS: Record<McuStudio, string> = {
   "new-line": "var(--studio-new-line)",
   universal: "var(--studio-universal)",
   lionsgate: "var(--studio-lionsgate)",
+  "new-world": "var(--studio-new-world)",
+  disney: "var(--studio-disney)",
 };
 
 export const MCU_FORMATS = ["live", "animated"] as const;
@@ -234,6 +242,8 @@ export const McuItemSchema = z.object({
   title: z.string().min(1),
   type: z.enum(["movie", "series", "special"]),
   releaseDate: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+  /** Date officielle incomplète : seuls le mois ou l’année de `releaseDate` font foi */
+  releasePrecision: z.enum(["day", "month", "year"]).default("day"),
   phase: z.string().min(1),
   order: z.number().int().positive(),
   track: z.enum(MCU_TRACKS),

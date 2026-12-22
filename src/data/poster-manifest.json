@@ -19,7 +19,19 @@
     "ext": "webp",
     "thumb": true
   },
+  "the-consultant-2011": {
+    "ext": "webp",
+    "thumb": true
+  },
+  "a-funny-thing-happened-2011": {
+    "ext": "webp",
+    "thumb": true
+  },
   "the-avengers-2012": {
+    "ext": "webp",
+    "thumb": true
+  },
+  "item-47-2012": {
     "ext": "webp",
     "thumb": true
   },
@@ -27,7 +39,15 @@
     "ext": "webp",
     "thumb": true
   },
+  "agent-carter-one-shot-2013": {
+    "ext": "webp",
+    "thumb": true
+  },
   "thor-the-dark-world-2013": {
+    "ext": "webp",
+    "thumb": true
+  },
+  "all-hail-the-king-2014": {
     "ext": "webp",
     "thumb": true
   },
@@ -43,7 +63,15 @@
     "ext": "webp",
     "thumb": true
   },
+  "whih-newsfront-s1-2015": {
+    "ext": "webp",
+    "thumb": true
+  },
   "ant-man-2015": {
+    "ext": "webp",
+    "thumb": true
+  },
+  "whih-newsfront-s2-2016": {
     "ext": "webp",
     "thumb": true
   },
@@ -51,7 +79,15 @@
     "ext": "webp",
     "thumb": true
   },
+  "team-thor-2016": {
+    "ext": "webp",
+    "thumb": true
+  },
   "doctor-strange-2016": {
+    "ext": "webp",
+    "thumb": true
+  },
+  "team-thor-part-2-2017": {
     "ext": "webp",
     "thumb": true
   },
@@ -63,11 +99,19 @@
     "ext": "webp",
     "thumb": true
   },
+  "mighty-thor-battle-royale-2017": {
+    "ext": "webp",
+    "thumb": true
+  },
   "thor-ragnarok-2017": {
     "ext": "webp",
     "thumb": true
   },
   "black-panther-2018": {
+    "ext": "webp",
+    "thumb": true
+  },
+  "team-darryl-2018": {
     "ext": "webp",
     "thumb": true
   },
@@ -88,6 +132,10 @@
     "thumb": true
   },
   "spider-man-far-from-home-2019": {
+    "ext": "webp",
+    "thumb": true
+  },
+  "peters-to-do-list-2019": {
     "ext": "webp",
     "thumb": true
   },
@@ -124,6 +172,10 @@
     "thumb": true
   },
   "spider-man-no-way-home-2021": {
+    "ext": "webp",
+    "thumb": true
+  },
+  "untold-tales-of-the-eternals-2022": {
     "ext": "webp",
     "thumb": true
   },
@@ -175,6 +227,10 @@
     "ext": "webp",
     "thumb": true
   },
+  "i-am-groot-s2-2023": {
+    "ext": "webp",
+    "thumb": true
+  },
   "loki-s2-2023": {
     "ext": "webp",
     "thumb": true
@@ -203,6 +259,10 @@
     "ext": "webp",
     "thumb": true
   },
+  "your-friendly-neighborhood-spiderman-s1-2025": {
+    "ext": "webp",
+    "thumb": true
+  },
   "captain-america-brave-new-world-2025": {
     "ext": "webp",
     "thumb": true
@@ -219,6 +279,10 @@
     "ext": "webp",
     "thumb": true
   },
+  "meet-the-fantastic-four-2025": {
+    "ext": "webp",
+    "thumb": true
+  },
   "fantastic-four-first-steps-2025": {
     "ext": "webp",
     "thumb": true
@@ -228,10 +292,6 @@
     "thumb": true
   },
   "marvel-zombies-2025": {
-    "ext": "webp",
-    "thumb": true
-  },
-  "your-friendly-neighborhood-spiderman-s1-2025": {
     "ext": "webp",
     "thumb": true
   },
@@ -256,6 +316,10 @@
     "thumb": true
   },
   "avengers-doomsday-2026": {
+    "ext": "webp",
+    "thumb": true
+  },
+  "your-friendly-neighborhood-spiderman-s2-2027": {
     "ext": "webp",
     "thumb": true
   },
@@ -332,10 +396,6 @@
     "thumb": true
   },
   "the-amazing-spider-man-2-2014": {
-    "ext": "webp",
-    "thumb": true
-  },
-  "i-am-groot-s2-2023": {
     "ext": "webp",
     "thumb": true
   },
@@ -459,6 +519,10 @@
     "ext": "webp",
     "thumb": true
   },
+  "agents-of-shield-double-agent-2015": {
+    "ext": "webp",
+    "thumb": true
+  },
   "agent-carter-s1-2015": {
     "ext": "webp",
     "thumb": true
@@ -472,6 +536,10 @@
     "thumb": true
   },
   "agents-of-shield-s4-2016": {
+    "ext": "webp",
+    "thumb": true
+  },
+  "agents-of-shield-slingshot-2016": {
     "ext": "webp",
     "thumb": true
   },
@@ -588,38 +656,6 @@
     "thumb": true
   },
   "x-men-tas-s5-1996": {
-    "ext": "webp",
-    "thumb": true
-  },
-  "the-consultant-2011": {
-    "ext": "webp",
-    "thumb": true
-  },
-  "a-funny-thing-happened-2011": {
-    "ext": "webp",
-    "thumb": true
-  },
-  "item-47-2012": {
-    "ext": "webp",
-    "thumb": true
-  },
-  "agent-carter-one-shot-2013": {
-    "ext": "webp",
-    "thumb": true
-  },
-  "all-hail-the-king-2014": {
-    "ext": "webp",
-    "thumb": true
-  },
-  "team-thor-2016": {
-    "ext": "webp",
-    "thumb": true
-  },
-  "team-thor-part-2-2017": {
-    "ext": "webp",
-    "thumb": true
-  },
-  "team-darryl-2018": {
     "ext": "webp",
     "thumb": true
   }
