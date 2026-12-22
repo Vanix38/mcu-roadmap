@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import type { McuStudio } from "@/lib/mcu";
 import { STUDIO_BADGE, STUDIO_LABELS } from "@/lib/mcu";
 import { resolveStudioLogoSrc } from "@/lib/media";
@@ -14,11 +14,9 @@ type Props = {
 
 export function StudioBadge({ studio, compact = false, className }: Props) {
   const label = STUDIO_LABELS[studio];
-  const [failed, setFailed] = useState(false);
-  useEffect(() => {
-    setFailed(false);
-  }, [studio]);
-  const src = failed ? null : resolveStudioLogoSrc(studio);
+  // Échec mémorisé par studio : changer de studio réessaie le logo sans effet
+  const [failedStudio, setFailedStudio] = useState<McuStudio | null>(null);
+  const src = failedStudio === studio ? null : resolveStudioLogoSrc(studio);
   const hasLogo = Boolean(src);
 
   const shellClass = [
@@ -49,7 +47,7 @@ export function StudioBadge({ studio, compact = false, className }: Props) {
         decoding="async"
         loading="lazy"
         className="node-studio-logo"
-        onError={() => setFailed(true)}
+        onError={() => setFailedStudio(studio)}
       />
     </span>
   );

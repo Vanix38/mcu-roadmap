@@ -21,14 +21,16 @@ export function McuPoster({
   priority = false,
   quality = "thumb",
 }: Props) {
+  // Sources essayées dans l'ordre : vignette, puis affiche pleine si la vignette échoue
+  const key = `${item.id}:${quality}`;
   const preferred = resolveMcuPosterSrc(item.id, quality);
-  const [src, setSrc] = useState<string | null>(preferred);
-  const [failed, setFailed] = useState(false);
-
-  useEffect(() => {
-    setSrc(resolveMcuPosterSrc(item.id, quality));
-    setFailed(false);
-  }, [item.id, quality]);
+  const full = quality === "thumb" ? resolveMcuPosterSrc(item.id, "full") : null;
+  const sources = full && full !== preferred ? [preferred, full] : [preferred];
+  // Échecs mémorisés par titre : un autre titre repart de zéro sans effet
+  const [errors, setErrors] = useState({ key, count: 0 });
+  const errorCount = errors.key === key ? errors.count : 0;
+  const src = sources[errorCount] ?? null;
+  const failed = errorCount >= sources.length;
 
   useEffect(() => {
     if (!priority || !src || typeof document === "undefined") return;
@@ -82,16 +84,7 @@ export function McuPoster({
       ]
         .filter(Boolean)
         .join(" ")}
-      onError={() => {
-        if (quality === "thumb") {
-          const full = resolveMcuPosterSrc(item.id, "full");
-          if (full && full !== src) {
-            setSrc(full);
-            return;
-          }
-        }
-        setFailed(true);
-      }}
+      onError={() => setErrors({ key, count: errorCount + 1 })}
     />
   );
 }
